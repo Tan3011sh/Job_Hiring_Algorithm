@@ -1,0 +1,16 @@
+{
+  "Accuracy": 0.746,
+  "Precision": 0.7258,
+  "Recall": 0.6398,
+  "F1-score": 0.6801,
+  "Confusion_Matrix": [
+    [
+      238,
+      51
+    ],
+    [
+      76,
+      135
+    ]
+  ]
+}

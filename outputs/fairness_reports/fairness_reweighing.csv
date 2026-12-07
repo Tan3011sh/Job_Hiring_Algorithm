@@ -1,0 +1,2 @@
+Model,Selection_Rate_Male,Selection_Rate_Female,Demographic_Parity_Difference,Disparate_Impact_Ratio,TPR_Male,TPR_Female,FPR_Male,FPR_Female,True_Positive_Rate_Difference,False_Positive_Rate_Difference,Equalized_Odds_Difference,TPR_Ratio,FPR_Ratio
+Reweighing,0.4221,0.3376,-0.0845,0.7998,0.6414,0.697,0.1525,0.1988,0.0556,0.0463,0.0556,1.0867,1.3034

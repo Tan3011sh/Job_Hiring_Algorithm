@@ -1,0 +1,2513 @@
+Applicant_ID,Age,Gender,Education_Level,Years_of_Experience,Technical_Skills_Score,Communication_Score,Interview_Score,Previous_Experience,Hiring_Decision
+APP_0001,30,Female,Bachelor's,5.0,78.5,85.6,73.5,1,1
+APP_0002,30,Male,Bachelor's,4.4,55.9,83.5,70.0,1,0
+APP_0003,39,Female,Bachelor's,12.0,78.0,68.1,66.1,1,0
+APP_0004,39,Female,Bachelor's,,72.6,67.8,57.8,1,0
+APP_0005,29,Male,Bachelor's,5.7,66.9,60.8,60.4,1,1
+APP_0006,30,Female,Bachelor's,5.0,84.1,60.7,63.2,0,0
+APP_0007,37,Female,Bachelor's,8.4,65.2,70.9,45.5,1,0
+APP_0008,27,Female,PhD,2.4,60.0,73.0,48.3,0,0
+APP_0009,30,Male,Bachelor's,4.2,78.3,53.4,66.1,1,0
+APP_0010,34,Male,Bachelor's,9.7,58.9,94.3,69.1,1,1
+APP_0011,40,Male,Bachelor's,7.8,52.2,68.1,62.4,1,0
+APP_0012,29,Female,Bachelor's,4.6,79.8,70.3,61.3,1,0
+APP_0013,21,Female,Master's,1.7,72.9,64.3,44.3,0,0
+APP_0014,21,Female,Bachelor's,0.0,72.0,65.3,50.5,0,0
+APP_0015,24,Male,Bachelor's,0.7,62.8,64.7,54.0,1,0
+APP_0016,24,Male,Bachelor's,1.5,53.5,68.5,57.4,0,0
+APP_0017,32,Female,High School,7.8,57.0,68.6,55.4,1,0
+APP_0018,24,Male,PhD,1.4,71.1,80.5,69.2,0,1
+APP_0019,28,Female,Bachelor's,3.1,55.8,71.4,48.7,1,0
+APP_0020,27,Female,Master's,3.7,75.8,78.3,61.4,1,0
+APP_0021,30,Female,Bachelor's,7.1,67.1,70.4,50.4,1,0
+APP_0022,43,Male,PhD,13.1,84.1,78.9,81.5,1,1
+APP_0023,38,Female,Bachelor's,7.5,73.9,68.2,54.7,1,0
+APP_0024,33,Female,Bachelor's,7.2,76.1,80.6,69.2,0,1
+APP_0025,30,Female,Master's,5.3,79.0,75.1,64.9,1,0
+APP_0026,30,Male,Bachelor's,6.3,67.8,68.6,69.1,0,0
+APP_0027,35,Male,Bachelor's,9.6,75.7,69.5,80.9,1,1
+APP_0028,37,Male,PhD,7.4,80.7,73.5,72.3,1,1
+APP_0029,26,Male,Bachelor's,3.6,44.0,69.6,50.9,0,0
+APP_0030,33,Female,Master's,7.0,81.7,71.9,61.2,1,0
+APP_0031,21,Female,Master's,0.8,72.1,64.7,42.6,0,0
+APP_0032,35,Female,Master's,8.0,81.5,80.4,59.4,1,0
+APP_0033,38,Male,Master's,7.8,61.9,81.0,72.4,1,0
+APP_0034,31,Male,Bachelor's,8.9,69.9,89.0,69.7,1,1
+APP_0035,46,Male,Bachelor's,18.4,68.4,68.4,65.6,1,1
+APP_0036,27,Male,High School,2.0,73.2,73.4,65.4,0,0
+APP_0037,35,Male,Bachelor's,7.4,57.4,51.5,53.8,1,0
+APP_0038,33,Male,Master's,8.6,66.3,81.3,76.4,1,1
+APP_0039,32,Male,Bachelor's,8.8,78.8,56.5,68.3,0,1
+APP_0040,32,Female,Bachelor's,6.6,65.0,60.5,47.2,1,0
+APP_0041,34,Male,,7.2,62.3,73.8,71.0,1,0
+APP_0042,39,Female,Bachelor's,7.3,81.6,64.3,63.9,1,1
+APP_0043,43,Female,Master's,13.9,89.7,67.3,62.0,1,1
+APP_0044,33,Male,Bachelor's,5.2,78.2,65.0,69.0,1,1
+APP_0045,39,Female,Bachelor's,10.5,83.3,79.0,65.9,1,1
+APP_0046,28,Female,Master's,6.4,72.0,62.9,51.2,1,0
+APP_0047,39,Male,PhD,12.8,79.8,75.9,88.0,1,1
+APP_0048,28,Male,High School,4.2,60.1,63.7,59.3,1,0
+APP_0049,41,Female,PhD,12.5,83.5,84.6,71.9,1,1
+APP_0050,49,Male,Bachelor's,14.5,71.6,81.6,77.8,1,1
+APP_0051,32,Male,Master's,7.6,70.8,54.3,67.1,1,0
+APP_0052,21,Male,High School,0.0,70.3,76.5,60.6,0,0
+APP_0053,29,Female,Bachelor's,4.7,82.7,63.5,55.4,1,0
+APP_0054,42,Female,Master's,13.1,83.4,76.9,73.3,1,0
+APP_0055,37,Female,Bachelor's,9.0,92.1,61.8,57.7,1,0
+APP_0056,35,Female,Bachelor's,5.7,63.6,73.7,59.8,1,0
+APP_0057,40,Male,Bachelor's,9.3,54.2,96.8,65.4,1,0
+APP_0058,36,Female,Bachelor's,8.8,80.7,72.4,63.1,0,0
+APP_0059,42,Male,High School,9.0,62.2,64.6,56.3,1,0
+APP_0060,40,Male,Bachelor's,13.5,73.6,70.4,68.7,1,1
+APP_0061,44,Female,Bachelor's,16.7,60.1,59.2,60.0,1,0
+APP_0062,36,Male,PhD,9.5,70.2,89.8,82.9,1,1
+APP_0063,40,Female,PhD,12.7,66.1,79.6,69.6,1,0
+APP_0064,31,Female,Bachelor's,5.8,66.5,59.5,43.5,1,0
+APP_0065,29,Female,Bachelor's,7.1,67.8,60.3,47.5,1,0
+APP_0066,45,Female,Bachelor's,15.8,79.0,73.7,68.7,1,1
+APP_0067,35,Female,Bachelor's,6.8,84.8,79.7,70.6,0,1
+APP_0068,39,Male,Master's,9.0,83.4,61.6,68.0,1,1
+APP_0069,34,Male,Bachelor's,7.3,55.1,81.7,63.4,1,0
+APP_0070,29,Male,High School,5.1,74.0,66.9,60.9,1,0
+APP_0071,33,Male,High School,8.3,71.0,59.6,73.7,1,0
+APP_0072,43,Male,Bachelor's,11.4,74.0,67.3,70.0,1,1
+APP_0073,37,Female,Master's,8.7,75.9,90.5,69.3,1,1
+APP_0074,21,Male,Master's,1.6,73.3,56.7,59.7,0,1
+APP_0075,31,Male,Bachelor's,5.4,63.5,62.6,66.3,1,0
+APP_0076,46,Male,Bachelor's,13.1,74.3,82.1,73.9,1,1
+APP_0077,31,Male,PhD,5.9,89.6,76.2,83.2,0,1
+APP_0078,21,Female,Bachelor's,0.0,59.6,60.1,36.5,0,0
+APP_0079,47,Female,Master's,13.8,68.8,84.5,72.6,0,0
+APP_0080,38,Female,Master's,8.5,75.3,83.1,57.3,1,1
+APP_0081,32,Female,Bachelor's,6.7,59.8,73.7,53.6,1,0
+APP_0082,30,Male,Master's,3.6,54.4,65.1,64.5,1,0
+APP_0083,41,Female,Bachelor's,10.6,70.8,67.1,63.3,1,0
+APP_0084,29,Male,Master's,5.7,89.2,74.8,78.6,1,1
+APP_0085,41,Male,High School,9.5,70.2,56.2,59.6,1,1
+APP_0086,37,Male,Bachelor's,11.9,77.2,85.4,77.4,1,1
+APP_0087,35,Female,Bachelor's,8.9,50.9,88.1,64.6,0,1
+APP_0088,34,Male,High School,9.2,75.0,66.9,73.1,1,1
+APP_0089,32,Male,High School,6.0,69.2,71.7,71.7,1,0
+APP_0090,41,Male,Bachelor's,14.0,69.8,84.8,78.2,1,1
+APP_0091,27,Male,Bachelor's,5.1,72.5,89.3,73.1,1,0
+APP_0092,21,Female,Bachelor's,1.0,69.5,83.9,60.8,0,0
+APP_0093,37,Male,Bachelor's,9.1,62.2,53.8,61.6,1,0
+APP_0094,38,Male,PhD,11.3,84.4,72.8,77.9,1,1
+APP_0095,36,Male,PhD,10.8,93.1,80.8,78.0,1,1
+APP_0096,36,Female,Bachelor's,9.6,71.3,66.4,63.6,1,1
+APP_0097,31,Male,Bachelor's,5.0,61.4,87.6,71.3,1,1
+APP_0098,39,Male,Master's,9.6,74.9,89.7,76.7,1,1
+APP_0099,33,Male,Master's,6.5,83.5,64.1,76.7,0,1
+APP_0100,29,Female,Bachelor's,5.9,58.3,68.4,52.0,1,0
+APP_0101,31,Female,Master's,5.8,80.1,64.5,59.7,0,0
+APP_0102,48,Female,Bachelor's,17.0,71.8,72.0,67.7,1,0
+APP_0103,21,Male,Bachelor's,0.0,69.5,65.7,63.0,0,1
+APP_0104,37,Female,Master's,12.5,72.8,83.9,69.7,1,0
+APP_0105,21,Female,Master's,0.0,64.0,61.1,44.2,1,0
+APP_0106,32,Female,Master's,5.8,90.1,45.9,65.4,0,1
+APP_0107,30,Male,High School,5.8,53.3,52.0,49.2,1,0
+APP_0108,21,Male,Bachelor's,0.0,72.1,57.7,61.4,1,0
+APP_0109,36,Male,High School,7.2,87.2,62.0,71.7,1,1
+APP_0110,30,Female,Bachelor's,3.4,76.6,71.1,59.5,0,0
+APP_0111,21,Male,High School,0.4,50.3,55.3,54.2,0,0
+APP_0112,39,Male,Bachelor's,12.4,62.2,60.2,63.7,1,0
+APP_0113,43,Male,Bachelor's,12.9,68.1,63.2,71.9,1,1
+APP_0114,44,Female,Master's,16.0,82.9,64.4,66.4,1,1
+APP_0115,36,Male,Bachelor's,11.0,77.1,66.3,69.8,1,1
+APP_0116,33,Female,High School,6.3,55.1,62.2,53.7,1,0
+APP_0117,43,Female,Master's,14.7,71.1,82.0,70.4,1,1
+APP_0118,45,Female,High School,12.3,64.1,60.4,53.5,1,0
+APP_0119,41,Male,Master's,14.5,78.3,71.5,81.9,1,1
+APP_0120,26,Female,High School,4.2,87.8,62.0,55.1,0,0
+APP_0121,34,Female,Bachelor's,4.6,60.4,77.7,53.9,1,0
+APP_0122,36,Female,Master's,10.5,67.1,72.1,57.9,1,1
+APP_0123,21,Male,Bachelor's,0.8,55.7,78.8,63.3,1,0
+APP_0124,36,Male,Bachelor's,10.1,80.7,60.0,68.9,1,0
+APP_0125,49,Male,Master's,14.8,79.9,74.7,82.0,1,1
+APP_0126,38,Male,Bachelor's,7.2,62.6,64.8,65.9,1,0
+APP_0127,44,Male,Master's,11.8,74.5,61.9,69.1,1,1
+APP_0128,34,Male,Master's,6.4,66.2,71.6,75.4,1,1
+APP_0129,32,Male,PhD,7.5,81.4,92.0,77.7,1,1
+APP_0130,36,Female,Bachelor's,9.4,100.0,62.8,62.3,1,1
+APP_0131,27,Male,Bachelor's,3.9,75.5,68.1,70.9,1,1
+APP_0132,26,Female,Master's,2.1,70.5,57.6,37.6,1,0
+APP_0133,42,Female,Bachelor's,13.4,69.4,58.1,64.5,1,0
+APP_0134,43,Male,Bachelor's,10.5,60.2,63.8,65.0,1,0
+APP_0135,26,Female,Bachelor's,2.5,76.5,64.4,46.7,1,1
+APP_0136,40,Male,Bachelor's,12.7,83.0,68.4,72.4,1,1
+APP_0137,32,Female,Bachelor's,8.5,68.1,68.7,49.2,1,0
+APP_0138,35,Male,Bachelor's,9.3,86.3,54.8,72.9,1,1
+APP_0139,36,Female,High School,8.6,70.2,62.8,49.5,1,0
+APP_0140,40,Male,High School,6.7,76.8,73.4,74.2,1,0
+APP_0141,34,Male,PhD,7.3,81.2,,67.8,1,1
+APP_0142,43,Male,High School,11.1,69.9,66.3,67.7,1,0
+APP_0143,35,Female,High School,8.6,60.0,71.9,57.8,1,0
+APP_0144,37,Female,Bachelor's,8.2,71.2,63.0,59.3,1,0
+APP_0145,27,Male,Bachelor's,3.9,78.6,72.8,75.4,1,1
+APP_0146,49,Male,PhD,14.5,77.8,61.9,69.3,1,1
+APP_0147,36,Male,PhD,6.0,81.8,83.0,76.6,0,1
+APP_0148,38,Female,Bachelor's,10.5,63.0,75.3,56.3,1,0
+APP_0149,21,Male,Bachelor's,0.0,75.2,68.6,64.0,0,0
+APP_0150,27,Male,Bachelor's,3.6,72.8,80.5,66.0,0,0
+APP_0151,42,Female,High School,15.4,62.2,68.1,55.7,1,1
+APP_0152,35,Female,Bachelor's,10.4,71.9,65.5,57.4,1,0
+APP_0153,21,Male,Bachelor's,1.0,77.5,82.1,71.6,1,1
+APP_0154,40,Female,High School,9.9,57.7,87.9,61.6,1,0
+APP_0155,29,Male,Bachelor's,6.4,60.2,63.3,63.1,0,0
+APP_0156,43,Female,High School,12.0,71.7,69.1,61.6,1,1
+APP_0157,32,Male,High School,6.7,91.1,78.8,76.8,1,1
+APP_0158,34,Female,Bachelor's,6.5,64.5,69.5,55.3,0,0
+APP_0159,41,Female,Bachelor's,10.4,79.5,77.6,62.7,1,1
+APP_0160,27,Female,Bachelor's,3.8,72.4,77.1,61.0,1,0
+APP_0161,26,Male,High School,1.8,59.1,61.0,53.7,0,0
+APP_0162,32,Female,Bachelor's,8.8,74.9,75.3,64.0,1,0
+APP_0163,39,Male,Bachelor's,8.8,68.5,71.0,70.3,1,1
+APP_0164,23,Male,Master's,1.4,67.2,58.3,65.1,0,0
+APP_0165,21,Female,PhD,1.5,56.6,62.6,45.8,0,0
+APP_0166,39,Male,Bachelor's,9.5,73.4,64.8,69.9,1,0
+APP_0167,29,Female,Bachelor's,4.3,79.5,78.8,58.7,0,1
+APP_0168,30,Female,Master's,7.2,75.6,82.1,68.4,0,0
+APP_0169,21,Male,Master's,0.0,81.5,77.5,67.8,1,0
+APP_0170,28,Female,Bachelor's,4.2,76.0,73.9,51.2,1,0
+APP_0171,33,Male,High School,7.9,68.9,72.9,68.3,1,1
+APP_0172,40,Male,Bachelor's,9.1,66.8,74.0,70.8,1,0
+APP_0173,27,Male,Bachelor's,5.3,65.6,73.9,61.8,1,0
+APP_0174,45,Female,Bachelor's,12.0,60.0,77.0,59.7,1,0
+APP_0175,28,Male,Bachelor's,1.8,65.5,54.6,55.0,1,0
+APP_0176,28,Male,Bachelor's,5.7,72.5,62.1,64.4,1,0
+APP_0177,44,Male,Bachelor's,17.1,97.0,63.7,87.4,1,1
+APP_0178,35,Female,Bachelor's,,78.8,82.2,60.9,1,0
+APP_0179,29,Female,Master's,5.4,64.7,88.4,70.8,0,0
+APP_0180,32,Female,Bachelor's,7.5,57.1,48.9,44.1,1,0
+APP_0181,43,Female,Bachelor's,12.7,73.7,88.1,73.1,1,0
+APP_0182,44,Female,High School,11.2,80.4,70.8,66.4,1,0
+APP_0183,27,Male,Master's,4.3,70.7,81.6,61.4,1,0
+APP_0184,33,Male,Bachelor's,9.4,79.3,76.4,71.0,1,1
+APP_0185,34,Female,High School,5.3,65.8,82.3,56.1,0,0
+APP_0186,26,Female,Bachelor's,3.2,76.8,71.2,62.2,1,1
+APP_0187,33,Male,Master's,7.8,58.7,59.1,52.7,1,0
+APP_0188,33,Male,Master's,7.3,92.0,71.5,73.6,1,1
+APP_0189,41,Female,Master's,13.9,68.0,80.0,65.6,1,1
+APP_0190,42,Male,Bachelor's,9.4,81.9,69.1,77.0,1,1
+APP_0191,31,Female,Bachelor's,6.2,68.5,76.7,60.7,1,0
+APP_0192,31,Male,Bachelor's,4.7,69.1,69.0,60.1,1,1
+APP_0193,38,Male,Bachelor's,9.9,71.4,65.5,61.3,1,1
+APP_0194,29,Female,Master's,2.3,74.3,59.9,53.7,0,0
+APP_0195,37,Male,Bachelor's,10.3,79.0,67.7,80.8,1,1
+APP_0196,32,Male,Bachelor's,6.4,82.6,72.3,71.7,0,1
+APP_0197,26,Female,Master's,3.0,86.9,51.5,48.0,0,0
+APP_0198,26,Female,Bachelor's,3.9,73.2,61.6,50.5,1,0
+APP_0199,43,Male,High School,10.6,89.4,49.7,73.4,1,1
+APP_0200,32,Male,Bachelor's,9.8,74.8,65.3,69.4,1,0
+APP_0201,45,Female,Master's,12.3,89.9,86.3,83.4,1,1
+APP_0202,29,Female,PhD,3.6,80.0,61.4,59.8,1,0
+APP_0203,35,Male,Bachelor's,7.5,66.5,77.7,70.6,1,1
+APP_0204,50,Male,PhD,12.5,83.7,100.0,79.7,1,1
+APP_0205,25,Male,Master's,0.6,75.7,84.7,66.6,0,0
+APP_0206,21,Male,Master's,0.1,69.7,71.4,59.3,0,0
+APP_0207,42,Male,Master's,16.5,85.9,84.4,80.7,1,1
+APP_0208,27,Female,Bachelor's,5.8,80.1,56.3,56.2,0,0
+APP_0209,33,Male,Master's,7.4,74.9,56.9,66.3,1,0
+APP_0210,29,Male,Bachelor's,6.8,40.8,70.7,47.3,1,0
+APP_0211,35,Female,Master's,9.1,94.0,77.2,76.0,0,1
+APP_0212,26,Female,Bachelor's,0.4,64.2,79.1,52.5,0,0
+APP_0213,32,Male,Master's,8.4,67.2,67.3,68.6,1,0
+APP_0214,36,Female,PhD,7.5,66.4,76.6,62.5,1,0
+APP_0215,26,Female,Bachelor's,1.7,64.7,70.2,46.5,0,0
+APP_0216,28,Female,PhD,4.8,70.5,72.4,62.7,1,0
+APP_0217,30,Male,Bachelor's,4.5,62.4,68.9,61.2,1,0
+APP_0218,23,Male,Bachelor's,0.9,60.5,59.8,62.0,0,0
+APP_0219,30,Female,High School,4.9,73.0,70.5,52.4,1,0
+APP_0220,34,Male,Master's,8.3,97.1,74.9,89.4,1,1
+APP_0221,30,Male,Bachelor's,7.4,80.8,66.2,66.7,1,1
+APP_0222,31,Male,Bachelor's,6.0,83.0,76.8,87.7,1,1
+APP_0223,33,Female,Bachelor's,5.1,66.6,80.1,53.2,1,0
+APP_0224,28,Female,Bachelor's,2.9,70.1,75.8,61.1,0,0
+APP_0225,38,Male,Bachelor's,8.9,77.7,60.7,67.4,1,0
+APP_0226,43,Female,Master's,11.5,71.1,75.0,67.3,1,0
+APP_0227,30,Male,Master's,5.5,69.4,62.8,63.3,1,1
+APP_0228,36,Female,Master's,8.3,84.8,73.9,60.7,1,0
+APP_0229,31,Female,Bachelor's,3.6,81.0,60.2,41.2,1,0
+APP_0230,36,Male,PhD,8.3,79.5,87.7,92.2,1,1
+APP_0231,44,Male,Bachelor's,14.6,64.7,80.9,74.6,0,0
+APP_0232,37,Male,Bachelor's,9.7,70.7,82.9,60.7,1,0
+APP_0233,21,Female,High School,0.0,48.9,76.5,46.1,1,0
+APP_0234,36,Female,Bachelor's,6.3,72.2,67.5,60.1,1,0
+APP_0235,42,Female,Bachelor's,14.2,79.6,68.7,61.8,1,0
+APP_0236,31,Female,Master's,8.5,73.1,90.4,64.2,1,1
+APP_0237,40,Male,Bachelor's,12.0,77.9,70.5,75.7,1,1
+APP_0238,28,Female,High School,3.7,71.0,53.7,54.6,0,0
+APP_0239,22,Male,Master's,1.1,73.5,80.5,68.4,1,0
+APP_0240,34,Male,PhD,6.3,64.8,75.6,74.4,1,1
+APP_0241,21,Female,Bachelor's,0.0,64.3,83.1,59.2,0,0
+APP_0242,31,Female,Bachelor's,3.8,74.0,71.8,55.6,0,0
+APP_0243,42,Male,Bachelor's,11.9,91.9,72.0,74.3,1,1
+APP_0244,21,Female,Bachelor's,2.0,65.5,84.0,55.1,1,0
+APP_0245,24,Female,Bachelor's,2.3,74.4,53.4,51.2,1,0
+APP_0246,26,Female,Bachelor's,3.4,78.6,63.3,55.4,0,0
+APP_0247,33,Female,Master's,4.2,70.9,62.6,55.5,1,0
+APP_0248,30,Male,Bachelor's,5.1,82.6,47.8,67.3,1,0
+APP_0249,43,Male,Bachelor's,14.1,89.5,81.7,87.6,1,1
+APP_0250,40,Male,High School,11.6,86.6,64.5,75.4,1,1
+APP_0251,37,Female,PhD,9.3,84.3,84.3,73.4,0,1
+APP_0252,34,Female,Bachelor's,7.0,96.7,74.3,81.3,1,1
+APP_0253,36,Male,Bachelor's,10.4,67.8,77.7,65.4,1,1
+APP_0254,27,Male,High School,3.7,88.9,62.7,72.4,1,1
+APP_0255,39,Male,Master's,8.6,84.1,65.4,82.6,1,1
+APP_0256,25,Female,Master's,0.9,84.7,71.2,52.6,0,0
+APP_0257,39,Female,High School,7.7,66.0,77.9,64.3,1,0
+APP_0258,42,Male,Bachelor's,14.9,86.3,72.7,85.8,1,1
+APP_0259,35,Male,Bachelor's,7.4,87.2,63.6,65.6,1,0
+APP_0260,32,Female,Bachelor's,6.6,60.2,58.3,51.9,1,0
+APP_0261,36,Male,PhD,8.4,77.2,77.0,73.4,1,1
+APP_0262,21,Female,Bachelor's,0.1,44.6,62.5,37.3,0,0
+APP_0263,35,Male,Bachelor's,8.4,71.0,70.2,67.9,1,0
+APP_0264,32,Male,Master's,7.4,66.6,70.2,73.4,1,1
+APP_0265,33,Female,Master's,11.6,75.8,69.6,63.2,1,1
+APP_0266,38,Male,Bachelor's,7.3,100.0,73.5,79.7,1,1
+APP_0267,32,Male,Bachelor's,5.8,89.1,75.6,74.6,1,1
+APP_0268,25,Male,Bachelor's,1.1,52.7,88.0,60.4,1,0
+APP_0269,32,Male,Master's,5.7,79.8,79.6,69.0,1,1
+APP_0270,33,Male,Master's,4.0,81.2,87.3,74.0,1,1
+APP_0271,34,Male,Master's,8.8,72.6,64.9,69.2,1,1
+APP_0272,34,Male,Master's,6.0,76.1,56.1,66.2,1,0
+APP_0273,40,Male,Bachelor's,10.4,77.2,71.5,80.5,1,1
+APP_0274,25,Female,Bachelor's,1.0,53.6,76.9,48.8,0,0
+APP_0275,34,Female,High School,6.3,57.6,75.2,51.1,0,0
+APP_0276,42,Male,Master's,10.6,79.2,85.8,75.9,1,1
+APP_0277,21,Male,Bachelor's,3.0,70.1,43.7,55.7,1,0
+APP_0278,34,Male,Bachelor's,4.8,62.9,82.2,66.9,0,0
+APP_0279,29,Female,High School,4.0,58.5,70.8,49.7,1,0
+APP_0280,30,Female,Master's,4.3,72.1,56.1,51.8,1,0
+APP_0281,26,Male,Master's,1.5,80.4,77.8,72.8,1,0
+APP_0282,32,Male,Master's,4.7,72.5,73.3,69.4,0,1
+APP_0283,46,Male,Bachelor's,17.1,96.0,77.8,85.3,1,1
+APP_0284,24,Male,PhD,1.2,66.5,82.4,61.8,1,0
+APP_0285,25,Female,Master's,5.6,75.9,76.3,57.8,0,1
+APP_0286,24,Male,Master's,2.4,68.0,56.1,61.8,1,0
+APP_0287,45,Male,Master's,12.6,85.0,73.0,77.6,1,1
+APP_0288,30,Male,PhD,4.2,67.7,57.3,52.8,1,0
+APP_0289,33,Female,PhD,6.9,98.1,80.9,79.0,1,1
+APP_0290,30,Male,Bachelor's,5.6,53.2,83.9,60.1,1,0
+APP_0291,26,Female,Bachelor's,0.4,85.3,55.7,52.5,1,0
+APP_0292,31,Male,Bachelor's,5.0,71.4,63.0,66.4,0,0
+APP_0293,51,Female,Master's,18.7,88.9,67.7,68.9,1,1
+APP_0294,43,Male,Master's,14.4,94.1,70.5,70.2,1,1
+APP_0295,27,Female,High School,4.4,76.1,71.7,60.1,1,0
+APP_0296,38,Female,Bachelor's,10.0,66.3,67.1,64.0,1,1
+APP_0297,27,Female,PhD,4.2,82.2,80.0,67.6,0,0
+APP_0298,21,Female,Master's,0.0,89.6,80.7,52.7,0,0
+APP_0299,40,Female,PhD,12.0,72.1,87.2,79.9,1,0
+APP_0300,41,Female,Bachelor's,7.6,94.6,59.5,57.6,0,1
+APP_0301,41,Female,Master's,7.6,79.4,86.5,62.7,1,1
+APP_0302,30,Male,Master's,6.0,69.7,86.8,77.1,1,1
+APP_0303,32,Female,Bachelor's,5.7,61.6,85.5,60.8,1,0
+APP_0304,38,Male,Bachelor's,7.7,70.0,69.1,68.5,1,1
+APP_0305,36,Female,PhD,7.1,57.4,67.0,48.1,1,0
+APP_0306,30,Male,High School,5.0,63.1,57.9,65.2,1,0
+APP_0307,21,Male,Bachelor's,1.2,65.1,57.4,55.5,0,0
+APP_0308,34,Female,Master's,8.8,64.9,73.2,50.2,1,1
+APP_0309,41,Male,Master's,9.9,84.8,81.9,87.3,0,0
+APP_0310,24,Male,Bachelor's,1.3,65.6,81.5,66.3,1,1
+APP_0311,38,Male,Master's,11.4,71.3,69.1,77.5,1,0
+APP_0312,35,Male,Bachelor's,9.2,70.0,70.8,72.9,1,1
+APP_0313,38,Male,Master's,11.7,81.9,73.1,90.2,1,1
+APP_0314,39,Male,Bachelor's,12.8,76.7,66.1,72.1,1,1
+APP_0315,28,Male,Master's,3.4,65.0,78.5,65.8,0,0
+APP_0316,21,Male,Master's,0.6,71.7,73.8,67.8,0,0
+APP_0317,29,Male,Bachelor's,4.2,69.4,70.9,63.9,0,0
+APP_0318,39,Female,Bachelor's,9.7,61.8,75.0,62.2,1,1
+APP_0319,29,Male,Master's,5.4,70.8,78.0,55.0,1,0
+APP_0320,28,Female,High School,4.7,73.4,73.7,57.7,1,0
+APP_0321,21,Female,Bachelor's,0.3,73.2,59.7,48.2,0,0
+APP_0322,46,Male,Bachelor's,17.4,76.8,83.1,79.4,1,1
+APP_0323,39,Male,PhD,13.0,89.2,79.1,79.4,0,1
+APP_0324,39,Female,Bachelor's,11.1,64.5,67.5,62.3,1,0
+APP_0325,40,Female,Bachelor's,13.1,66.2,74.9,59.5,1,0
+APP_0326,37,Female,PhD,8.8,76.5,78.5,65.9,1,1
+APP_0327,31,Female,Bachelor's,3.7,85.3,80.1,64.4,1,0
+APP_0328,32,Female,Bachelor's,5.2,72.4,59.4,55.2,1,0
+APP_0329,30,Female,Bachelor's,5.6,68.0,83.2,67.4,1,0
+APP_0330,52,Male,Bachelor's,16.6,94.8,74.0,85.2,1,1
+APP_0331,37,Female,Bachelor's,8.6,70.0,65.9,61.4,1,0
+APP_0332,30,Male,Master's,5.1,97.0,66.4,76.8,1,1
+APP_0333,36,Female,High School,7.4,63.8,58.6,48.2,1,0
+APP_0334,26,Female,Master's,2.5,61.1,53.5,42.5,0,0
+APP_0335,44,Male,Bachelor's,14.3,75.3,79.8,76.8,1,0
+APP_0336,28,Female,Bachelor's,4.5,67.5,89.4,64.2,1,1
+APP_0337,37,Male,Bachelor's,10.0,65.5,55.3,63.6,1,0
+APP_0338,41,Female,Bachelor's,14.1,100.0,,67.9,1,0
+APP_0339,36,Male,Master's,6.9,78.2,79.9,73.8,1,0
+APP_0340,34,Female,Bachelor's,7.0,76.8,70.0,52.5,1,1
+APP_0341,33,Male,Bachelor's,9.5,68.8,79.7,72.3,1,0
+APP_0342,33,Female,Bachelor's,4.3,63.9,68.5,51.7,1,0
+APP_0343,29,Female,Master's,4.1,83.6,65.6,67.8,1,1
+APP_0344,30,Female,Bachelor's,5.8,53.5,67.8,55.2,1,0
+APP_0345,44,Female,Master's,11.8,66.3,50.3,47.4,1,0
+APP_0346,32,Female,Bachelor's,4.3,67.4,58.1,50.3,0,0
+APP_0347,27,Female,Bachelor's,3.5,83.6,78.7,64.3,0,1
+APP_0348,29,Male,Master's,5.4,69.8,83.8,70.4,0,0
+APP_0349,41,Female,Bachelor's,15.7,82.4,87.6,72.9,1,1
+APP_0350,38,Male,High School,12.1,72.8,74.6,73.5,1,0
+APP_0351,37,Female,PhD,5.9,90.7,51.5,67.3,1,0
+APP_0352,31,Male,Bachelor's,6.4,54.8,63.9,56.5,1,0
+APP_0353,37,Female,Bachelor's,10.2,81.9,84.8,72.5,1,0
+APP_0354,28,Female,Bachelor's,2.8,66.9,85.2,45.3,0,0
+APP_0355,31,Male,Bachelor's,5.5,80.6,83.6,80.2,1,1
+APP_0356,40,Female,Master's,12.7,70.3,72.1,68.6,1,1
+APP_0357,39,Female,High School,10.4,71.5,56.6,50.6,1,0
+APP_0358,26,Female,PhD,6.9,76.8,74.0,59.0,0,0
+APP_0359,27,Male,Master's,2.5,61.2,71.0,62.7,1,0
+APP_0360,34,Female,PhD,7.1,64.5,90.1,62.8,1,1
+APP_0361,45,Female,Master's,12.7,72.8,76.7,67.9,1,1
+APP_0362,21,Male,PhD,0.7,74.9,72.4,63.7,1,1
+APP_0363,35,Male,Bachelor's,10.1,66.1,72.3,79.1,1,0
+APP_0364,23,Male,Bachelor's,0.3,63.7,72.1,56.6,0,0
+APP_0365,28,Female,Bachelor's,4.1,50.1,75.7,62.0,0,0
+APP_0366,30,Male,Master's,3.1,68.3,63.8,67.4,1,0
+APP_0367,30,Female,Bachelor's,3.0,79.8,58.5,57.6,0,0
+APP_0368,29,Female,Master's,6.3,81.8,85.9,62.5,0,1
+APP_0369,33,Male,High School,5.7,67.1,51.6,63.0,1,0
+APP_0370,29,Female,Master's,0.9,73.2,86.7,62.5,0,0
+APP_0371,22,Female,Bachelor's,2.8,60.3,49.9,31.2,1,0
+APP_0372,39,Male,PhD,8.1,95.7,69.0,72.2,0,1
+APP_0373,38,Male,Bachelor's,10.2,95.9,81.3,87.6,1,1
+APP_0374,39,Male,Bachelor's,11.0,76.4,71.9,74.1,1,1
+APP_0375,22,Male,Master's,0.4,97.5,57.0,65.9,1,1
+APP_0376,35,Male,Master's,8.7,68.9,77.3,77.0,1,1
+APP_0377,38,Female,Master's,8.4,62.7,73.6,52.4,1,0
+APP_0378,26,Male,PhD,0.9,66.2,70.2,58.5,1,0
+APP_0379,33,Male,Bachelor's,6.0,68.9,63.9,60.9,1,1
+APP_0380,32,Female,Master's,8.2,100.0,72.5,74.5,0,0
+APP_0381,46,Female,Bachelor's,14.4,74.1,67.2,53.9,1,1
+APP_0382,47,Female,Bachelor's,13.1,67.1,96.9,68.3,1,1
+APP_0383,21,Female,Bachelor's,0.0,57.6,65.6,35.5,1,0
+APP_0384,51,Male,High School,16.4,87.5,68.0,77.3,1,1
+APP_0385,26,Male,Bachelor's,3.7,80.1,63.9,70.4,1,0
+APP_0386,40,Female,Master's,13.3,74.2,92.4,75.8,1,1
+APP_0387,40,Female,Bachelor's,11.4,55.3,55.6,46.0,1,0
+APP_0388,26,Female,PhD,3.4,63.5,76.8,56.6,1,0
+APP_0389,37,Male,Bachelor's,8.9,91.3,68.7,77.0,1,1
+APP_0390,32,Female,Bachelor's,6.0,78.4,55.9,61.4,0,0
+APP_0391,37,Female,Master's,7.9,76.2,64.6,58.0,1,1
+APP_0392,35,Male,Bachelor's,7.3,91.7,73.7,63.7,1,1
+APP_0393,42,Female,High School,14.8,94.9,62.5,73.9,1,1
+APP_0394,34,Female,Master's,4.7,72.9,74.2,55.7,1,0
+APP_0395,32,Male,High School,3.6,66.3,84.6,67.4,1,0
+APP_0396,41,Male,High School,13.1,67.1,72.3,73.6,1,0
+APP_0397,37,Female,Master's,12.1,75.5,59.7,53.1,1,0
+APP_0398,38,Male,High School,,54.3,60.5,59.3,1,0
+APP_0399,28,Male,Master's,5.7,58.3,69.1,64.0,0,0
+APP_0400,25,Male,Master's,3.7,54.5,67.8,59.3,0,1
+APP_0401,29,Male,Bachelor's,5.8,82.4,71.6,69.5,1,1
+APP_0402,29,Female,Bachelor's,2.7,52.5,72.1,51.8,0,0
+APP_0403,39,Female,High School,8.6,90.5,86.3,68.6,1,1
+APP_0404,40,Male,Master's,13.4,71.7,74.7,71.7,1,1
+APP_0405,32,Female,High School,6.1,86.5,56.6,57.6,1,0
+APP_0406,43,Female,PhD,14.0,79.0,88.4,74.0,1,1
+APP_0407,43,Male,Bachelor's,9.4,57.1,83.9,68.2,1,0
+APP_0408,35,Female,Master's,9.0,89.8,75.5,75.6,1,0
+APP_0409,27,Male,Bachelor's,,84.5,66.9,71.5,1,1
+APP_0410,44,Female,Bachelor's,15.5,68.3,79.7,65.2,1,0
+APP_0411,33,Female,Bachelor's,10.0,70.5,69.4,61.3,1,0
+APP_0412,34,Female,,6.0,61.7,49.5,48.8,0,0
+APP_0413,31,Male,PhD,5.7,75.7,79.6,73.9,1,1
+APP_0414,27,Female,High School,3.2,67.4,76.0,46.0,1,0
+APP_0415,22,Male,High School,0.0,60.3,80.4,66.8,1,0
+APP_0416,38,Male,Bachelor's,12.8,56.9,65.2,65.6,1,1
+APP_0417,27,Male,Bachelor's,3.3,63.2,71.4,65.6,0,0
+APP_0418,55,Female,Master's,21.9,92.7,80.1,73.1,1,1
+APP_0419,25,Male,PhD,4.4,73.9,74.4,59.6,1,1
+APP_0420,24,Female,Master's,3.4,68.9,72.3,43.1,0,0
+APP_0421,37,Female,Bachelor's,12.0,65.6,72.6,56.2,1,0
+APP_0422,44,Male,Bachelor's,15.0,71.1,75.4,77.4,1,1
+APP_0423,33,Male,Master's,8.0,90.4,80.2,87.6,0,1
+APP_0424,37,Male,Bachelor's,12.2,63.6,84.5,76.6,1,1
+APP_0425,21,Female,Master's,1.0,78.3,62.8,47.4,0,0
+APP_0426,28,Female,Bachelor's,2.4,69.2,67.1,47.8,0,0
+APP_0427,25,Male,Bachelor's,0.9,70.2,64.1,67.0,0,0
+APP_0428,21,Female,Master's,0.7,62.8,64.6,40.0,0,0
+APP_0429,34,Male,Bachelor's,7.0,68.2,54.3,71.6,1,1
+APP_0430,21,Female,PhD,0.0,72.9,72.2,62.4,0,1
+APP_0431,23,Female,Bachelor's,1.7,62.7,73.4,61.4,1,0
+APP_0432,29,Female,High School,3.8,70.1,65.8,54.8,0,0
+APP_0433,27,Female,Bachelor's,4.9,75.2,69.6,55.7,1,0
+APP_0434,36,Female,Bachelor's,9.6,96.5,75.5,74.6,1,0
+APP_0435,35,Male,Bachelor's,8.9,76.2,85.2,82.4,1,0
+APP_0436,39,Male,High School,10.3,51.1,65.4,57.8,1,0
+APP_0437,38,Male,Master's,7.1,87.2,,66.1,1,1
+APP_0438,41,Male,Master's,12.6,76.7,73.5,75.0,1,1
+APP_0439,33,Female,Bachelor's,7.0,93.0,89.3,70.4,1,1
+APP_0440,35,Female,Bachelor's,9.8,89.3,59.8,70.3,1,1
+APP_0441,37,Female,Bachelor's,10.4,69.0,78.1,59.9,1,0
+APP_0442,34,Male,Master's,10.6,85.0,85.3,83.6,1,1
+APP_0443,30,Female,Bachelor's,7.8,66.2,47.1,52.6,0,0
+APP_0444,31,Male,High School,6.1,68.3,72.2,73.5,1,0
+APP_0445,27,Male,Bachelor's,0.1,74.2,74.1,66.0,1,1
+APP_0446,36,Female,Bachelor's,10.8,86.2,69.1,69.1,1,1
+APP_0447,32,Female,Bachelor's,5.6,80.3,63.5,52.8,0,0
+APP_0448,28,Female,High School,2.0,66.2,60.8,52.8,1,0
+APP_0449,28,Male,PhD,2.8,100.0,69.7,82.8,0,1
+APP_0450,24,Female,Bachelor's,1.4,64.1,65.5,38.7,0,0
+APP_0451,40,Male,Bachelor's,13.9,59.9,68.0,76.1,1,1
+APP_0452,34,Female,Bachelor's,7.2,57.2,67.1,47.5,1,0
+APP_0453,27,Female,Bachelor's,5.4,86.3,81.8,70.2,0,0
+APP_0454,39,Male,Bachelor's,9.7,73.0,59.3,67.8,1,0
+APP_0455,29,Male,Bachelor's,3.8,71.3,51.8,58.2,0,0
+APP_0456,23,Male,Bachelor's,0.9,61.9,80.4,61.8,1,0
+APP_0457,40,Female,Master's,11.4,73.2,72.1,58.4,1,0
+APP_0458,29,Male,Bachelor's,5.2,62.4,65.9,64.0,1,0
+APP_0459,30,Female,PhD,6.5,82.5,73.2,61.9,0,0
+APP_0460,33,Female,Bachelor's,6.3,70.4,72.3,51.2,1,0
+APP_0461,41,Female,Bachelor's,13.2,80.8,67.4,60.2,1,1
+APP_0462,33,Male,PhD,9.3,83.1,80.3,72.8,1,1
+APP_0463,24,Female,Master's,1.3,66.4,60.8,44.5,0,0
+APP_0464,37,Male,Bachelor's,8.3,57.5,67.9,65.3,0,0
+APP_0465,30,Female,Master's,,56.5,49.2,37.4,0,0
+APP_0466,47,Female,Bachelor's,15.4,100.0,85.1,85.0,1,1
+APP_0467,33,Female,Bachelor's,7.3,87.6,68.8,63.9,1,0
+APP_0468,21,Female,Master's,1.6,85.2,77.3,60.2,0,1
+APP_0469,36,Male,Master's,8.5,68.9,77.7,71.7,1,0
+APP_0470,47,Male,Bachelor's,13.9,76.8,78.4,85.3,1,1
+APP_0471,44,Male,Bachelor's,12.9,67.5,72.4,65.3,1,1
+APP_0472,46,Male,Bachelor's,12.8,62.2,76.4,79.7,1,0
+APP_0473,26,Male,High School,2.7,59.7,57.3,59.6,0,0
+APP_0474,40,Male,PhD,8.9,93.2,63.4,76.6,0,1
+APP_0475,28,Male,Bachelor's,2.1,77.3,67.7,71.5,1,1
+APP_0476,35,Male,Bachelor's,10.1,63.9,64.7,64.4,1,0
+APP_0477,24,Male,Bachelor's,1.5,64.7,82.8,66.9,1,0
+APP_0478,28,Female,Bachelor's,4.1,77.7,73.2,56.4,0,0
+APP_0479,28,Female,Bachelor's,3.2,63.2,62.0,52.8,1,0
+APP_0480,39,Male,PhD,13.0,82.9,73.8,75.6,1,1
+APP_0481,39,Male,Master's,11.5,82.3,75.4,78.8,1,1
+APP_0482,35,Male,Master's,7.3,79.2,71.9,76.1,1,1
+APP_0483,23,Female,Bachelor's,2.9,71.7,71.7,60.2,0,0
+APP_0484,31,Male,Bachelor's,5.7,64.1,70.7,60.3,0,0
+APP_0485,28,Male,High School,5.4,62.0,54.0,60.7,0,0
+APP_0486,39,Male,Bachelor's,13.0,64.2,51.0,57.7,1,0
+APP_0487,41,Male,Bachelor's,12.8,59.6,68.7,56.7,0,0
+APP_0488,41,Male,Master's,13.6,78.3,80.4,76.0,1,1
+APP_0489,28,Female,Master's,5.3,82.3,68.2,64.4,0,0
+APP_0490,21,Female,Bachelor's,1.5,53.6,80.9,49.5,0,0
+APP_0491,21,Female,Bachelor's,1.4,70.8,68.0,49.2,0,0
+APP_0492,43,Female,Master's,12.6,87.1,88.0,76.1,1,0
+APP_0493,30,Female,Bachelor's,7.9,53.2,82.3,55.8,0,0
+APP_0494,28,Male,PhD,3.9,72.9,83.9,74.6,1,1
+APP_0495,45,Female,Bachelor's,11.3,92.2,59.9,58.6,1,0
+APP_0496,42,Female,High School,12.3,78.4,70.5,65.0,1,1
+APP_0497,33,Male,Bachelor's,8.9,53.6,83.3,68.3,0,0
+APP_0498,31,Female,PhD,7.7,85.3,77.4,60.3,0,0
+APP_0499,32,Male,Bachelor's,5.1,62.7,75.3,58.1,0,1
+APP_0500,35,Male,Master's,7.9,82.8,58.9,67.9,1,1
+APP_0501,45,Female,Bachelor's,13.7,69.3,92.0,69.9,1,1
+APP_0502,36,Female,Bachelor's,6.5,71.0,62.4,54.4,1,0
+APP_0503,38,Female,,11.2,72.2,54.0,53.1,1,0
+APP_0504,41,Male,Bachelor's,11.8,75.3,68.6,70.8,1,0
+APP_0505,25,Female,High School,2.3,59.7,42.3,36.2,0,0
+APP_0506,38,Female,Bachelor's,6.9,69.5,59.6,54.5,1,0
+APP_0507,31,Male,Master's,6.8,62.4,98.0,81.3,1,1
+APP_0508,21,Female,Bachelor's,0.0,72.2,64.2,38.6,0,0
+APP_0509,21,Male,Bachelor's,2.1,70.3,54.5,60.7,1,1
+APP_0510,26,Male,PhD,,56.3,72.4,56.5,0,1
+APP_0511,37,Male,Master's,8.0,86.0,63.8,75.7,1,1
+APP_0512,34,Female,Master's,8.4,74.0,81.6,70.6,1,0
+APP_0513,34,Male,Master's,8.1,77.4,63.9,65.8,1,1
+APP_0514,47,Male,Master's,12.5,86.8,77.1,86.8,1,1
+APP_0515,24,Male,Bachelor's,4.2,73.4,58.0,55.9,1,0
+APP_0516,33,Male,Bachelor's,5.8,83.3,96.0,82.8,1,1
+APP_0517,35,Male,Master's,7.5,72.2,77.7,70.9,1,1
+APP_0518,28,Female,Master's,1.0,81.6,68.9,56.6,1,0
+APP_0519,33,Male,PhD,5.8,78.4,71.1,65.7,1,1
+APP_0520,21,Female,Bachelor's,0.0,72.3,62.5,51.3,1,0
+APP_0521,43,Female,Bachelor's,10.1,78.3,63.9,69.2,0,1
+APP_0522,28,Male,Bachelor's,3.7,82.6,61.4,62.0,1,1
+APP_0523,48,Male,Bachelor's,9.9,81.5,88.2,83.1,1,1
+APP_0524,33,Female,Bachelor's,6.4,66.8,64.7,57.7,1,0
+APP_0525,40,Male,Master's,10.2,70.4,52.3,62.6,1,0
+APP_0526,33,Male,Bachelor's,8.4,72.4,59.3,72.8,1,0
+APP_0527,33,Female,High School,6.1,60.3,77.4,53.1,0,0
+APP_0528,29,Female,Bachelor's,2.7,57.8,66.4,46.4,1,0
+APP_0529,34,Female,Master's,7.8,53.1,71.4,46.5,1,0
+APP_0530,35,Male,PhD,6.8,61.5,86.1,70.8,1,0
+APP_0531,27,Female,Bachelor's,2.0,89.2,60.9,57.4,0,0
+APP_0532,32,Female,Bachelor's,8.5,66.1,77.3,63.0,1,0
+APP_0533,29,Male,Bachelor's,5.7,91.0,63.3,69.7,1,1
+APP_0534,50,Female,Bachelor's,14.4,81.3,78.8,66.5,1,1
+APP_0535,32,Male,High School,7.6,68.8,64.7,68.1,1,1
+APP_0536,44,Male,Master's,15.0,64.7,72.8,78.1,1,1
+APP_0537,32,Female,PhD,7.6,78.4,82.9,69.4,1,1
+APP_0538,35,Male,Bachelor's,8.0,92.5,78.3,90.5,1,0
+APP_0539,23,Male,Bachelor's,0.0,83.4,66.3,68.5,0,0
+APP_0540,30,Female,High School,3.9,69.6,62.6,54.1,1,1
+APP_0541,35,Female,Bachelor's,12.3,63.5,88.3,69.4,1,0
+APP_0542,44,Female,Bachelor's,14.9,67.4,79.1,71.6,1,1
+APP_0543,35,Female,Master's,8.9,67.3,69.2,63.8,1,0
+APP_0544,43,Female,High School,10.4,84.7,63.1,58.5,1,1
+APP_0545,38,Male,Master's,10.0,94.1,83.7,89.8,1,1
+APP_0546,45,Male,Bachelor's,15.2,79.7,74.5,79.4,1,1
+APP_0547,33,Male,Master's,5.7,70.8,70.4,66.1,1,1
+APP_0548,50,Male,Master's,13.3,95.6,75.8,76.4,1,1
+APP_0549,30,Female,Bachelor's,8.9,63.0,74.5,50.1,1,0
+APP_0550,27,Male,Bachelor's,6.1,71.8,69.6,65.8,1,1
+APP_0551,24,Male,Master's,1.0,75.6,82.4,62.1,1,0
+APP_0552,50,Male,Bachelor's,15.3,68.7,85.9,76.1,1,1
+APP_0553,39,Male,High School,9.5,64.0,74.6,72.8,1,0
+APP_0554,31,Female,Bachelor's,5.6,63.4,83.7,55.6,1,0
+APP_0555,42,Male,Bachelor's,12.9,90.9,72.6,82.5,1,1
+APP_0556,38,Male,Master's,11.9,98.4,81.1,83.0,1,1
+APP_0557,47,Male,Bachelor's,14.3,78.2,83.0,82.2,1,1
+APP_0558,22,Male,High School,0.4,61.5,,63.2,0,0
+APP_0559,31,Female,Bachelor's,6.2,65.0,79.3,50.9,0,0
+APP_0560,30,Male,Master's,4.2,73.0,77.8,65.7,0,1
+APP_0561,21,Male,Master's,,64.7,89.8,61.1,0,0
+APP_0562,41,Male,High School,11.6,71.1,64.7,72.9,1,1
+APP_0563,31,Female,Bachelor's,6.3,75.7,68.7,59.4,1,0
+APP_0564,38,Female,Bachelor's,11.1,70.5,69.7,60.8,1,0
+APP_0565,50,Female,Bachelor's,20.2,79.1,71.4,65.5,1,1
+APP_0566,30,Female,Bachelor's,7.0,70.0,50.6,51.5,1,0
+APP_0567,30,Female,High School,4.0,63.5,81.1,57.8,0,0
+APP_0568,34,Male,High School,5.4,63.1,57.6,56.3,1,0
+APP_0569,40,Male,Master's,10.4,85.3,75.3,76.1,1,1
+APP_0570,29,Female,Bachelor's,2.9,50.4,54.8,39.3,1,0
+APP_0571,28,Male,Master's,2.7,88.4,77.2,73.4,0,1
+APP_0572,41,Female,High School,12.7,74.3,62.6,71.1,1,0
+APP_0573,36,Male,Bachelor's,9.8,80.3,60.1,69.0,1,1
+APP_0574,21,Female,Bachelor's,0.2,74.8,70.0,54.6,0,1
+APP_0575,24,Female,Master's,2.9,64.6,64.0,51.4,1,0
+APP_0576,44,Male,Master's,12.5,69.1,68.6,78.4,1,1
+APP_0577,36,Female,Bachelor's,7.4,61.3,72.3,50.8,1,0
+APP_0578,28,Female,Master's,4.5,70.6,79.6,65.6,1,1
+APP_0579,32,Female,Bachelor's,7.6,79.7,62.5,58.3,1,0
+APP_0580,33,Male,Bachelor's,7.8,66.3,60.8,76.0,1,0
+APP_0581,38,Male,High School,8.4,76.3,69.2,73.2,1,0
+APP_0582,23,Female,Bachelor's,0.0,42.1,73.4,34.4,0,0
+APP_0583,27,Male,Bachelor's,0.6,63.4,82.8,63.1,0,1
+APP_0584,35,Male,Master's,7.8,87.7,62.0,79.6,1,1
+APP_0585,32,Female,Bachelor's,3.5,67.7,66.0,52.1,0,0
+APP_0586,37,Female,Bachelor's,12.0,66.7,84.0,65.4,1,0
+APP_0587,24,Male,Bachelor's,2.8,62.1,88.7,71.4,1,1
+APP_0588,36,Male,Bachelor's,8.5,41.2,61.0,51.9,1,0
+APP_0589,41,Male,Bachelor's,12.8,65.3,65.1,67.4,1,1
+APP_0590,37,Male,PhD,12.3,92.7,80.1,80.9,1,1
+APP_0591,34,Female,Master's,5.2,67.5,66.0,61.8,0,0
+APP_0592,32,Male,Bachelor's,4.3,65.1,61.9,54.1,1,0
+APP_0593,27,Male,Master's,2.3,47.1,73.2,56.0,1,0
+APP_0594,32,Female,Bachelor's,6.3,54.3,85.7,58.4,1,0
+APP_0595,42,Male,High School,13.4,85.9,57.6,74.2,1,0
+APP_0596,32,Male,Bachelor's,7.2,78.5,85.5,71.2,1,1
+APP_0597,27,Female,Bachelor's,4.4,56.5,63.8,41.9,1,0
+APP_0598,29,Female,Bachelor's,4.4,63.5,73.0,56.0,0,0
+APP_0599,34,Female,Master's,9.5,76.3,89.2,65.6,1,0
+APP_0600,30,Female,Bachelor's,4.8,57.8,72.9,40.9,0,0
+APP_0601,36,Male,Master's,8.3,54.8,69.9,64.5,1,0
+APP_0602,37,Female,Master's,7.2,73.4,79.7,58.2,1,0
+APP_0603,39,Female,Master's,9.0,82.3,71.4,68.0,1,0
+APP_0604,43,Female,Bachelor's,14.8,83.6,78.4,69.7,1,1
+APP_0605,40,Female,Master's,10.8,86.7,71.7,67.1,1,0
+APP_0606,26,Female,Bachelor's,2.5,52.4,77.5,49.0,1,0
+APP_0607,26,Female,Bachelor's,3.8,70.3,55.4,43.3,0,0
+APP_0608,32,Male,Bachelor's,7.4,69.4,60.5,60.2,1,0
+APP_0609,30,Female,PhD,4.0,74.9,59.3,51.3,1,0
+APP_0610,25,Male,Bachelor's,0.8,65.3,67.7,53.7,1,1
+APP_0611,30,Female,Bachelor's,4.4,63.1,54.2,49.6,1,0
+APP_0612,30,Female,Master's,6.4,42.8,65.3,42.0,0,0
+APP_0613,28,Female,Bachelor's,3.6,81.7,58.2,47.4,0,0
+APP_0614,31,Female,Master's,4.2,76.4,86.3,60.9,1,0
+APP_0615,41,Male,Bachelor's,14.0,61.2,63.0,66.5,1,0
+APP_0616,34,Female,Bachelor's,8.9,78.2,58.2,55.7,1,0
+APP_0617,51,Female,Bachelor's,13.8,72.0,75.3,66.7,1,1
+APP_0618,34,Male,Bachelor's,6.2,66.9,87.0,75.1,1,0
+APP_0619,31,Male,High School,7.4,61.1,67.4,75.4,0,1
+APP_0620,33,Male,High School,6.3,74.0,67.8,73.8,1,0
+APP_0621,35,Female,Bachelor's,7.5,63.9,83.5,52.1,1,0
+APP_0622,36,Male,Master's,8.6,64.5,81.8,69.6,1,0
+APP_0623,48,Female,Master's,19.2,95.3,81.0,75.3,1,1
+APP_0624,27,Male,Bachelor's,4.1,68.0,63.6,64.8,0,0
+APP_0625,39,Female,High School,13.6,72.0,75.3,60.0,1,0
+APP_0626,34,Male,Bachelor's,8.0,79.9,57.2,65.3,1,1
+APP_0627,22,Female,Master's,1.3,63.9,64.2,41.2,0,0
+APP_0628,39,Male,Master's,11.8,73.3,88.4,77.5,1,1
+APP_0629,42,Female,Bachelor's,13.7,79.8,85.8,69.1,1,1
+APP_0630,27,Female,Bachelor's,4.3,53.8,73.9,48.0,1,0
+APP_0631,33,Female,PhD,9.5,82.0,56.0,53.3,1,0
+APP_0632,21,Female,Master's,0.4,62.3,58.1,48.5,1,0
+APP_0633,24,Male,High School,2.4,74.7,60.0,64.2,1,0
+APP_0634,41,Male,Master's,9.5,82.4,71.6,68.6,0,1
+APP_0635,30,Male,High School,6.3,72.8,55.7,63.0,1,0
+APP_0636,25,Male,High School,1.7,48.3,64.1,43.8,0,0
+APP_0637,35,Female,Master's,,75.1,90.8,75.8,1,1
+APP_0638,29,Female,Bachelor's,4.9,58.1,73.7,59.9,1,0
+APP_0639,30,Female,Bachelor's,6.5,71.2,72.5,58.0,1,1
+APP_0640,38,Female,PhD,9.9,55.6,65.3,47.8,1,0
+APP_0641,25,Female,Master's,1.6,54.9,54.2,36.8,1,0
+APP_0642,26,Female,High School,2.7,78.4,54.7,48.9,0,0
+APP_0643,34,Male,Bachelor's,7.5,76.1,53.8,64.1,1,0
+APP_0644,40,Male,Master's,12.9,75.3,75.3,83.4,1,0
+APP_0645,42,Female,,14.3,67.5,76.8,68.1,1,1
+APP_0646,28,Female,PhD,5.7,65.6,64.3,57.0,1,0
+APP_0647,40,Male,Master's,12.0,80.5,75.7,79.7,1,1
+APP_0648,27,Male,High School,3.5,62.8,81.9,60.4,1,1
+APP_0649,46,Female,Bachelor's,11.5,91.3,91.6,74.7,1,1
+APP_0650,25,Male,Master's,1.7,69.2,78.3,66.2,1,1
+APP_0651,43,Male,PhD,12.1,82.1,74.5,73.1,1,0
+APP_0652,28,Female,High School,6.2,53.8,75.6,53.4,0,0
+APP_0653,47,Female,High School,17.5,72.5,,72.8,1,1
+APP_0654,37,Male,Master's,10.0,78.9,53.4,70.7,1,1
+APP_0655,26,Female,High School,5.1,63.7,82.6,60.3,1,0
+APP_0656,29,Male,High School,3.8,61.6,61.9,49.0,0,0
+APP_0657,39,Female,Master's,13.1,82.6,69.2,73.5,1,1
+APP_0658,41,Male,Master's,10.5,93.3,70.1,72.9,1,1
+APP_0659,32,Female,Master's,3.9,74.3,74.6,57.3,1,0
+APP_0660,33,Male,Master's,7.4,87.2,61.5,75.2,1,0
+APP_0661,38,Male,Bachelor's,9.2,80.0,68.4,75.2,1,0
+APP_0662,34,Female,PhD,8.5,90.3,80.2,64.7,0,1
+APP_0663,24,Male,Bachelor's,1.5,61.6,70.7,54.1,0,0
+APP_0664,27,Male,Bachelor's,2.8,66.8,72.8,65.2,0,0
+APP_0665,35,Male,Master's,9.8,74.7,70.2,74.9,1,1
+APP_0666,42,Female,Master's,12.3,84.3,81.2,66.5,1,1
+APP_0667,45,Female,Master's,15.4,89.1,86.0,77.9,1,1
+APP_0668,39,Female,Bachelor's,12.1,76.8,82.2,61.7,1,0
+APP_0669,35,Male,PhD,5.9,86.3,78.3,79.9,1,1
+APP_0670,38,Male,Bachelor's,11.5,69.1,81.4,71.4,1,1
+APP_0671,28,Male,Master's,5.0,82.8,80.5,75.8,1,1
+APP_0672,32,Female,PhD,7.9,89.2,100.0,77.1,1,1
+APP_0673,27,Female,Bachelor's,3.5,76.6,81.4,67.1,0,0
+APP_0674,24,Female,Master's,2.8,73.4,70.1,56.2,1,0
+APP_0675,35,Female,Master's,11.6,85.6,64.9,63.1,1,0
+APP_0676,34,Male,Master's,10.4,67.9,71.0,72.2,1,1
+APP_0677,38,Female,Master's,8.6,78.1,69.7,72.7,1,1
+APP_0678,37,Male,Master's,11.9,81.5,79.3,84.3,1,1
+APP_0679,35,Male,High School,7.6,55.4,61.7,58.8,1,0
+APP_0680,37,Male,Bachelor's,6.8,76.7,82.3,70.9,0,1
+APP_0681,33,Male,PhD,3.6,62.4,59.4,54.4,1,0
+APP_0682,36,Male,PhD,5.7,72.5,57.7,66.4,1,1
+APP_0683,28,Male,PhD,3.3,75.7,71.8,63.1,0,0
+APP_0684,36,Male,High School,8.7,62.4,60.6,62.6,1,0
+APP_0685,38,Female,Bachelor's,6.7,72.6,57.8,60.7,1,0
+APP_0686,28,Male,Master's,5.9,74.8,65.7,67.9,1,1
+APP_0687,33,Male,Master's,8.3,67.2,65.3,60.6,1,0
+APP_0688,29,Female,High School,6.8,74.7,68.5,69.4,1,0
+APP_0689,29,Female,Bachelor's,4.5,62.1,63.4,58.0,0,0
+APP_0690,25,Female,Bachelor's,1.2,91.9,63.0,61.1,0,0
+APP_0691,42,Male,Bachelor's,11.5,73.9,72.0,80.6,1,0
+APP_0692,41,Female,Bachelor's,14.0,64.5,83.0,63.1,1,0
+APP_0693,37,Male,High School,8.9,59.9,83.8,74.1,0,1
+APP_0694,47,Male,High School,12.4,84.7,71.8,77.0,1,1
+APP_0695,32,Female,PhD,5.3,72.4,76.1,52.3,1,0
+APP_0696,55,Female,Master's,21.6,70.8,75.7,77.3,1,1
+APP_0697,31,Female,PhD,8.5,87.9,79.8,62.9,1,0
+APP_0698,35,Female,Bachelor's,8.3,68.4,74.8,61.1,1,0
+APP_0699,30,Female,Bachelor's,8.6,79.9,84.3,69.8,0,1
+APP_0700,36,Male,Bachelor's,7.8,82.3,51.8,69.4,1,1
+APP_0701,39,Male,Bachelor's,9.2,76.3,68.9,71.6,1,1
+APP_0702,32,Male,Bachelor's,9.0,98.5,74.5,82.9,1,1
+APP_0703,46,Male,Master's,12.5,60.6,74.1,70.6,0,0
+APP_0704,35,Female,Master's,7.9,66.9,63.4,56.7,1,0
+APP_0705,35,Male,Master's,6.4,71.8,59.2,63.9,1,1
+APP_0706,26,Female,Bachelor's,2.7,92.6,77.0,65.2,1,1
+APP_0707,36,Female,Bachelor's,10.0,92.9,63.9,60.7,1,1
+APP_0708,32,Female,Bachelor's,4.1,83.4,51.9,63.5,1,0
+APP_0709,29,Male,High School,4.3,58.7,76.1,65.6,1,0
+APP_0710,27,Male,Master's,4.1,65.8,76.0,66.8,0,0
+APP_0711,52,Female,Bachelor's,19.9,72.2,73.8,61.0,1,1
+APP_0712,31,Female,Master's,5.7,65.8,62.8,46.6,0,0
+APP_0713,23,Female,High School,2.4,81.4,65.7,60.6,0,0
+APP_0714,28,Female,PhD,5.0,73.9,85.9,62.4,0,1
+APP_0715,33,Female,PhD,6.0,76.0,58.0,57.5,1,0
+APP_0716,37,Male,Bachelor's,7.2,80.2,54.9,59.8,1,1
+APP_0717,37,Female,Master's,8.1,58.2,,59.8,1,0
+APP_0718,38,Male,Bachelor's,8.8,73.7,70.8,75.8,1,1
+APP_0719,28,Female,Master's,3.8,61.1,66.4,48.9,0,0
+APP_0720,35,Female,Master's,8.8,73.1,79.5,66.2,1,0
+APP_0721,27,Male,Master's,3.8,66.5,82.2,71.8,1,1
+APP_0722,29,Male,Master's,3.2,65.5,73.9,57.3,1,1
+APP_0723,26,Male,Bachelor's,3.8,72.0,74.9,76.0,1,1
+APP_0724,24,Female,Master's,1.2,73.2,73.1,57.0,1,0
+APP_0725,41,Male,Master's,14.4,77.8,75.1,74.0,1,1
+APP_0726,38,Male,Bachelor's,7.7,76.3,57.8,61.0,1,0
+APP_0727,40,Male,High School,7.9,60.4,58.5,65.1,1,0
+APP_0728,33,Male,Master's,8.9,83.4,59.6,72.2,1,1
+APP_0729,39,Male,Master's,9.2,74.3,71.7,74.6,1,0
+APP_0730,21,Male,Bachelor's,1.1,62.7,70.7,59.8,0,0
+APP_0731,39,Male,PhD,6.4,69.1,59.7,58.0,1,0
+APP_0732,34,Male,Master's,5.1,71.0,72.5,70.0,1,1
+APP_0733,38,Male,Bachelor's,9.0,92.9,62.4,75.3,1,1
+APP_0734,36,Male,Bachelor's,11.9,74.7,61.5,70.8,1,1
+APP_0735,26,Male,Bachelor's,1.3,55.9,62.2,65.7,1,0
+APP_0736,22,Female,Master's,1.4,80.6,59.3,57.0,0,0
+APP_0737,28,Male,Bachelor's,5.4,65.8,76.0,71.5,1,1
+APP_0738,37,Male,Bachelor's,9.5,76.6,69.6,86.3,1,1
+APP_0739,38,Male,Master's,7.7,69.0,80.8,74.0,1,1
+APP_0740,23,Male,Master's,1.5,84.5,66.1,68.1,1,0
+APP_0741,26,Male,Master's,1.2,64.6,66.4,55.5,1,0
+APP_0742,28,Male,High School,3.3,81.0,85.9,72.9,0,0
+APP_0743,30,Female,Master's,8.1,64.7,56.6,40.7,1,0
+APP_0744,23,Male,Bachelor's,2.1,65.4,81.6,69.8,1,0
+APP_0745,23,Male,High School,0.9,79.3,82.9,64.8,1,0
+APP_0746,27,Male,Master's,2.9,73.8,78.7,73.5,1,1
+APP_0747,34,Male,Master's,7.7,99.2,69.4,80.3,1,1
+APP_0748,24,Male,Bachelor's,2.5,65.9,83.1,67.6,1,1
+APP_0749,32,Female,Master's,5.9,76.8,68.8,58.5,1,0
+APP_0750,41,Female,Bachelor's,16.0,98.2,66.5,79.2,1,1
+APP_0751,24,Male,Bachelor's,3.8,53.8,65.4,62.4,1,0
+APP_0752,32,Male,Bachelor's,6.7,54.5,64.6,58.8,0,0
+APP_0753,40,Male,Bachelor's,9.7,65.4,61.9,60.7,1,0
+APP_0754,30,Male,Master's,2.8,80.5,82.1,77.6,0,1
+APP_0755,29,Female,Master's,4.4,56.2,63.8,41.9,0,0
+APP_0756,41,Male,Master's,9.4,82.8,73.0,68.7,1,1
+APP_0757,31,Male,Bachelor's,4.7,75.8,55.2,65.0,1,0
+APP_0758,41,Female,Bachelor's,14.3,98.2,73.3,81.0,1,0
+APP_0759,36,Male,Bachelor's,9.3,84.5,59.7,70.0,1,1
+APP_0760,31,Male,Master's,7.1,78.8,60.7,70.1,1,0
+APP_0761,36,Female,Bachelor's,8.2,87.0,69.8,63.4,1,1
+APP_0762,35,Male,Bachelor's,8.3,78.5,81.5,80.5,1,1
+APP_0763,40,Male,Master's,11.4,73.1,78.4,81.7,1,1
+APP_0764,29,Male,Master's,3.8,60.6,76.4,62.1,1,0
+APP_0765,33,Female,Bachelor's,8.0,66.6,69.5,51.4,0,0
+APP_0766,33,Male,Bachelor's,6.4,71.1,66.9,59.3,1,1
+APP_0767,38,Male,Master's,11.8,80.1,82.0,85.6,1,1
+APP_0768,26,Male,Bachelor's,1.1,45.4,62.8,43.7,0,0
+APP_0769,40,Male,High School,12.4,70.4,78.7,77.6,1,1
+APP_0770,36,Female,Master's,9.6,77.0,85.7,72.4,0,0
+APP_0771,24,Male,Bachelor's,1.3,73.7,60.0,57.9,0,0
+APP_0772,42,Female,Bachelor's,12.8,93.0,65.5,68.9,1,1
+APP_0773,49,Female,,19.4,82.5,69.3,71.8,1,1
+APP_0774,40,Female,Bachelor's,11.2,65.3,57.3,50.2,1,0
+APP_0775,43,Male,Bachelor's,13.8,57.6,68.1,61.8,1,1
+APP_0776,34,Female,Bachelor's,8.1,79.9,83.8,66.5,1,0
+APP_0777,21,Female,Bachelor's,0.0,57.9,57.5,47.6,0,0
+APP_0778,21,Male,Bachelor's,0.0,76.1,81.3,76.4,1,0
+APP_0779,35,Female,Master's,10.0,91.7,69.2,68.3,1,1
+APP_0780,29,Female,PhD,4.5,59.9,94.7,56.6,0,0
+APP_0781,26,Male,Bachelor's,3.1,75.0,62.3,68.8,0,0
+APP_0782,33,Female,High School,6.4,82.1,66.8,52.3,1,1
+APP_0783,37,Male,Master's,5.8,84.8,62.9,71.5,1,1
+APP_0784,23,Female,PhD,0.2,51.1,65.2,41.2,0,0
+APP_0785,30,Female,Master's,8.2,66.8,86.3,69.7,1,1
+APP_0786,44,Male,High School,15.7,61.5,76.2,78.1,1,0
+APP_0787,25,Female,Bachelor's,1.3,73.4,78.7,52.2,0,0
+APP_0788,39,Male,High School,10.5,75.7,56.5,69.1,1,0
+APP_0789,30,Female,Master's,7.4,46.9,79.1,48.6,1,0
+APP_0790,37,Female,Bachelor's,11.3,71.8,62.2,57.5,1,0
+APP_0791,41,Male,Bachelor's,7.7,80.8,57.3,71.2,1,0
+APP_0792,38,Male,Bachelor's,13.9,78.3,75.3,76.1,1,1
+APP_0793,40,Male,Bachelor's,10.6,76.0,74.0,76.0,1,1
+APP_0794,25,Male,Bachelor's,1.8,64.4,69.2,65.3,0,0
+APP_0795,41,Male,High School,12.3,61.5,77.5,79.2,1,1
+APP_0796,27,Male,Master's,4.9,73.3,80.5,72.7,1,0
+APP_0797,35,Male,Master's,8.3,76.4,,78.9,1,1
+APP_0798,35,Male,Master's,6.5,81.0,60.4,62.8,1,1
+APP_0799,36,Female,Bachelor's,10.4,81.6,86.7,79.5,1,0
+APP_0800,35,Female,Master's,10.8,78.5,92.6,75.4,1,1
+APP_0801,27,Female,Master's,3.9,84.2,67.7,60.3,0,0
+APP_0802,23,Male,Bachelor's,0.1,63.1,51.4,52.0,0,0
+APP_0803,39,Female,Bachelor's,7.4,57.0,56.8,49.0,1,0
+APP_0804,34,Female,Master's,9.6,81.7,68.7,67.9,1,1
+APP_0805,41,Male,Bachelor's,13.1,77.5,92.7,88.6,1,1
+APP_0806,33,Male,High School,7.9,74.7,68.9,78.2,0,1
+APP_0807,23,Female,Bachelor's,1.4,54.7,62.3,44.1,1,0
+APP_0808,40,Male,Bachelor's,13.4,95.2,65.8,90.1,1,1
+APP_0809,30,Male,Bachelor's,4.3,77.5,56.3,68.6,1,0
+APP_0810,35,Female,Bachelor's,9.2,70.4,80.0,62.9,1,0
+APP_0811,28,Male,Bachelor's,5.1,60.7,68.9,53.4,1,0
+APP_0812,45,Male,Master's,15.2,92.0,96.3,92.0,1,1
+APP_0813,27,Female,Bachelor's,3.8,58.1,75.6,59.3,1,0
+APP_0814,31,Female,Bachelor's,5.0,94.2,78.0,64.8,1,1
+APP_0815,34,Male,Bachelor's,7.9,66.1,68.3,66.7,1,0
+APP_0816,25,Female,Master's,0.0,88.1,59.1,55.3,0,0
+APP_0817,35,Female,PhD,4.5,74.2,64.8,59.5,0,0
+APP_0818,45,Female,Bachelor's,13.0,92.7,58.9,65.2,1,1
+APP_0819,29,Female,High School,3.9,59.0,76.5,48.0,0,0
+APP_0820,36,Male,Bachelor's,10.4,74.5,67.8,74.8,1,1
+APP_0821,21,Male,Bachelor's,1.1,76.2,77.9,64.4,1,0
+APP_0822,33,Female,Master's,8.6,83.0,74.4,56.7,1,1
+APP_0823,31,Male,High School,6.7,80.2,65.4,79.3,0,1
+APP_0824,27,Female,PhD,6.3,72.3,62.5,59.4,0,0
+APP_0825,41,Female,Bachelor's,12.0,76.3,75.2,75.8,1,0
+APP_0826,31,Male,Bachelor's,6.1,84.4,67.9,76.6,1,1
+APP_0827,32,Female,Master's,7.3,67.7,81.6,64.4,1,0
+APP_0828,30,Male,High School,2.5,71.8,59.7,62.4,1,0
+APP_0829,21,Female,Master's,1.2,68.5,76.6,53.0,0,0
+APP_0830,25,Male,High School,0.0,66.2,82.4,67.2,0,0
+APP_0831,40,Female,Master's,11.7,79.1,76.8,65.2,1,1
+APP_0832,21,Female,Bachelor's,0.0,58.7,75.9,43.1,0,0
+APP_0833,27,Male,High School,3.0,63.4,72.8,60.8,1,0
+APP_0834,30,Female,Master's,4.7,74.8,90.6,71.5,0,0
+APP_0835,46,Female,High School,14.8,73.3,74.9,58.9,1,0
+APP_0836,39,Female,Bachelor's,12.4,92.2,79.3,68.6,1,0
+APP_0837,29,Female,Master's,4.5,83.8,71.2,64.3,1,0
+APP_0838,42,Female,Bachelor's,14.1,79.9,65.2,62.1,1,1
+APP_0839,28,Male,Master's,3.0,64.1,59.0,60.0,1,0
+APP_0840,40,Male,Master's,10.4,68.6,86.3,81.4,0,0
+APP_0841,23,Male,Master's,1.0,91.4,60.3,70.0,0,1
+APP_0842,41,Female,Bachelor's,11.2,64.2,79.4,59.1,1,0
+APP_0843,30,Female,Bachelor's,5.8,72.3,74.2,65.2,1,0
+APP_0844,26,Male,PhD,3.7,79.4,82.5,77.2,0,1
+APP_0845,31,Male,High School,7.1,65.7,63.3,63.7,1,0
+APP_0846,35,Female,Bachelor's,8.6,62.5,63.1,52.9,1,0
+APP_0847,29,Male,Bachelor's,3.8,61.4,73.1,64.4,1,0
+APP_0848,37,Female,Bachelor's,10.2,68.4,68.6,57.4,1,1
+APP_0849,29,Male,Bachelor's,5.4,63.3,57.6,50.7,0,0
+APP_0850,37,Female,Master's,12.2,92.5,93.7,84.0,1,1
+APP_0851,36,Male,Master's,9.5,76.6,65.4,74.5,1,1
+APP_0852,33,Male,Master's,7.4,69.7,62.7,53.8,1,0
+APP_0853,30,Female,Bachelor's,2.4,69.8,66.4,54.3,1,0
+APP_0854,34,Female,Bachelor's,6.2,78.4,82.7,73.7,1,0
+APP_0855,37,Male,High School,9.3,66.9,47.6,54.4,1,0
+APP_0856,48,Male,Master's,16.1,90.7,87.3,87.2,1,1
+APP_0857,40,Female,Bachelor's,15.1,64.2,64.2,56.3,1,0
+APP_0858,40,Female,Bachelor's,9.5,85.9,74.0,76.1,1,0
+APP_0859,55,Male,Bachelor's,21.3,81.8,,82.4,1,1
+APP_0860,37,Male,Master's,12.6,78.3,94.3,80.6,1,1
+APP_0861,36,Female,Master's,7.7,68.1,73.9,60.3,1,0
+APP_0862,38,Female,Master's,13.4,66.5,67.6,70.9,1,0
+APP_0863,26,Female,High School,3.7,49.1,64.3,40.3,1,0
+APP_0864,30,Female,PhD,4.2,67.9,74.4,55.5,1,0
+APP_0865,29,Male,Bachelor's,4.6,76.4,71.4,71.4,1,0
+APP_0866,38,Female,Bachelor's,14.1,66.8,77.3,60.2,1,0
+APP_0867,32,Female,Bachelor's,6.0,54.9,70.1,58.9,1,0
+APP_0868,34,Female,Bachelor's,7.3,62.6,56.8,47.1,1,0
+APP_0869,41,Male,Bachelor's,11.9,71.3,68.8,65.4,1,1
+APP_0870,39,Male,Bachelor's,11.4,71.4,78.1,72.8,1,1
+APP_0871,32,Female,Bachelor's,8.8,71.8,64.4,60.8,1,0
+APP_0872,28,Male,Master's,4.2,83.8,78.2,70.2,0,1
+APP_0873,41,Female,Master's,7.2,88.2,72.8,67.7,1,0
+APP_0874,39,Male,Master's,10.9,98.7,71.6,86.8,1,1
+APP_0875,21,Female,Bachelor's,0.7,50.4,80.2,41.2,0,0
+APP_0876,31,Female,Bachelor's,5.3,61.7,52.5,42.8,1,0
+APP_0877,34,Male,Master's,7.5,82.6,65.9,73.7,1,1
+APP_0878,39,Male,High School,11.6,67.4,82.4,79.1,1,1
+APP_0879,40,Female,Bachelor's,10.0,83.0,89.8,70.3,1,1
+APP_0880,35,Female,High School,8.4,72.1,91.8,68.5,1,0
+APP_0881,37,Male,Master's,10.9,94.2,74.3,81.7,1,1
+APP_0882,33,Female,Bachelor's,6.0,82.1,74.7,66.9,1,0
+APP_0883,28,Female,Master's,5.3,84.9,80.0,68.4,1,1
+APP_0884,31,Male,Bachelor's,7.6,68.0,83.4,70.7,1,0
+APP_0885,33,Male,Bachelor's,4.5,69.1,72.7,68.6,1,1
+APP_0886,33,Male,Bachelor's,6.4,68.3,79.5,68.1,1,1
+APP_0887,21,Male,High School,1.0,48.9,70.9,56.2,0,0
+APP_0888,30,Male,Bachelor's,6.0,86.7,75.3,78.3,1,1
+APP_0889,33,Male,Master's,6.2,82.2,63.0,81.4,1,1
+APP_0890,31,Female,Bachelor's,5.8,67.4,66.7,52.2,0,0
+APP_0891,31,Male,High School,5.9,81.8,62.8,68.3,1,0
+APP_0892,37,Female,Master's,9.5,70.0,61.4,53.0,1,0
+APP_0893,25,Male,Bachelor's,2.6,49.5,52.4,43.4,0,0
+APP_0894,21,Male,High School,0.0,74.6,61.8,58.0,0,0
+APP_0895,30,Female,Bachelor's,4.2,56.5,66.8,51.2,1,0
+APP_0896,39,Female,Bachelor's,9.8,71.8,72.5,65.2,1,0
+APP_0897,45,Male,Bachelor's,13.5,78.6,78.3,80.5,1,1
+APP_0898,39,Male,Master's,7.2,79.1,74.4,72.0,1,1
+APP_0899,22,Male,Bachelor's,0.4,76.2,65.6,60.3,1,0
+APP_0900,31,Female,Master's,8.6,82.1,63.9,56.9,1,0
+APP_0901,35,Male,Bachelor's,10.5,80.1,80.4,76.4,1,0
+APP_0902,34,Male,Master's,6.4,66.2,71.2,59.6,1,0
+APP_0903,37,Male,Master's,9.0,79.4,68.8,79.9,1,1
+APP_0904,26,Male,Bachelor's,1.0,51.9,66.5,62.7,0,0
+APP_0905,33,Female,High School,6.3,84.8,60.9,49.7,0,0
+APP_0906,36,Female,Bachelor's,6.9,57.1,65.1,51.4,1,0
+APP_0907,39,Male,PhD,7.9,74.9,69.1,71.7,1,0
+APP_0908,27,Male,PhD,2.9,61.2,70.1,61.5,1,0
+APP_0909,31,Male,Bachelor's,5.5,63.2,76.5,63.1,1,0
+APP_0910,21,Male,Master's,0.9,70.8,74.4,69.4,0,0
+APP_0911,29,Female,Bachelor's,4.1,64.3,84.9,60.0,1,0
+APP_0912,29,Female,Bachelor's,4.3,82.0,81.6,69.5,0,0
+APP_0913,26,Female,Master's,1.9,73.7,90.2,58.3,0,0
+APP_0914,34,Female,Bachelor's,4.2,65.1,75.1,47.7,1,0
+APP_0915,33,Female,Bachelor's,4.0,68.4,74.8,57.9,1,0
+APP_0916,21,Female,Master's,0.8,83.4,65.4,50.8,0,0
+APP_0917,35,Male,Bachelor's,7.9,82.1,79.0,82.4,1,1
+APP_0918,26,Male,Master's,0.9,58.7,63.8,44.6,0,0
+APP_0919,36,Male,Bachelor's,10.1,66.9,56.8,61.9,1,0
+APP_0920,24,Female,High School,0.5,69.3,81.4,52.4,0,0
+APP_0921,33,Male,Bachelor's,7.8,76.2,58.2,65.0,0,1
+APP_0922,31,Female,PhD,,66.1,78.5,59.2,1,0
+APP_0923,35,Female,Bachelor's,9.9,81.8,62.7,64.1,1,0
+APP_0924,34,Female,High School,8.0,60.2,80.1,61.1,1,1
+APP_0925,31,Male,,5.8,87.8,84.7,83.6,1,1
+APP_0926,22,Male,PhD,0.7,79.0,77.5,67.9,1,0
+APP_0927,22,Male,PhD,1.4,62.1,85.0,75.7,0,0
+APP_0928,29,Female,Bachelor's,5.1,65.0,69.9,60.4,0,0
+APP_0929,33,Female,Bachelor's,7.6,66.6,93.0,63.6,1,1
+APP_0930,29,Female,Bachelor's,2.2,70.2,76.2,54.7,1,0
+APP_0931,38,Male,Master's,12.6,76.7,65.4,71.7,1,1
+APP_0932,31,Male,Master's,5.4,61.8,72.6,65.7,1,1
+APP_0933,26,Male,Master's,2.7,57.3,69.4,53.5,1,1
+APP_0934,31,Female,Bachelor's,5.7,76.8,67.5,54.1,0,0
+APP_0935,35,Female,High School,10.1,74.1,53.0,44.5,1,0
+APP_0936,35,Male,Bachelor's,7.4,73.3,74.5,69.3,1,0
+APP_0937,47,Female,Bachelor's,16.7,81.5,60.0,68.2,1,1
+APP_0938,28,Male,High School,5.3,61.2,42.6,51.4,1,0
+APP_0939,32,Female,Bachelor's,7.7,74.3,67.3,58.2,0,0
+APP_0940,36,Male,Master's,9.0,100.0,65.6,81.9,1,1
+APP_0941,33,Male,Master's,6.4,86.8,63.6,66.9,1,0
+APP_0942,29,Female,Master's,6.9,71.8,41.4,47.2,1,1
+APP_0943,22,Male,Master's,0.0,64.5,61.5,60.4,0,0
+APP_0944,29,Male,Master's,2.5,41.7,69.1,53.1,0,0
+APP_0945,25,Male,Master's,3.0,83.3,64.7,72.7,1,1
+APP_0946,21,Male,High School,0.0,72.3,69.9,68.7,1,0
+APP_0947,27,Female,Master's,2.7,66.2,84.9,60.8,0,1
+APP_0948,25,Female,Bachelor's,2.9,54.0,74.2,44.9,1,0
+APP_0949,37,Female,High School,11.5,59.9,80.3,59.3,1,1
+APP_0950,37,Male,Bachelor's,9.1,78.0,82.3,87.4,1,1
+APP_0951,26,Female,Master's,3.8,71.7,61.1,53.3,1,0
+APP_0952,31,Male,Master's,2.7,79.2,75.3,70.7,1,1
+APP_0953,21,Male,PhD,0.0,73.9,82.0,63.4,1,0
+APP_0954,29,Male,PhD,7.3,88.3,70.2,75.4,1,1
+APP_0955,36,Female,Master's,7.8,79.3,64.8,63.5,1,1
+APP_0956,39,Female,Bachelor's,12.9,84.7,77.8,71.0,1,1
+APP_0957,28,Female,Master's,4.9,51.5,56.9,40.1,0,0
+APP_0958,41,Male,Master's,7.5,62.3,61.7,60.4,1,0
+APP_0959,22,Male,Master's,0.8,66.7,63.6,64.4,0,0
+APP_0960,24,Female,Bachelor's,2.1,79.8,73.2,61.6,0,0
+APP_0961,38,Female,High School,13.3,93.1,72.8,75.2,1,1
+APP_0962,45,Male,PhD,14.0,81.1,87.2,85.7,1,1
+APP_0963,37,Male,Bachelor's,7.8,66.0,61.5,57.7,1,0
+APP_0964,33,Male,Bachelor's,6.3,50.9,60.5,56.9,0,0
+APP_0965,21,Female,Bachelor's,0.0,76.1,73.2,60.1,0,1
+APP_0966,21,Male,Bachelor's,1.5,62.3,60.5,54.7,0,0
+APP_0967,34,Female,High School,9.2,100.0,63.2,74.2,1,1
+APP_0968,30,Male,PhD,5.1,68.8,55.2,62.7,1,1
+APP_0969,25,Female,Master's,1.4,93.1,73.4,67.4,0,0
+APP_0970,33,Male,PhD,5.0,84.4,89.2,79.6,1,1
+APP_0971,34,Male,Bachelor's,8.6,62.2,60.7,66.9,1,0
+APP_0972,40,Male,Bachelor's,7.5,74.7,,67.0,0,0
+APP_0973,34,Male,Bachelor's,6.4,79.6,69.6,71.3,1,1
+APP_0974,42,Female,Bachelor's,10.0,71.6,53.8,58.1,1,0
+APP_0975,33,Male,High School,4.4,75.9,58.6,65.1,1,0
+APP_0976,32,Female,Master's,6.1,82.8,62.6,64.5,1,0
+APP_0977,41,Male,PhD,14.6,89.5,73.9,81.2,1,1
+APP_0978,26,Male,Bachelor's,2.0,68.2,72.9,60.9,1,0
+APP_0979,53,Female,Bachelor's,18.6,67.7,93.0,61.4,1,1
+APP_0980,36,Male,Bachelor's,12.6,75.0,58.1,68.5,1,0
+APP_0981,36,Female,High School,11.7,74.0,65.2,64.0,1,0
+APP_0982,37,Female,Bachelor's,9.0,53.6,62.2,53.1,1,0
+APP_0983,47,Female,Bachelor's,15.2,79.4,60.6,55.2,1,0
+APP_0984,39,Male,Bachelor's,9.7,72.8,72.3,78.2,1,1
+APP_0985,21,Male,Bachelor's,1.4,54.4,68.5,50.8,1,0
+APP_0986,43,Female,Master's,14.1,76.4,56.8,58.9,1,0
+APP_0987,31,Male,Bachelor's,6.7,68.4,70.5,64.2,1,1
+APP_0988,34,Male,High School,11.2,92.1,57.9,78.4,1,1
+APP_0989,24,Male,High School,1.5,67.4,66.6,60.9,1,0
+APP_0990,37,Female,Bachelor's,11.0,85.6,84.5,76.4,0,0
+APP_0991,28,Female,Bachelor's,5.2,69.4,74.5,66.4,1,0
+APP_0992,34,Female,Master's,6.1,54.6,73.9,53.5,0,0
+APP_0993,31,Female,Master's,8.2,82.8,67.6,60.0,1,1
+APP_0994,47,Male,Master's,12.7,72.0,75.1,77.4,1,1
+APP_0995,47,Female,Bachelor's,15.2,74.1,79.0,76.7,1,1
+APP_0996,33,Male,Bachelor's,7.4,61.1,75.2,69.7,1,1
+APP_0997,33,Female,Bachelor's,5.6,71.7,69.0,61.1,0,0
+APP_0998,30,Male,Bachelor's,3.6,80.7,71.4,61.8,1,1
+APP_0999,41,Female,Master's,9.8,86.7,60.3,65.1,1,1
+APP_1000,31,Male,Bachelor's,6.4,88.1,62.9,70.8,1,1
+APP_1001,30,Male,Bachelor's,2.0,86.5,75.8,69.0,1,1
+APP_1002,40,Male,Bachelor's,11.8,53.8,80.6,69.2,1,1
+APP_1003,29,Male,Bachelor's,4.7,57.8,70.6,61.4,1,0
+APP_1004,33,Male,PhD,8.5,60.0,89.8,69.4,1,1
+APP_1005,22,Female,High School,1.3,71.5,,54.3,0,0
+APP_1006,38,Male,High School,10.4,64.0,67.3,66.4,1,0
+APP_1007,47,Female,Bachelor's,13.9,71.6,60.7,62.5,1,0
+APP_1008,38,Male,Master's,11.7,75.9,88.5,82.7,1,1
+APP_1009,44,Female,Bachelor's,15.5,81.9,81.1,72.9,1,1
+APP_1010,27,Male,Master's,1.7,55.6,88.6,68.9,1,0
+APP_1011,35,Female,Bachelor's,6.3,58.2,91.9,62.8,1,0
+APP_1012,26,Female,,1.6,65.1,53.7,44.2,1,0
+APP_1013,31,Male,Master's,3.0,84.7,58.2,55.5,1,0
+APP_1014,39,Female,Bachelor's,11.3,74.6,43.3,55.5,0,0
+APP_1015,34,Male,High School,7.4,60.9,77.8,62.7,0,0
+APP_1016,23,Male,Bachelor's,2.9,46.5,75.6,55.9,0,0
+APP_1017,24,Female,High School,2.7,75.9,67.9,57.0,1,0
+APP_1018,23,Female,High School,4.5,59.4,55.3,51.7,1,0
+APP_1019,37,Male,Master's,8.7,64.0,72.2,76.9,1,1
+APP_1020,48,Male,Bachelor's,12.8,57.9,74.3,64.2,1,0
+APP_1021,43,Female,Bachelor's,10.8,59.4,79.6,53.3,1,0
+APP_1022,21,Female,Bachelor's,0.9,57.5,71.0,48.6,1,0
+APP_1023,43,Female,Master's,13.8,77.2,81.5,70.4,1,1
+APP_1024,40,Female,High School,12.1,59.8,69.0,51.1,1,0
+APP_1025,22,Female,High School,0.0,65.9,77.8,52.2,0,0
+APP_1026,31,Male,Bachelor's,7.3,69.5,76.9,73.5,0,1
+APP_1027,41,Female,Bachelor's,11.7,98.5,60.2,63.6,1,1
+APP_1028,37,Male,PhD,7.7,60.5,88.6,66.5,1,0
+APP_1029,24,Female,Bachelor's,1.1,69.5,80.6,52.6,1,0
+APP_1030,37,Male,High School,11.6,73.9,74.7,74.3,1,1
+APP_1031,21,Female,Bachelor's,2.7,58.1,71.8,52.6,0,0
+APP_1032,31,Female,Master's,4.2,73.9,88.1,61.7,1,0
+APP_1033,41,Male,Bachelor's,12.2,83.6,55.9,72.9,1,0
+APP_1034,33,Female,Bachelor's,3.4,70.4,81.6,69.9,1,0
+APP_1035,29,Male,Bachelor's,4.6,84.8,64.8,65.1,1,0
+APP_1036,39,Female,Master's,7.1,52.1,83.4,51.7,1,0
+APP_1037,40,Male,Master's,12.9,70.2,75.7,77.9,1,1
+APP_1038,42,Male,Bachelor's,11.5,90.5,59.6,81.4,1,1
+APP_1039,39,Male,PhD,9.9,89.5,70.5,80.9,1,1
+APP_1040,41,Male,PhD,11.3,86.6,86.2,93.8,1,1
+APP_1041,38,Male,Bachelor's,8.7,86.0,68.9,77.2,1,1
+APP_1042,35,Female,Bachelor's,6.8,51.6,64.2,37.3,1,0
+APP_1043,34,Female,Bachelor's,5.8,79.4,63.7,58.3,0,0
+APP_1044,31,Female,High School,7.0,80.1,74.9,60.5,0,0
+APP_1045,24,Male,Bachelor's,2.5,61.8,86.4,73.5,0,0
+APP_1046,26,Male,Bachelor's,1.6,95.7,47.2,69.9,0,1
+APP_1047,31,Male,PhD,4.1,77.9,100.0,72.0,0,1
+APP_1048,35,Female,Bachelor's,8.8,50.1,73.1,58.5,1,0
+APP_1049,43,Female,Master's,14.6,84.2,80.9,76.6,1,1
+APP_1050,33,Male,Bachelor's,6.1,63.7,65.8,61.1,1,1
+APP_1051,40,Female,Bachelor's,11.7,87.4,,69.2,0,1
+APP_1052,41,Male,Master's,9.7,82.5,75.3,84.5,1,1
+APP_1053,31,Male,High School,5.8,61.8,57.5,48.7,1,0
+APP_1054,37,Male,High School,9.0,86.1,61.1,75.2,1,1
+APP_1055,31,Male,Bachelor's,5.2,80.5,81.7,80.5,1,1
+APP_1056,43,Female,Master's,12.9,70.3,59.0,57.3,1,0
+APP_1057,38,Female,Bachelor's,10.3,72.6,76.0,66.9,1,0
+APP_1058,24,Male,High School,1.5,70.5,62.8,60.8,0,1
+APP_1059,34,Female,Bachelor's,6.2,67.5,60.6,48.0,1,0
+APP_1060,45,Female,Bachelor's,15.6,74.4,,68.4,1,1
+APP_1061,32,Female,High School,7.7,69.8,59.1,57.3,1,0
+APP_1062,36,Female,Bachelor's,9.8,62.7,60.1,49.8,1,0
+APP_1063,37,Male,High School,10.2,47.7,67.7,52.8,1,0
+APP_1064,26,Female,Bachelor's,2.6,71.3,61.2,51.2,1,0
+APP_1065,37,Male,Master's,9.4,55.7,73.4,62.7,1,1
+APP_1066,23,Female,Master's,0.0,59.6,71.6,41.2,0,0
+APP_1067,28,Male,Bachelor's,4.1,51.3,71.8,58.4,1,1
+APP_1068,41,Female,Bachelor's,10.7,57.2,70.5,59.3,1,0
+APP_1069,36,Male,Bachelor's,7.6,76.8,63.6,68.9,1,0
+APP_1070,31,Male,PhD,5.2,74.3,80.3,66.6,1,0
+APP_1071,36,Female,Bachelor's,9.3,70.8,70.1,62.2,1,0
+APP_1072,33,Female,Bachelor's,6.1,57.5,65.2,54.6,1,0
+APP_1073,33,Male,Bachelor's,6.9,64.9,85.2,82.4,1,0
+APP_1074,38,Female,Bachelor's,9.1,77.3,70.0,69.5,1,1
+APP_1075,28,Female,Bachelor's,4.8,69.8,80.6,54.2,1,0
+APP_1076,33,Male,High School,3.0,74.7,79.3,74.0,1,0
+APP_1077,31,Female,Master's,4.9,83.6,84.6,68.0,1,1
+APP_1078,22,Male,Bachelor's,1.0,65.1,75.3,56.6,1,1
+APP_1079,26,Female,Master's,5.0,54.1,71.7,50.9,1,0
+APP_1080,44,Male,Master's,15.3,72.8,74.7,84.9,1,1
+APP_1081,36,Male,Bachelor's,9.2,72.4,68.8,76.3,1,1
+APP_1082,23,Female,PhD,0.0,64.8,50.3,36.3,0,0
+APP_1083,22,Female,Master's,0.5,59.3,77.4,49.8,0,0
+APP_1084,32,Female,Master's,7.5,76.0,75.1,64.7,1,0
+APP_1085,44,Female,Master's,15.1,100.0,83.5,70.9,1,1
+APP_1086,32,Female,Bachelor's,9.1,68.2,70.0,50.0,1,0
+APP_1087,42,Female,Bachelor's,11.1,74.7,78.5,67.0,1,1
+APP_1088,36,Female,Bachelor's,8.5,59.2,57.2,50.1,1,0
+APP_1089,36,Male,High School,7.2,82.1,56.8,58.9,0,0
+APP_1090,23,Male,Bachelor's,0.0,76.2,43.2,55.9,0,0
+APP_1091,40,Male,High School,13.4,81.8,69.3,82.4,1,1
+APP_1092,31,Female,High School,6.8,83.0,60.7,58.0,0,0
+APP_1093,39,Male,PhD,10.6,75.9,66.7,72.6,1,1
+APP_1094,27,Male,Master's,2.6,68.6,74.3,67.7,1,1
+APP_1095,34,Female,Bachelor's,6.9,89.8,66.2,66.3,1,1
+APP_1096,36,Male,Bachelor's,11.0,81.3,57.5,63.1,1,1
+APP_1097,32,Male,Bachelor's,8.2,49.4,96.3,65.7,1,1
+APP_1098,36,Female,Master's,8.0,80.4,72.4,61.5,1,0
+APP_1099,31,Female,Master's,5.3,67.6,61.0,47.0,0,0
+APP_1100,28,Male,Bachelor's,2.1,77.9,62.0,71.0,1,1
+APP_1101,45,Male,Bachelor's,15.4,82.1,71.7,81.2,1,1
+APP_1102,41,Male,Bachelor's,10.0,55.7,69.7,58.8,0,0
+APP_1103,28,Female,Master's,4.4,75.9,84.6,61.9,0,1
+APP_1104,37,Female,PhD,6.8,80.0,73.6,68.3,1,1
+APP_1105,28,Male,Bachelor's,4.5,74.0,88.1,70.9,1,1
+APP_1106,24,Female,Bachelor's,4.7,76.3,65.3,60.3,1,1
+APP_1107,40,Male,Bachelor's,7.0,87.6,74.7,83.9,1,1
+APP_1108,21,Male,Bachelor's,3.0,73.4,79.3,75.2,1,0
+APP_1109,40,Female,PhD,12.0,81.6,88.2,74.5,1,0
+APP_1110,31,Male,Master's,7.1,87.0,85.6,87.2,0,1
+APP_1111,31,Male,Bachelor's,4.5,93.7,66.9,71.7,1,1
+APP_1112,36,Male,Bachelor's,11.2,84.4,71.9,90.8,1,1
+APP_1113,37,Female,Bachelor's,10.3,76.4,46.8,55.3,1,0
+APP_1114,27,Female,High School,2.8,70.5,65.0,57.6,0,0
+APP_1115,38,Female,Bachelor's,7.9,75.2,81.7,62.9,1,0
+APP_1116,34,Male,Master's,8.7,76.3,82.0,79.0,1,1
+APP_1117,24,Male,Master's,3.2,95.0,70.3,77.7,0,1
+APP_1118,32,Female,Bachelor's,5.4,62.9,86.9,54.7,1,0
+APP_1119,43,Male,Master's,12.2,90.7,70.4,76.4,1,1
+APP_1120,45,Female,Master's,17.3,80.8,68.9,64.9,1,1
+APP_1121,38,Female,Bachelor's,8.0,57.1,66.1,56.8,1,0
+APP_1122,24,Male,Master's,3.4,70.4,60.0,51.8,1,0
+APP_1123,37,Female,Bachelor's,10.8,68.8,78.0,61.4,1,1
+APP_1124,39,Male,Master's,10.6,83.5,76.6,85.8,1,1
+APP_1125,38,Male,Bachelor's,9.3,74.5,77.4,68.4,1,1
+APP_1126,39,Female,Bachelor's,8.2,62.0,66.7,60.0,1,0
+APP_1127,36,Male,Bachelor's,3.5,84.9,68.6,64.7,0,1
+APP_1128,32,Female,High School,7.1,80.4,46.7,48.3,1,0
+APP_1129,29,Female,Bachelor's,2.9,85.7,72.8,60.5,0,0
+APP_1130,21,Female,Master's,2.1,74.0,71.7,64.6,1,0
+APP_1131,35,Female,Bachelor's,9.7,73.4,60.4,54.3,1,0
+APP_1132,34,Male,Bachelor's,7.5,79.6,69.6,63.5,1,1
+APP_1133,37,Male,PhD,7.4,72.1,72.0,62.8,1,1
+APP_1134,23,Female,Bachelor's,0.0,68.4,85.6,60.9,0,0
+APP_1135,38,Female,Bachelor's,9.3,71.7,60.6,49.7,1,0
+APP_1136,48,Male,Bachelor's,16.2,63.0,77.0,78.0,1,1
+APP_1137,34,Male,Bachelor's,6.2,72.7,59.3,64.5,0,0
+APP_1138,33,Male,Bachelor's,3.9,65.1,63.8,60.4,1,1
+APP_1139,35,Male,Master's,9.2,73.9,76.0,75.2,0,1
+APP_1140,48,Female,Bachelor's,15.0,81.3,71.1,63.0,1,0
+APP_1141,26,Male,Bachelor's,4.5,83.5,69.5,71.7,1,1
+APP_1142,34,Female,High School,7.3,60.2,71.9,48.2,1,0
+APP_1143,27,Female,Master's,4.8,69.8,66.7,60.7,0,0
+APP_1144,29,Female,High School,5.2,59.6,76.7,48.7,0,0
+APP_1145,33,Male,Master's,3.1,63.5,68.0,63.0,1,0
+APP_1146,43,Male,Bachelor's,14.6,71.0,72.1,68.3,1,1
+APP_1147,46,Female,Bachelor's,16.9,76.8,77.5,64.8,1,1
+APP_1148,36,Female,Bachelor's,6.6,77.8,72.6,59.3,1,0
+APP_1149,30,Male,Bachelor's,3.9,73.1,75.8,83.4,0,0
+APP_1150,51,Female,Bachelor's,13.8,65.6,76.0,62.2,1,0
+APP_1151,30,Male,Master's,2.9,85.6,75.7,68.7,1,0
+APP_1152,29,Female,Bachelor's,7.1,81.9,67.2,59.1,1,0
+APP_1153,21,Male,Bachelor's,2.4,59.2,58.2,47.1,1,0
+APP_1154,43,Male,Bachelor's,14.7,90.1,58.9,75.7,1,1
+APP_1155,40,Female,Bachelor's,11.4,78.4,55.3,68.5,1,1
+APP_1156,50,Male,Bachelor's,17.5,77.6,91.8,85.5,1,1
+APP_1157,23,Male,Bachelor's,2.1,72.2,46.6,59.9,0,0
+APP_1158,43,Male,Bachelor's,15.2,77.4,85.3,76.7,1,1
+APP_1159,34,Male,High School,7.1,74.7,60.3,65.2,1,0
+APP_1160,39,Female,Bachelor's,13.5,78.4,84.6,71.9,0,1
+APP_1161,21,Male,Bachelor's,0.7,63.9,46.2,46.9,0,0
+APP_1162,44,Female,Bachelor's,11.8,54.0,69.8,56.8,1,0
+APP_1163,39,Female,Bachelor's,12.0,80.9,86.7,75.8,1,1
+APP_1164,33,Male,PhD,8.8,75.2,82.2,79.0,1,1
+APP_1165,38,Male,Bachelor's,9.8,82.0,68.1,73.9,1,1
+APP_1166,27,Female,Master's,4.2,78.0,52.0,56.8,1,0
+APP_1167,29,Female,Bachelor's,4.7,66.6,56.4,47.3,1,0
+APP_1168,30,Female,Bachelor's,5.1,81.3,83.7,63.8,1,0
+APP_1169,21,Female,High School,0.4,66.4,62.7,54.3,0,0
+APP_1170,39,Male,Bachelor's,11.6,76.8,71.3,69.8,1,0
+APP_1171,42,Male,Master's,11.6,76.7,76.9,68.9,1,1
+APP_1172,28,Female,Master's,3.5,90.1,58.2,53.8,0,1
+APP_1173,36,Male,Bachelor's,8.7,65.6,75.1,71.4,1,0
+APP_1174,31,Female,Master's,3.9,69.3,67.2,59.6,0,0
+APP_1175,35,Male,Bachelor's,7.7,59.4,73.6,62.0,1,0
+APP_1176,28,Female,High School,3.9,74.4,61.6,62.2,1,0
+APP_1177,27,Male,Master's,4.4,67.0,55.8,58.9,1,0
+APP_1178,41,Male,Bachelor's,13.3,71.4,68.4,71.7,1,1
+APP_1179,33,Male,High School,5.6,62.5,74.4,60.8,1,0
+APP_1180,48,Male,PhD,16.5,85.2,81.7,92.9,1,1
+APP_1181,33,Female,PhD,10.2,67.0,75.9,60.4,1,1
+APP_1182,26,Male,Bachelor's,3.1,45.6,78.1,50.5,1,0
+APP_1183,42,Male,Bachelor's,12.6,80.6,70.4,89.2,1,1
+APP_1184,38,Male,Master's,10.7,55.3,74.3,68.6,1,1
+APP_1185,38,Male,Bachelor's,11.0,83.7,67.1,80.0,1,1
+APP_1186,42,Female,Bachelor's,15.4,94.1,83.0,85.3,1,1
+APP_1187,28,Male,Bachelor's,6.2,69.6,73.1,71.2,1,1
+APP_1188,32,Female,PhD,5.4,90.4,68.3,68.7,1,1
+APP_1189,32,Male,PhD,4.5,75.9,58.7,64.0,1,1
+APP_1190,24,Female,Master's,4.1,89.7,82.5,71.4,0,0
+APP_1191,31,Male,High School,6.1,63.5,60.7,60.6,1,1
+APP_1192,43,Male,Bachelor's,11.6,50.3,72.8,64.6,1,1
+APP_1193,35,Female,Bachelor's,8.9,72.4,94.6,70.0,1,0
+APP_1194,23,Female,Master's,0.5,88.3,78.2,60.3,1,0
+APP_1195,22,Female,Bachelor's,2.3,74.2,84.9,63.0,0,0
+APP_1196,45,Male,High School,14.5,68.7,65.7,72.6,1,0
+APP_1197,32,Male,Master's,5.7,77.4,82.7,78.7,1,1
+APP_1198,28,Female,Bachelor's,4.7,80.5,69.9,62.8,0,0
+APP_1199,31,Male,Master's,6.7,73.8,76.0,81.4,0,1
+APP_1200,22,Female,High School,4.1,94.4,87.6,76.9,1,0
+APP_1201,43,Female,Master's,14.8,74.9,72.4,63.7,1,0
+APP_1202,30,Female,High School,7.3,79.6,68.7,63.4,0,0
+APP_1203,43,Female,High School,10.4,79.3,60.6,67.8,1,0
+APP_1204,33,Female,Bachelor's,4.1,62.5,78.3,49.9,0,0
+APP_1205,43,Male,Bachelor's,15.5,73.4,67.8,83.0,1,1
+APP_1206,35,Male,Bachelor's,8.9,83.9,81.3,75.8,1,0
+APP_1207,39,Female,High School,10.4,72.8,53.1,59.6,1,0
+APP_1208,38,Male,High School,11.2,75.4,75.4,75.9,1,1
+APP_1209,37,Male,Master's,9.2,59.3,66.8,63.8,1,0
+APP_1210,36,Male,Bachelor's,8.9,80.1,78.4,70.4,1,1
+APP_1211,31,Female,Master's,6.0,77.2,72.0,64.7,1,0
+APP_1212,47,Female,Master's,17.6,81.6,70.8,60.5,0,0
+APP_1213,26,Female,High School,2.6,69.6,63.0,43.3,0,0
+APP_1214,33,Male,Master's,7.6,71.0,64.2,72.4,1,0
+APP_1215,33,Male,Bachelor's,7.4,66.0,79.0,78.8,1,1
+APP_1216,36,Female,Bachelor's,11.0,72.2,61.4,55.2,1,1
+APP_1217,30,Male,High School,2.8,61.1,64.3,63.1,1,1
+APP_1218,35,Female,Master's,8.3,98.7,76.4,76.9,1,1
+APP_1219,32,Female,Bachelor's,5.9,80.7,86.2,66.5,1,1
+APP_1220,22,Male,Bachelor's,2.1,58.3,68.6,64.6,1,1
+APP_1221,33,Male,PhD,9.2,100.0,72.8,82.6,1,1
+APP_1222,25,Male,Bachelor's,4.5,65.6,72.3,67.2,0,0
+APP_1223,21,Female,Master's,0.2,70.4,49.3,37.2,1,0
+APP_1224,34,Female,Master's,9.9,86.4,61.5,57.5,1,1
+APP_1225,37,Male,PhD,9.0,58.6,71.4,71.2,1,0
+APP_1226,37,Female,PhD,9.2,77.0,68.1,64.3,1,1
+APP_1227,37,Male,PhD,9.0,73.3,59.1,66.1,1,1
+APP_1228,21,Male,Bachelor's,0.0,69.2,76.6,73.2,1,1
+APP_1229,23,Female,Master's,5.2,77.5,74.4,70.0,1,1
+APP_1230,47,Male,Master's,15.4,80.0,76.8,81.3,1,1
+APP_1231,25,Male,Master's,1.3,69.6,63.5,52.8,0,0
+APP_1232,37,Female,Bachelor's,8.3,84.0,71.7,64.4,1,0
+APP_1233,28,Male,PhD,3.3,78.5,78.3,67.0,1,1
+APP_1234,34,Female,Bachelor's,5.2,71.1,67.2,55.5,1,0
+APP_1235,28,Male,Bachelor's,6.4,73.0,74.7,65.6,1,1
+APP_1236,37,Male,Bachelor's,9.1,92.6,63.2,70.6,1,1
+APP_1237,34,Male,Bachelor's,7.0,73.7,71.4,58.6,1,0
+APP_1238,30,Male,Master's,5.4,68.4,83.3,71.6,1,1
+APP_1239,25,Male,High School,2.0,45.4,79.0,44.9,0,0
+APP_1240,35,Male,Master's,8.4,60.8,86.2,69.8,1,1
+APP_1241,24,Female,Master's,2.4,66.8,73.7,56.7,0,0
+APP_1242,36,Male,Bachelor's,6.4,70.3,70.6,64.0,1,1
+APP_1243,52,Male,Master's,24.5,81.3,74.1,73.2,1,1
+APP_1244,43,Male,Bachelor's,15.0,81.2,55.2,71.0,1,0
+APP_1245,38,Male,Master's,12.7,72.9,61.0,66.0,1,1
+APP_1246,32,Male,PhD,8.1,69.1,73.2,70.6,1,1
+APP_1247,21,Female,Bachelor's,0.6,73.9,67.1,46.9,0,0
+APP_1248,23,Male,Master's,2.4,86.1,85.0,75.6,1,1
+APP_1249,42,Female,Bachelor's,10.7,62.9,84.9,61.6,1,0
+APP_1250,27,Female,Bachelor's,2.5,71.3,62.0,50.7,0,0
+APP_1251,28,Male,Master's,5.0,53.5,79.9,71.0,0,0
+APP_1252,32,Male,Bachelor's,9.1,57.9,66.4,64.2,1,1
+APP_1253,25,Male,Bachelor's,1.9,62.1,75.5,64.5,0,1
+APP_1254,24,Female,Bachelor's,0.7,79.4,76.3,54.8,0,0
+APP_1255,33,Male,Bachelor's,8.3,64.6,83.3,72.9,1,1
+APP_1256,27,Female,Master's,3.1,63.6,66.2,48.3,1,0
+APP_1257,28,Female,High School,4.0,67.2,77.5,56.4,1,0
+APP_1258,27,Female,Bachelor's,3.6,69.9,50.5,50.0,0,0
+APP_1259,37,Female,Bachelor's,10.9,66.4,84.8,62.4,1,1
+APP_1260,31,Female,Master's,4.4,93.9,71.3,63.5,1,1
+APP_1261,32,Male,Bachelor's,7.1,69.2,70.4,65.3,1,1
+APP_1262,37,Male,Bachelor's,8.3,74.0,50.5,60.7,1,0
+APP_1263,32,Male,Bachelor's,8.1,68.5,66.9,67.8,1,0
+APP_1264,31,Female,Bachelor's,6.2,76.0,83.7,62.5,0,0
+APP_1265,36,Female,PhD,11.4,93.9,71.7,79.4,1,1
+APP_1266,38,Female,Bachelor's,10.0,91.5,78.6,85.7,1,1
+APP_1267,32,Male,Bachelor's,7.8,64.5,71.1,63.8,1,0
+APP_1268,34,Female,Master's,7.0,86.5,83.1,70.7,1,1
+APP_1269,27,Male,Bachelor's,2.0,74.2,70.6,70.5,1,1
+APP_1270,27,Male,Bachelor's,3.8,79.9,60.0,63.9,0,0
+APP_1271,39,Female,Bachelor's,12.4,74.7,72.9,59.9,1,1
+APP_1272,36,Male,Bachelor's,8.5,71.0,87.0,84.7,1,1
+APP_1273,36,Male,Master's,10.4,87.1,78.6,84.7,1,1
+APP_1274,35,Female,Master's,6.8,84.8,71.2,65.4,1,1
+APP_1275,33,Male,PhD,6.9,94.3,97.0,95.4,1,1
+APP_1276,38,Male,Master's,10.0,79.1,85.1,83.9,1,1
+APP_1277,40,Male,Bachelor's,12.8,74.8,80.6,78.1,1,1
+APP_1278,40,Male,Bachelor's,12.5,49.9,75.5,61.1,1,0
+APP_1279,32,Female,Master's,5.6,57.0,79.3,51.6,1,0
+APP_1280,43,Female,PhD,13.6,78.4,84.4,76.8,1,1
+APP_1281,35,Male,Master's,7.7,63.8,50.9,62.0,1,0
+APP_1282,38,Male,Bachelor's,11.6,83.7,76.0,79.0,1,1
+APP_1283,35,Male,Master's,10.7,63.7,72.1,78.1,1,1
+APP_1284,35,Female,Master's,,68.9,67.1,54.0,1,0
+APP_1285,28,Female,PhD,2.8,70.1,71.0,58.9,0,0
+APP_1286,38,Female,Master's,8.6,88.7,57.5,62.9,1,0
+APP_1287,53,Male,Bachelor's,18.4,73.5,56.4,78.3,1,1
+APP_1288,30,Male,Bachelor's,5.9,75.9,82.5,77.8,1,1
+APP_1289,34,Male,Bachelor's,6.1,73.3,74.8,70.4,0,1
+APP_1290,30,Female,Bachelor's,5.3,80.2,45.7,49.9,1,0
+APP_1291,29,Male,PhD,5.7,85.9,68.2,72.5,1,1
+APP_1292,44,Female,Bachelor's,12.4,75.3,81.1,64.6,1,0
+APP_1293,28,Female,Bachelor's,2.4,50.9,66.0,36.8,1,0
+APP_1294,30,Male,Bachelor's,4.3,67.6,82.0,70.5,1,1
+APP_1295,22,Male,Master's,1.2,70.6,80.9,64.3,1,1
+APP_1296,28,Male,Bachelor's,3.8,72.7,55.8,58.0,1,1
+APP_1297,21,Male,Bachelor's,0.0,59.3,66.6,55.3,0,0
+APP_1298,38,Male,Master's,6.0,86.2,67.6,73.1,1,1
+APP_1299,53,Female,Bachelor's,17.9,79.7,60.4,62.3,1,0
+APP_1300,30,Male,Bachelor's,2.6,59.2,54.4,62.1,1,0
+APP_1301,21,Male,Bachelor's,0.0,62.2,59.9,57.7,1,0
+APP_1302,39,Female,Bachelor's,12.2,95.8,65.9,81.6,1,1
+APP_1303,28,Female,Master's,2.6,78.8,73.7,56.2,1,1
+APP_1304,42,Male,Master's,12.2,89.5,84.7,90.0,1,1
+APP_1305,31,Female,High School,9.6,59.8,74.5,55.1,0,0
+APP_1306,28,Female,PhD,3.7,68.4,80.8,55.0,1,1
+APP_1307,32,Female,Master's,6.8,67.6,69.7,66.7,1,0
+APP_1308,38,Female,Bachelor's,7.6,74.3,76.7,58.4,1,1
+APP_1309,31,Male,Bachelor's,5.9,69.3,68.6,54.8,0,0
+APP_1310,29,Female,Bachelor's,7.7,67.3,66.3,51.9,1,0
+APP_1311,32,Male,Master's,6.3,70.6,91.2,65.4,1,1
+APP_1312,24,Female,Bachelor's,0.5,59.0,44.9,32.5,0,0
+APP_1313,36,Female,Bachelor's,6.9,69.9,51.7,45.9,1,0
+APP_1314,21,Male,Master's,0.1,81.8,73.9,68.2,1,1
+APP_1315,30,Male,Master's,4.5,57.3,68.9,49.6,1,0
+APP_1316,38,Female,Master's,10.0,80.6,59.1,66.3,1,0
+APP_1317,35,Female,Master's,5.2,88.1,61.3,50.6,1,1
+APP_1318,37,Male,Bachelor's,10.8,72.6,62.5,68.8,1,0
+APP_1319,33,Female,Master's,5.2,68.1,80.7,57.3,0,0
+APP_1320,41,Female,Bachelor's,9.8,83.6,83.6,74.8,0,0
+APP_1321,40,Male,Bachelor's,9.5,63.3,87.7,75.7,1,0
+APP_1322,36,Male,PhD,10.1,79.8,59.6,76.7,1,1
+APP_1323,40,Male,Bachelor's,7.2,61.1,56.8,57.4,1,1
+APP_1324,38,Female,Bachelor's,10.7,54.9,57.4,47.2,1,0
+APP_1325,30,Male,Master's,8.6,74.4,85.9,79.2,1,0
+APP_1326,23,Female,Bachelor's,2.5,55.5,73.0,53.4,1,0
+APP_1327,36,Male,Bachelor's,7.6,72.2,71.5,74.0,1,0
+APP_1328,37,Female,Bachelor's,13.1,87.9,74.9,72.8,1,1
+APP_1329,41,Male,Master's,8.5,95.4,72.4,81.9,1,1
+APP_1330,26,Male,Master's,4.1,73.9,60.2,62.9,1,1
+APP_1331,26,Female,Bachelor's,0.7,78.2,73.4,58.4,1,0
+APP_1332,36,Male,Bachelor's,7.7,76.6,68.8,80.9,1,1
+APP_1333,32,Female,Master's,3.7,68.6,59.3,48.5,1,0
+APP_1334,21,Female,Bachelor's,0.3,47.0,73.8,41.2,0,0
+APP_1335,36,Female,Bachelor's,10.5,91.4,67.4,66.2,1,1
+APP_1336,21,Female,High School,0.0,53.0,68.3,45.2,0,0
+APP_1337,26,Male,Bachelor's,4.1,84.4,68.2,59.9,1,1
+APP_1338,43,Female,Bachelor's,14.8,83.0,82.1,71.2,1,1
+APP_1339,46,Female,Master's,13.3,69.1,76.9,68.4,1,1
+APP_1340,24,Male,PhD,2.7,78.2,64.1,62.5,1,1
+APP_1341,31,Male,Bachelor's,4.8,92.8,72.9,77.4,1,1
+APP_1342,33,Female,Master's,5.9,90.3,75.6,77.5,1,1
+APP_1343,46,Male,Bachelor's,12.9,70.6,77.6,77.1,1,0
+APP_1344,29,Female,High School,5.2,60.2,78.2,43.5,0,0
+APP_1345,30,Female,Master's,7.1,76.0,66.3,51.5,1,0
+APP_1346,44,Female,Bachelor's,13.9,75.0,79.5,66.3,1,1
+APP_1347,30,Male,PhD,4.6,88.8,56.4,64.3,1,1
+APP_1348,38,Male,Bachelor's,8.5,80.7,69.8,74.1,1,0
+APP_1349,22,Male,Bachelor's,1.0,49.9,65.6,50.8,0,0
+APP_1350,32,Male,Bachelor's,6.2,76.2,84.6,81.1,1,1
+APP_1351,21,Female,Bachelor's,0.0,65.1,66.4,42.1,0,0
+APP_1352,25,Female,Master's,2.6,72.2,77.0,55.9,0,0
+APP_1353,39,Male,Master's,12.4,81.3,56.7,73.1,1,1
+APP_1354,33,Male,Bachelor's,6.0,83.8,66.6,73.1,1,1
+APP_1355,31,Female,Bachelor's,5.5,81.1,61.5,58.1,1,1
+APP_1356,28,Male,Master's,3.7,64.7,96.1,60.5,1,1
+APP_1357,31,Female,Master's,1.5,70.4,63.9,50.6,1,0
+APP_1358,35,Male,High School,7.2,64.3,69.3,64.6,1,0
+APP_1359,40,Female,High School,9.5,53.0,70.6,57.0,1,0
+APP_1360,21,Male,High School,1.6,64.0,50.7,56.7,0,0
+APP_1361,27,Female,Bachelor's,3.7,89.0,64.0,61.2,1,0
+APP_1362,34,Male,Bachelor's,6.5,53.6,74.3,63.7,1,0
+APP_1363,32,Female,Bachelor's,5.9,70.9,70.9,63.8,1,0
+APP_1364,36,Male,Bachelor's,8.4,72.3,47.9,67.4,1,1
+APP_1365,35,Male,Bachelor's,6.8,74.8,64.7,69.0,1,1
+APP_1366,31,Female,High School,5.0,57.4,78.0,64.0,1,0
+APP_1367,29,Male,PhD,5.1,61.6,79.7,63.1,0,1
+APP_1368,31,Male,Bachelor's,6.1,56.8,82.3,60.2,1,0
+APP_1369,41,Male,Bachelor's,12.9,90.0,62.7,77.9,1,0
+APP_1370,28,Male,Bachelor's,2.1,58.2,81.5,60.9,1,1
+APP_1371,33,Male,Bachelor's,5.5,65.6,69.5,52.1,1,1
+APP_1372,34,Female,Master's,7.8,97.6,88.7,73.5,1,1
+APP_1373,44,Male,Bachelor's,14.3,69.3,73.0,74.9,1,0
+APP_1374,31,Female,Bachelor's,5.9,74.7,49.6,50.2,0,0
+APP_1375,40,Female,PhD,10.1,91.2,84.0,70.4,1,0
+APP_1376,42,Male,Master's,11.1,88.4,69.4,79.2,1,1
+APP_1377,33,Female,Master's,8.3,61.8,69.1,55.3,1,0
+APP_1378,31,Female,Bachelor's,7.5,64.8,56.1,53.9,1,0
+APP_1379,31,Female,Bachelor's,9.2,76.6,87.4,65.5,1,1
+APP_1380,31,Male,Master's,4.3,93.3,66.3,78.1,1,1
+APP_1381,39,Male,Bachelor's,10.3,66.2,87.4,70.3,1,1
+APP_1382,35,Male,Master's,6.0,69.0,67.8,63.1,1,0
+APP_1383,35,Female,Master's,9.2,80.8,63.9,70.0,1,1
+APP_1384,25,Female,Bachelor's,4.4,76.6,82.7,57.4,1,0
+APP_1385,26,Female,Bachelor's,1.7,75.3,67.9,50.7,0,0
+APP_1386,48,Male,Bachelor's,13.6,67.6,72.1,65.8,1,0
+APP_1387,32,Female,Bachelor's,7.4,66.6,57.8,47.5,1,0
+APP_1388,27,Male,Master's,5.1,75.8,67.2,68.2,1,0
+APP_1389,43,Female,Master's,10.4,90.5,77.9,75.5,1,1
+APP_1390,35,Male,Bachelor's,6.3,68.9,57.2,61.8,1,0
+APP_1391,37,Female,Master's,12.8,78.7,69.1,63.5,1,0
+APP_1392,32,Female,Bachelor's,5.4,60.0,65.7,43.8,0,0
+APP_1393,31,Male,Master's,6.8,94.3,73.0,75.3,0,1
+APP_1394,32,Male,Bachelor's,5.4,72.4,84.7,65.2,1,0
+APP_1395,23,Female,Master's,1.7,82.5,67.6,60.6,0,0
+APP_1396,32,Male,Master's,5.1,73.9,64.9,69.8,1,0
+APP_1397,35,Female,Bachelor's,7.3,73.0,98.0,69.3,1,1
+APP_1398,46,Female,Bachelor's,13.9,61.0,68.5,59.7,1,0
+APP_1399,34,Female,Master's,3.5,49.9,69.3,49.8,1,0
+APP_1400,21,Male,Bachelor's,0.0,80.1,64.4,64.1,1,1
+APP_1401,32,Male,Master's,5.4,74.6,69.1,74.9,1,0
+APP_1402,53,Male,PhD,,90.5,80.4,79.7,1,1
+APP_1403,39,Female,Master's,10.0,63.9,82.7,60.5,1,0
+APP_1404,27,Male,Bachelor's,2.8,59.5,73.0,58.4,1,0
+APP_1405,37,Male,Bachelor's,6.5,82.7,81.0,80.1,0,1
+APP_1406,28,Male,PhD,4.9,94.7,84.2,74.5,1,1
+APP_1407,23,Female,Bachelor's,0.5,60.8,70.3,54.9,0,1
+APP_1408,30,Male,High School,3.0,73.2,70.8,68.7,0,0
+APP_1409,34,Female,High School,6.2,70.3,79.3,69.0,0,0
+APP_1410,21,Female,Master's,0.0,68.7,58.9,46.0,0,0
+APP_1411,25,Female,Bachelor's,2.2,88.0,93.8,66.8,0,1
+APP_1412,33,Female,Bachelor's,4.9,65.7,64.6,54.8,1,0
+APP_1413,30,Female,Bachelor's,6.5,84.6,66.8,66.9,0,0
+APP_1414,36,Female,Master's,7.3,79.1,60.4,54.2,0,0
+APP_1415,24,Male,Bachelor's,1.9,68.2,56.8,47.5,1,0
+APP_1416,38,Female,Master's,9.5,91.1,83.1,64.3,0,0
+APP_1417,24,Female,Master's,1.5,74.1,93.2,64.2,0,0
+APP_1418,45,Female,PhD,16.2,83.3,72.0,75.8,1,0
+APP_1419,21,Female,Master's,0.7,85.0,73.7,52.8,0,0
+APP_1420,25,Female,Bachelor's,3.6,82.6,71.5,58.7,0,1
+APP_1421,36,Female,Master's,11.1,90.4,83.9,73.1,0,1
+APP_1422,45,Male,High School,11.5,31.2,92.2,73.6,1,1
+APP_1423,35,Male,PhD,5.4,81.4,89.1,89.7,1,0
+APP_1424,37,Male,Bachelor's,10.6,76.6,69.3,75.7,1,1
+APP_1425,33,Male,Master's,5.7,73.6,77.3,75.4,0,1
+APP_1426,26,Male,Master's,4.0,79.2,77.7,76.2,1,0
+APP_1427,29,Male,Bachelor's,3.7,72.3,69.1,59.1,0,0
+APP_1428,24,Male,Master's,2.0,78.5,59.7,66.4,0,1
+APP_1429,24,Female,High School,2.4,62.9,58.9,40.9,0,0
+APP_1430,36,Male,Bachelor's,11.6,90.9,83.5,85.0,1,1
+APP_1431,25,Female,Bachelor's,2.1,76.6,81.2,65.6,0,0
+APP_1432,35,Female,Bachelor's,11.1,80.5,69.8,65.7,1,0
+APP_1433,24,Male,Bachelor's,0.0,72.2,70.6,68.2,0,0
+APP_1434,35,Male,PhD,7.5,90.4,86.6,89.6,0,1
+APP_1435,29,Male,Bachelor's,1.2,78.6,51.4,50.3,0,0
+APP_1436,43,Female,Bachelor's,13.8,75.5,68.4,52.6,1,0
+APP_1437,35,Male,Master's,7.3,85.5,92.7,89.0,1,1
+APP_1438,42,Male,Master's,10.7,79.3,76.7,83.6,1,1
+APP_1439,28,Female,High School,3.6,86.6,56.0,57.2,0,0
+APP_1440,33,Female,PhD,5.1,88.1,75.0,67.1,1,1
+APP_1441,26,Male,High School,2.8,59.4,77.2,66.8,1,0
+APP_1442,30,Male,Bachelor's,7.6,96.8,45.2,74.5,1,1
+APP_1443,31,Male,Bachelor's,6.8,49.7,72.1,58.4,0,0
+APP_1444,28,Male,Master's,5.0,80.2,68.0,74.3,1,1
+APP_1445,24,Male,Bachelor's,2.3,61.3,52.4,51.5,1,0
+APP_1446,23,Female,Bachelor's,3.1,88.9,69.9,62.9,0,0
+APP_1447,21,Female,Master's,0.0,72.7,68.6,52.6,0,0
+APP_1448,25,Female,Bachelor's,2.3,60.3,68.6,44.2,0,0
+APP_1449,38,Female,Bachelor's,11.4,72.2,68.5,57.9,1,0
+APP_1450,21,Male,Master's,0.0,62.5,59.8,65.6,1,0
+APP_1451,23,Female,Master's,0.9,67.4,55.8,40.9,0,0
+APP_1452,46,Female,Bachelor's,14.6,73.8,66.2,63.8,0,0
+APP_1453,28,Female,Bachelor's,6.0,63.3,78.7,59.8,1,0
+APP_1454,35,Female,PhD,8.2,81.6,77.2,65.7,1,1
+APP_1455,38,Male,Bachelor's,14.1,81.0,72.2,81.1,1,0
+APP_1456,38,Male,High School,9.7,60.3,,63.6,1,0
+APP_1457,22,Male,Bachelor's,3.1,51.8,65.3,50.5,1,0
+APP_1458,31,Male,Bachelor's,4.4,73.3,76.9,72.2,1,0
+APP_1459,21,Female,PhD,0.0,78.6,77.0,54.5,0,0
+APP_1460,51,Male,Bachelor's,18.9,87.9,69.8,88.4,1,1
+APP_1461,22,Female,High School,2.4,71.5,40.7,44.8,1,0
+APP_1462,25,Female,Bachelor's,2.1,85.0,62.0,52.6,0,0
+APP_1463,26,Male,High School,2.0,75.9,61.9,64.4,0,0
+APP_1464,22,Male,Bachelor's,0.0,95.1,58.9,63.2,0,1
+APP_1465,43,Female,PhD,13.6,100.0,72.6,76.7,1,1
+APP_1466,50,Female,Master's,17.6,63.9,84.3,63.5,1,0
+APP_1467,30,Male,High School,7.2,46.0,68.1,53.0,1,0
+APP_1468,23,Male,Bachelor's,2.9,69.0,78.9,62.9,1,0
+APP_1469,21,Female,Bachelor's,0.5,72.6,53.1,58.3,0,0
+APP_1470,31,Male,Bachelor's,3.5,68.7,66.2,63.1,0,0
+APP_1471,31,Female,Bachelor's,4.4,77.5,50.1,48.4,0,0
+APP_1472,28,Male,Bachelor's,4.4,67.2,65.3,59.5,1,0
+APP_1473,35,Male,Master's,6.0,66.9,61.6,64.8,1,0
+APP_1474,36,Male,Master's,,68.8,85.1,69.4,1,1
+APP_1475,35,Male,Bachelor's,5.4,68.7,74.0,61.9,0,1
+APP_1476,31,Male,PhD,6.7,86.5,84.5,79.8,1,1
+APP_1477,25,Male,Bachelor's,3.0,64.0,64.8,59.5,1,0
+APP_1478,38,Female,Bachelor's,9.7,70.8,61.2,54.6,1,0
+APP_1479,33,Male,Master's,4.8,79.3,61.2,61.9,1,0
+APP_1480,39,Male,High School,9.6,68.6,72.0,68.4,1,0
+APP_1481,39,Male,Bachelor's,8.3,84.5,89.0,79.9,1,1
+APP_1482,23,Male,Master's,1.3,61.3,74.6,57.7,0,0
+APP_1483,23,Female,Bachelor's,0.0,55.1,64.3,44.0,1,0
+APP_1484,28,Male,Master's,1.3,74.1,68.6,75.0,1,0
+APP_1485,25,Female,Bachelor's,2.0,72.6,68.4,59.9,0,0
+APP_1486,38,Male,Master's,,71.4,95.5,92.3,1,1
+APP_1487,36,Female,High School,7.6,83.4,81.0,64.8,1,1
+APP_1488,41,Male,Bachelor's,11.9,95.5,74.8,93.1,1,1
+APP_1489,36,Female,Bachelor's,10.8,68.0,72.9,62.1,1,0
+APP_1490,35,Male,Master's,11.0,93.3,76.8,88.7,1,1
+APP_1491,42,Male,Bachelor's,15.4,52.8,78.3,70.5,1,1
+APP_1492,36,Female,Master's,7.8,86.8,68.6,62.8,1,0
+APP_1493,33,Female,Bachelor's,7.7,63.4,62.3,55.8,1,1
+APP_1494,44,Female,Bachelor's,15.0,87.7,83.6,76.8,1,0
+APP_1495,34,Male,Bachelor's,9.2,63.3,71.4,58.7,1,0
+APP_1496,31,Female,High School,4.9,66.7,77.2,56.1,1,0
+APP_1497,27,Female,PhD,4.9,67.9,90.2,66.6,0,1
+APP_1498,38,Female,Bachelor's,6.5,69.3,75.5,60.0,1,1
+APP_1499,42,Male,Master's,14.0,99.0,78.5,90.1,1,1
+APP_1500,33,Female,Bachelor's,6.6,70.5,100.0,64.8,1,1
+APP_1501,42,Female,Bachelor's,12.6,98.0,74.5,76.6,0,1
+APP_1502,21,Female,Bachelor's,0.0,62.9,57.1,42.6,0,0
+APP_1503,33,Male,Master's,5.3,89.4,69.0,73.0,1,1
+APP_1504,33,Male,Master's,7.7,58.3,88.2,67.0,1,1
+APP_1505,28,Female,Bachelor's,3.5,66.4,56.3,52.0,0,0
+APP_1506,50,Male,Master's,18.6,77.4,69.0,76.8,1,0
+APP_1507,33,Female,Bachelor's,6.4,87.6,81.3,69.7,1,0
+APP_1508,30,Male,Bachelor's,5.8,73.0,67.3,77.2,1,0
+APP_1509,33,Male,Master's,4.0,50.9,70.3,59.6,1,0
+APP_1510,21,Female,Bachelor's,0.1,53.3,78.8,53.4,0,0
+APP_1511,28,Male,Master's,4.9,62.8,64.5,62.2,1,0
+APP_1512,40,Male,PhD,9.1,89.2,60.5,72.4,1,1
+APP_1513,28,Female,PhD,2.6,83.3,59.0,49.5,0,0
+APP_1514,27,Female,Master's,3.0,68.9,76.9,57.1,1,0
+APP_1515,42,Female,Bachelor's,12.2,69.8,74.9,50.3,1,0
+APP_1516,43,Male,Master's,10.3,84.7,66.7,77.1,1,1
+APP_1517,37,Male,Bachelor's,7.7,60.5,59.1,61.9,1,0
+APP_1518,30,Female,Bachelor's,6.6,76.4,67.6,57.6,1,0
+APP_1519,31,Male,Bachelor's,3.5,73.4,80.4,69.6,0,1
+APP_1520,27,Male,High School,4.5,64.3,59.2,52.8,1,0
+APP_1521,26,Male,PhD,1.9,78.5,66.0,72.2,1,0
+APP_1522,25,Female,Master's,3.2,73.3,59.2,49.5,1,0
+APP_1523,29,Female,Bachelor's,5.4,76.0,66.2,52.1,0,0
+APP_1524,26,Female,Bachelor's,2.5,54.7,72.3,50.4,0,0
+APP_1525,22,Female,Master's,0.0,76.5,91.2,62.3,1,1
+APP_1526,35,Male,Bachelor's,4.2,80.7,71.6,68.6,1,0
+APP_1527,35,Male,Master's,6.3,77.8,71.7,68.8,1,1
+APP_1528,45,Male,PhD,12.9,88.3,85.1,85.7,1,1
+APP_1529,28,Male,Bachelor's,2.9,67.9,76.0,72.2,1,0
+APP_1530,35,Male,Bachelor's,8.2,82.1,65.1,74.4,1,0
+APP_1531,35,Male,Bachelor's,5.8,71.7,93.1,76.0,1,1
+APP_1532,31,Male,High School,5.7,55.9,67.8,64.1,1,0
+APP_1533,38,Female,Bachelor's,10.6,83.0,74.1,67.7,1,1
+APP_1534,39,Female,High School,9.5,53.5,74.8,56.5,1,0
+APP_1535,35,Male,High School,7.6,72.3,72.1,70.9,1,0
+APP_1536,31,Male,Bachelor's,4.2,65.9,84.7,72.1,1,1
+APP_1537,30,Female,Bachelor's,4.9,65.7,63.8,49.0,0,1
+APP_1538,23,Female,Master's,0.1,71.9,77.9,49.2,1,0
+APP_1539,27,Female,High School,2.2,58.1,68.4,51.9,0,0
+APP_1540,29,Male,Master's,5.4,79.2,81.7,82.2,1,0
+APP_1541,25,Female,Bachelor's,1.8,68.9,66.5,45.4,0,0
+APP_1542,36,Male,High School,7.2,62.6,65.0,63.9,1,0
+APP_1543,42,Male,High School,10.8,85.6,77.1,78.2,1,1
+APP_1544,26,Male,Master's,4.8,75.5,75.3,74.6,1,1
+APP_1545,35,Male,Bachelor's,6.7,78.3,62.1,69.2,1,1
+APP_1546,26,Male,Bachelor's,4.9,85.3,83.2,94.0,1,1
+APP_1547,31,Male,High School,4.7,82.0,75.0,71.2,1,1
+APP_1548,28,Female,,4.6,82.3,72.9,69.1,0,1
+APP_1549,37,Male,Bachelor's,12.2,72.4,67.6,80.6,1,0
+APP_1550,28,Male,Bachelor's,4.0,54.8,73.0,62.5,1,0
+APP_1551,40,Male,Master's,9.7,79.0,80.0,78.0,1,1
+APP_1552,31,Male,Bachelor's,4.9,81.9,53.8,65.2,1,1
+APP_1553,28,Male,Bachelor's,6.3,75.1,74.0,70.9,0,0
+APP_1554,24,Male,Master's,0.8,34.4,76.8,55.5,1,0
+APP_1555,35,Male,Bachelor's,11.2,84.0,48.4,64.9,1,1
+APP_1556,39,Female,High School,11.8,82.0,72.1,66.7,1,1
+APP_1557,35,Female,Bachelor's,7.8,69.3,77.7,59.2,0,0
+APP_1558,49,Male,High School,17.3,86.5,77.9,73.6,1,1
+APP_1559,43,Female,PhD,14.8,90.0,85.2,80.3,1,1
+APP_1560,31,Female,Master's,4.1,65.7,68.2,57.5,1,0
+APP_1561,31,Female,Bachelor's,6.4,84.8,59.8,55.9,1,0
+APP_1562,36,Female,Bachelor's,8.0,59.3,52.8,52.3,1,0
+APP_1563,27,Female,Master's,4.4,72.5,82.5,52.8,1,1
+APP_1564,41,Female,Master's,8.9,74.6,80.1,64.9,1,0
+APP_1565,36,Female,High School,8.5,61.3,80.7,58.4,0,0
+APP_1566,35,Male,Master's,8.1,78.9,65.6,71.3,1,0
+APP_1567,38,Male,Bachelor's,,87.1,79.2,80.7,1,1
+APP_1568,45,Male,Master's,12.4,91.8,59.3,77.0,1,1
+APP_1569,34,Male,Bachelor's,8.1,80.3,62.1,68.2,1,1
+APP_1570,32,Male,Bachelor's,6.0,53.4,71.4,59.9,1,0
+APP_1571,44,Male,Master's,14.8,66.3,81.8,82.0,1,1
+APP_1572,40,Female,Master's,10.1,78.8,90.3,68.6,1,0
+APP_1573,31,Female,Bachelor's,2.7,68.5,66.5,62.7,1,0
+APP_1574,33,Female,High School,5.4,62.6,59.2,45.5,1,0
+APP_1575,34,Male,Master's,10.5,97.4,64.5,81.6,1,1
+APP_1576,36,Male,Bachelor's,7.8,73.6,63.9,70.6,0,0
+APP_1577,23,Female,Bachelor's,0.0,72.7,90.2,58.4,0,0
+APP_1578,22,Female,Master's,0.9,81.0,77.9,66.3,0,0
+APP_1579,27,Female,High School,3.1,66.7,78.2,58.2,0,0
+APP_1580,26,Female,High School,1.4,92.2,64.1,58.3,1,0
+APP_1581,28,Female,High School,2.5,55.9,66.9,53.0,0,0
+APP_1582,38,Male,PhD,10.6,74.1,82.7,72.5,1,1
+APP_1583,32,Male,Bachelor's,2.7,59.0,63.9,54.2,1,1
+APP_1584,34,Male,Master's,6.0,90.6,69.2,78.1,1,1
+APP_1585,24,Female,PhD,1.8,82.7,65.9,60.4,1,1
+APP_1586,30,Female,Master's,7.4,69.5,68.1,58.3,1,1
+APP_1587,37,Male,Bachelor's,12.1,66.4,72.7,71.2,1,0
+APP_1588,37,Female,Bachelor's,8.1,87.2,62.6,61.4,1,0
+APP_1589,28,Male,Bachelor's,6.9,75.6,73.3,77.0,1,0
+APP_1590,34,Male,Bachelor's,5.7,85.8,72.8,75.5,1,1
+APP_1591,49,Male,PhD,13.8,82.0,75.0,74.9,1,1
+APP_1592,33,Male,Master's,6.8,80.1,,65.0,1,0
+APP_1593,28,Female,Bachelor's,,72.1,70.0,62.0,1,0
+APP_1594,32,Male,Bachelor's,6.8,65.2,65.3,60.2,1,0
+APP_1595,34,Female,Master's,8.2,74.2,73.3,62.8,1,1
+APP_1596,32,Female,Bachelor's,7.9,60.1,81.7,65.2,1,0
+APP_1597,33,Male,Master's,4.9,78.6,59.2,68.1,1,0
+APP_1598,23,Male,Bachelor's,1.6,76.1,90.3,69.4,1,0
+APP_1599,26,Female,Master's,2.3,82.0,70.1,53.1,0,0
+APP_1600,32,Male,Master's,8.3,82.8,77.0,86.4,1,1
+APP_1601,32,Female,Bachelor's,5.3,69.4,62.3,47.4,0,0
+APP_1602,29,Male,Bachelor's,5.6,87.2,81.4,75.3,1,1
+APP_1603,32,Female,Master's,6.5,83.9,71.0,64.9,1,0
+APP_1604,33,Female,Bachelor's,5.8,85.6,66.1,60.2,0,0
+APP_1605,39,Male,Bachelor's,12.4,90.9,66.6,82.7,1,1
+APP_1606,32,Male,Bachelor's,6.1,70.0,67.5,58.7,1,0
+APP_1607,36,Female,Bachelor's,8.0,76.7,75.0,61.9,1,0
+APP_1608,29,Male,Master's,2.6,80.0,72.6,72.4,0,1
+APP_1609,37,Male,Bachelor's,10.2,62.1,71.2,71.2,1,1
+APP_1610,36,Male,Bachelor's,10.5,62.5,64.6,62.9,1,0
+APP_1611,39,Male,Master's,8.9,62.6,65.4,59.5,1,0
+APP_1612,38,Female,High School,12.3,71.5,65.7,61.9,1,0
+APP_1613,37,Female,Bachelor's,8.3,69.3,75.5,53.7,1,0
+APP_1614,32,Male,Master's,5.3,58.6,78.5,71.1,1,0
+APP_1615,35,Female,Master's,4.1,74.4,79.4,60.9,1,0
+APP_1616,41,Male,Bachelor's,10.4,73.3,71.6,69.4,1,1
+APP_1617,28,Male,Master's,7.7,87.8,76.5,73.1,1,1
+APP_1618,28,Female,Bachelor's,3.5,90.6,67.5,58.7,0,0
+APP_1619,34,Female,Bachelor's,8.3,77.6,53.5,47.6,1,0
+APP_1620,36,Male,PhD,8.5,71.6,72.8,73.4,1,1
+APP_1621,27,Male,Master's,5.3,80.5,68.1,65.9,1,1
+APP_1622,32,Male,Bachelor's,6.9,71.9,60.0,66.7,1,0
+APP_1623,32,Female,Bachelor's,6.1,68.7,64.5,56.5,1,0
+APP_1624,21,Male,Bachelor's,1.8,59.2,70.0,63.4,1,1
+APP_1625,31,Male,High School,6.0,63.3,56.8,60.3,1,0
+APP_1626,32,Female,Master's,5.3,71.8,64.7,60.1,1,0
+APP_1627,32,Male,Master's,4.1,81.3,86.9,83.3,0,1
+APP_1628,43,Male,Bachelor's,14.3,82.4,57.0,73.9,1,0
+APP_1629,24,Male,Bachelor's,1.5,87.2,66.7,70.4,1,1
+APP_1630,27,Male,Bachelor's,1.6,75.2,56.9,57.4,1,1
+APP_1631,21,Male,Bachelor's,0.0,71.5,60.5,53.6,1,0
+APP_1632,30,Female,Master's,3.3,69.1,69.2,59.7,1,1
+APP_1633,30,Female,Bachelor's,3.7,58.7,59.4,48.6,1,0
+APP_1634,29,Female,Bachelor's,1.3,61.9,74.2,53.8,1,0
+APP_1635,41,Female,Master's,12.8,71.6,88.0,66.4,1,1
+APP_1636,39,Male,PhD,9.1,52.5,83.6,75.6,1,0
+APP_1637,34,Male,Bachelor's,6.5,61.0,80.5,66.4,0,0
+APP_1638,30,Female,Bachelor's,6.3,88.2,56.4,55.1,1,0
+APP_1639,40,Male,Bachelor's,12.5,79.6,69.9,73.4,1,1
+APP_1640,33,Female,Bachelor's,7.2,68.1,75.2,66.5,1,0
+APP_1641,27,Female,Bachelor's,4.0,74.0,78.1,53.8,0,0
+APP_1642,21,Male,Bachelor's,0.0,46.5,85.5,53.8,0,0
+APP_1643,30,Male,Bachelor's,6.4,74.4,80.9,87.7,0,1
+APP_1644,38,Male,Bachelor's,12.4,89.1,81.3,89.3,1,1
+APP_1645,49,Male,Master's,15.6,79.6,100.0,84.1,1,1
+APP_1646,33,Male,Bachelor's,9.4,55.0,72.3,59.1,1,1
+APP_1647,27,Male,Master's,4.1,68.5,68.5,55.6,1,0
+APP_1648,24,Female,Master's,0.0,83.4,71.8,57.8,0,0
+APP_1649,37,Female,Master's,10.9,80.3,64.7,66.8,1,1
+APP_1650,21,Female,Master's,0.0,55.1,70.7,52.6,0,0
+APP_1651,37,Male,Master's,12.1,100.0,57.0,70.5,1,1
+APP_1652,39,Male,Master's,10.1,63.9,68.2,60.7,1,1
+APP_1653,36,Male,Bachelor's,6.0,68.6,68.9,65.3,1,1
+APP_1654,31,Male,Bachelor's,7.6,61.4,80.2,82.5,1,1
+APP_1655,37,Female,Bachelor's,9.9,63.1,82.6,66.2,1,0
+APP_1656,34,Male,Bachelor's,7.7,67.6,61.1,65.9,1,1
+APP_1657,27,Male,Bachelor's,4.9,77.1,90.5,70.6,1,1
+APP_1658,46,Female,Bachelor's,12.1,89.0,73.7,60.6,1,1
+APP_1659,30,Male,Bachelor's,6.3,67.4,72.6,67.3,1,0
+APP_1660,39,Male,High School,12.3,62.0,54.1,62.4,1,0
+APP_1661,21,Male,Bachelor's,1.1,72.8,62.2,59.4,0,1
+APP_1662,42,Female,Master's,15.2,86.0,85.8,72.6,1,1
+APP_1663,44,Female,Bachelor's,12.7,78.4,74.1,63.1,1,0
+APP_1664,33,Male,Master's,5.5,76.7,73.0,65.5,0,1
+APP_1665,37,Female,Bachelor's,12.7,74.7,74.7,72.5,1,1
+APP_1666,37,Female,Master's,9.8,77.9,59.0,54.5,1,0
+APP_1667,28,Female,Master's,5.0,71.6,70.8,55.1,1,1
+APP_1668,37,Male,High School,8.3,81.0,83.0,78.3,1,1
+APP_1669,27,Male,PhD,3.1,98.6,84.0,85.2,1,1
+APP_1670,29,Female,High School,3.3,68.2,65.9,47.4,1,0
+APP_1671,41,Male,Bachelor's,13.2,76.2,88.3,86.7,1,1
+APP_1672,40,Female,Master's,12.5,81.4,61.8,60.6,1,0
+APP_1673,28,Female,Bachelor's,7.4,65.3,60.9,51.4,1,0
+APP_1674,28,Male,Bachelor's,4.7,78.3,88.3,84.4,1,1
+APP_1675,28,Female,Bachelor's,3.3,73.9,74.9,52.6,1,0
+APP_1676,38,Female,High School,8.7,65.7,66.2,59.2,0,0
+APP_1677,26,Female,High School,3.0,75.6,66.5,59.7,0,1
+APP_1678,36,Male,High School,10.0,71.2,61.4,69.3,1,1
+APP_1679,38,Female,High School,9.7,60.6,72.2,56.0,1,1
+APP_1680,32,Female,Bachelor's,6.6,75.3,72.3,70.7,1,0
+APP_1681,40,Female,Bachelor's,10.3,76.7,71.8,63.7,1,0
+APP_1682,31,Female,Bachelor's,6.3,81.5,58.6,58.2,1,0
+APP_1683,31,Female,Master's,5.6,82.7,74.6,61.4,1,1
+APP_1684,26,Male,High School,3.3,65.2,61.9,60.1,1,1
+APP_1685,40,Male,Bachelor's,10.9,69.7,62.0,73.0,1,0
+APP_1686,27,Male,Master's,5.5,73.9,84.6,72.3,1,0
+APP_1687,36,Male,PhD,9.9,83.7,97.2,76.0,1,1
+APP_1688,32,Male,Bachelor's,6.9,76.9,89.8,80.7,1,1
+APP_1689,25,Female,High School,3.1,69.3,73.6,49.5,1,0
+APP_1690,29,Male,Master's,3.7,71.6,68.6,68.7,1,1
+APP_1691,43,Female,Master's,16.7,92.2,75.1,73.1,1,1
+APP_1692,34,Female,Bachelor's,8.6,65.9,75.1,63.7,1,1
+APP_1693,26,Male,Bachelor's,4.5,96.2,65.4,70.1,1,1
+APP_1694,35,Female,High School,10.5,79.4,82.9,66.6,1,0
+APP_1695,32,Female,Bachelor's,4.7,58.5,49.3,40.8,1,0
+APP_1696,58,Female,PhD,23.8,91.6,77.4,66.3,1,1
+APP_1697,35,Male,Master's,10.0,85.1,81.5,86.8,1,1
+APP_1698,30,Female,Bachelor's,3.7,65.9,60.8,41.0,1,0
+APP_1699,43,Female,Master's,15.9,65.4,73.2,66.6,1,1
+APP_1700,21,Female,Master's,0.8,59.6,,51.8,1,0
+APP_1701,34,Female,Bachelor's,7.7,78.1,85.9,66.4,1,1
+APP_1702,47,Female,Master's,20.5,65.9,64.2,59.6,1,0
+APP_1703,32,Male,Bachelor's,7.7,57.2,57.0,59.7,1,0
+APP_1704,21,Female,Bachelor's,0.0,72.6,58.5,45.7,1,0
+APP_1705,30,Male,Bachelor's,4.8,68.0,54.3,60.5,0,0
+APP_1706,43,Female,Bachelor's,17.3,71.8,59.4,62.2,1,0
+APP_1707,36,Male,PhD,11.6,75.9,66.3,68.3,1,1
+APP_1708,27,Male,Bachelor's,5.0,55.1,82.1,66.1,1,0
+APP_1709,28,Female,Bachelor's,5.0,75.6,66.6,43.4,1,0
+APP_1710,29,Male,Bachelor's,7.0,63.4,70.8,55.7,0,0
+APP_1711,36,Female,Bachelor's,7.7,66.8,61.1,56.0,1,0
+APP_1712,43,Male,Bachelor's,12.2,79.2,78.6,77.3,1,1
+APP_1713,41,Female,Master's,14.7,77.6,93.9,69.8,1,1
+APP_1714,36,Female,Bachelor's,11.6,67.7,63.2,57.6,1,0
+APP_1715,23,Male,Bachelor's,0.5,46.5,85.4,56.0,0,0
+APP_1716,23,Female,Bachelor's,2.1,72.3,72.4,49.8,0,0
+APP_1717,37,Male,High School,9.9,71.8,69.6,62.8,1,0
+APP_1718,23,Female,Master's,0.9,65.2,74.3,41.6,0,0
+APP_1719,31,Female,Bachelor's,4.4,59.2,73.4,55.4,0,0
+APP_1720,35,Female,Bachelor's,10.2,74.3,90.1,67.5,1,0
+APP_1721,25,Male,Master's,1.6,76.2,75.8,72.6,0,1
+APP_1722,26,Male,Master's,1.1,71.8,75.8,63.3,0,0
+APP_1723,32,Female,Master's,6.7,91.9,68.1,67.3,1,1
+APP_1724,37,Female,Bachelor's,8.4,80.3,79.3,65.8,1,1
+APP_1725,41,Male,Bachelor's,13.7,75.5,63.2,72.2,1,0
+APP_1726,37,Male,Master's,9.4,84.3,74.4,78.1,1,1
+APP_1727,34,Male,Bachelor's,7.8,73.0,99.6,78.8,1,1
+APP_1728,28,Female,Master's,4.6,73.7,46.6,41.7,0,0
+APP_1729,25,Male,Bachelor's,1.9,81.9,71.0,72.4,0,0
+APP_1730,29,Male,Master's,2.3,62.2,73.5,69.6,0,0
+APP_1731,36,Female,Bachelor's,10.1,74.3,69.3,69.9,0,1
+APP_1732,35,Male,Bachelor's,9.5,86.1,69.3,73.8,1,1
+APP_1733,21,Female,Bachelor's,0.2,70.4,69.0,47.3,0,0
+APP_1734,27,Male,Bachelor's,4.1,66.0,66.9,59.6,1,0
+APP_1735,42,Female,Master's,11.8,60.3,76.3,59.1,1,0
+APP_1736,34,Female,Bachelor's,7.7,48.6,65.8,47.1,0,0
+APP_1737,23,Female,Bachelor's,1.2,89.6,88.6,62.4,0,0
+APP_1738,50,Male,Master's,13.7,82.8,72.3,71.2,1,1
+APP_1739,33,Female,Master's,5.6,67.8,77.7,58.3,0,0
+APP_1740,36,Female,Bachelor's,13.5,80.1,66.0,46.9,1,0
+APP_1741,36,Male,PhD,10.1,70.1,84.9,75.8,1,1
+APP_1742,30,Male,Bachelor's,5.1,67.1,77.1,62.8,1,0
+APP_1743,28,Male,Master's,5.1,63.7,76.0,69.6,1,1
+APP_1744,48,Female,Bachelor's,13.3,61.5,62.4,60.6,1,0
+APP_1745,40,Female,Bachelor's,11.4,52.9,64.5,57.3,1,0
+APP_1746,39,Female,Bachelor's,9.3,56.7,88.1,58.9,1,0
+APP_1747,37,Female,High School,8.5,80.7,61.3,54.2,1,1
+APP_1748,26,Female,Bachelor's,3.1,58.8,75.5,47.1,1,0
+APP_1749,42,Male,Bachelor's,12.6,81.4,,75.9,1,1
+APP_1750,27,Male,Master's,6.4,84.5,82.3,69.8,1,1
+APP_1751,35,Female,Bachelor's,8.6,73.2,64.1,64.8,1,1
+APP_1752,21,Male,Bachelor's,0.8,64.4,58.6,53.9,0,0
+APP_1753,21,Female,PhD,0.0,74.4,64.9,53.4,0,1
+APP_1754,35,Female,Master's,8.1,71.3,67.3,48.9,1,1
+APP_1755,27,Male,PhD,5.0,89.1,77.8,72.4,0,1
+APP_1756,21,Female,Bachelor's,5.4,90.5,70.6,55.2,0,1
+APP_1757,37,Male,High School,11.7,87.4,59.1,80.3,1,1
+APP_1758,48,Female,Bachelor's,16.9,56.2,73.6,56.6,1,0
+APP_1759,43,Female,Bachelor's,13.7,72.0,61.4,62.2,1,0
+APP_1760,31,Female,High School,4.8,67.4,74.1,56.1,0,0
+APP_1761,33,Male,Master's,6.9,79.7,80.7,78.2,1,1
+APP_1762,39,Male,Bachelor's,6.9,53.7,,59.3,1,0
+APP_1763,41,Male,Master's,10.7,59.2,76.5,68.0,1,0
+APP_1764,31,Male,Bachelor's,4.5,83.9,87.1,77.4,1,1
+APP_1765,33,Male,Bachelor's,6.8,65.9,68.8,67.5,1,0
+APP_1766,35,Male,Bachelor's,7.7,56.8,61.3,61.7,1,1
+APP_1767,37,Female,PhD,10.0,68.4,81.3,77.7,1,0
+APP_1768,32,Male,Bachelor's,6.9,75.9,59.1,74.5,1,1
+APP_1769,32,Male,Bachelor's,5.9,62.5,68.0,54.0,1,0
+APP_1770,43,Female,High School,11.5,74.6,64.0,60.3,1,0
+APP_1771,42,Female,Master's,11.8,68.0,67.1,57.6,1,1
+APP_1772,36,Female,PhD,7.3,59.8,72.1,60.5,1,0
+APP_1773,45,Female,Master's,12.2,93.5,83.3,75.1,0,1
+APP_1774,30,Female,Master's,2.8,76.1,82.0,63.0,0,0
+APP_1775,45,Female,PhD,11.6,77.6,,58.8,1,0
+APP_1776,37,Female,Master's,11.7,72.7,77.5,57.9,1,0
+APP_1777,57,Female,Bachelor's,16.5,93.9,71.2,82.8,1,1
+APP_1778,24,Male,Bachelor's,1.5,74.3,44.9,55.4,0,0
+APP_1779,28,Male,High School,6.7,80.7,72.0,67.8,0,1
+APP_1780,36,Male,Bachelor's,7.1,65.8,47.7,58.9,0,0
+APP_1781,36,Male,Bachelor's,10.7,75.0,52.5,61.3,1,0
+APP_1782,47,Female,Bachelor's,16.7,82.9,72.2,66.6,1,1
+APP_1783,28,Male,PhD,4.6,70.4,76.3,60.9,1,1
+APP_1784,40,Male,PhD,12.9,81.0,72.0,73.7,1,1
+APP_1785,41,Male,Bachelor's,11.2,68.7,87.3,75.5,1,1
+APP_1786,38,Female,Master's,9.3,80.7,77.9,72.5,1,1
+APP_1787,26,Male,Bachelor's,3.3,55.4,66.7,59.4,0,0
+APP_1788,43,Female,Bachelor's,13.9,82.7,86.7,76.7,1,1
+APP_1789,42,Female,Bachelor's,9.5,76.9,87.0,68.8,1,0
+APP_1790,37,Male,Bachelor's,13.1,74.0,77.7,81.0,1,1
+APP_1791,34,Female,Bachelor's,9.5,78.4,63.6,56.3,1,1
+APP_1792,35,Male,Bachelor's,7.2,68.2,65.0,61.7,1,0
+APP_1793,32,Male,High School,4.8,60.3,53.2,57.4,0,0
+APP_1794,38,Female,Bachelor's,8.6,78.7,70.6,61.2,1,0
+APP_1795,33,Female,PhD,5.3,82.9,63.4,58.6,1,0
+APP_1796,27,Male,High School,1.3,59.6,63.2,54.9,0,0
+APP_1797,25,Female,Bachelor's,1.5,61.8,71.1,55.6,0,0
+APP_1798,28,Male,Bachelor's,4.1,67.9,49.6,63.1,1,0
+APP_1799,35,Female,Bachelor's,5.4,65.0,57.3,45.8,0,0
+APP_1800,33,Female,Bachelor's,7.9,88.5,65.7,55.4,1,0
+APP_1801,35,Female,High School,10.9,75.0,69.3,59.1,1,0
+APP_1802,37,Female,Master's,11.6,78.3,69.1,60.1,1,1
+APP_1803,28,Male,Bachelor's,4.4,60.3,66.8,64.3,0,0
+APP_1804,44,Female,Master's,13.5,87.2,67.7,72.8,1,1
+APP_1805,31,Female,Bachelor's,5.7,64.6,55.5,43.2,1,0
+APP_1806,30,Female,Bachelor's,5.9,64.3,64.7,48.1,1,0
+APP_1807,36,Male,Bachelor's,11.2,83.0,69.8,69.6,1,1
+APP_1808,21,Male,Bachelor's,2.5,72.8,65.8,64.0,1,1
+APP_1809,27,Male,Bachelor's,2.0,42.1,69.8,51.3,0,0
+APP_1810,40,Male,High School,9.9,69.3,73.7,75.5,1,1
+APP_1811,21,Male,Bachelor's,0.0,68.3,74.8,65.1,1,1
+APP_1812,41,Male,Master's,11.4,74.4,67.7,75.8,1,1
+APP_1813,44,Female,High School,11.5,73.7,54.3,49.2,1,1
+APP_1814,30,Male,High School,3.6,47.5,80.0,56.0,1,0
+APP_1815,35,Female,Master's,6.0,44.5,76.0,52.7,1,0
+APP_1816,41,Female,Bachelor's,11.2,64.6,62.4,53.2,1,0
+APP_1817,30,Female,Master's,4.7,76.3,74.4,51.4,1,0
+APP_1818,39,Male,PhD,11.1,46.9,86.6,72.1,0,0
+APP_1819,28,Male,PhD,3.6,66.7,90.6,68.3,0,0
+APP_1820,30,Female,Bachelor's,5.4,50.6,72.4,53.9,1,0
+APP_1821,27,Female,Bachelor's,3.0,66.6,79.6,55.8,0,0
+APP_1822,35,Male,Bachelor's,7.5,92.8,58.5,72.1,1,1
+APP_1823,41,Female,Master's,9.1,74.1,72.8,68.8,1,1
+APP_1824,32,Female,Master's,7.1,73.8,69.1,52.1,0,0
+APP_1825,24,Female,Bachelor's,2.3,77.4,72.2,64.2,0,0
+APP_1826,25,Male,High School,2.3,65.8,82.9,63.5,0,0
+APP_1827,36,Male,Bachelor's,6.3,69.2,72.7,68.7,1,1
+APP_1828,46,Male,Bachelor's,15.3,87.4,64.0,78.2,1,1
+APP_1829,36,Female,Bachelor's,8.9,78.2,58.5,55.9,1,0
+APP_1830,30,Male,PhD,8.1,81.7,91.3,78.0,1,1
+APP_1831,39,Male,High School,10.5,69.9,74.8,70.9,1,0
+APP_1832,31,Female,Bachelor's,6.1,67.6,74.6,52.2,0,0
+APP_1833,30,Male,PhD,5.8,86.7,70.6,83.8,1,1
+APP_1834,26,Male,Bachelor's,2.8,65.4,71.7,60.3,1,0
+APP_1835,43,Male,Bachelor's,15.2,90.6,63.5,84.3,1,1
+APP_1836,21,Male,Master's,0.0,59.0,73.9,63.5,0,0
+APP_1837,39,Male,Bachelor's,10.0,89.1,59.8,76.5,1,1
+APP_1838,30,Male,Bachelor's,6.8,76.7,66.8,68.5,1,1
+APP_1839,30,Female,Master's,7.9,65.4,66.3,55.7,1,0
+APP_1840,45,Female,Master's,,86.4,43.0,61.3,1,0
+APP_1841,28,Male,Master's,3.2,65.4,67.7,62.1,0,0
+APP_1842,28,Female,PhD,4.4,76.4,64.6,47.8,1,0
+APP_1843,32,Male,Bachelor's,6.9,66.7,68.3,56.6,1,0
+APP_1844,36,Female,Master's,8.3,74.4,72.9,69.0,1,0
+APP_1845,30,Male,Bachelor's,3.8,79.5,87.0,62.2,0,1
+APP_1846,22,Female,Master's,1.7,76.6,73.6,57.6,0,0
+APP_1847,27,Male,Master's,4.5,61.3,74.9,62.6,1,0
+APP_1848,42,Female,Master's,14.3,68.8,80.0,65.9,1,0
+APP_1849,34,Male,Master's,,77.2,80.9,68.5,0,0
+APP_1850,36,Female,Bachelor's,8.5,76.6,75.5,65.3,0,1
+APP_1851,31,Male,Master's,4.0,65.7,74.2,65.9,1,0
+APP_1852,28,Female,Bachelor's,3.4,86.1,76.3,77.0,1,0
+APP_1853,45,Male,Bachelor's,16.4,87.0,49.5,72.3,1,1
+APP_1854,32,Female,Master's,5.5,67.3,92.8,70.2,0,1
+APP_1855,30,Female,Master's,6.6,67.0,88.2,55.1,1,1
+APP_1856,41,Female,Bachelor's,12.8,73.6,74.7,70.2,1,1
+APP_1857,28,Male,Bachelor's,5.4,67.3,55.8,61.0,1,0
+APP_1858,29,Male,Bachelor's,5.7,84.2,82.1,78.5,1,1
+APP_1859,33,Male,Bachelor's,9.4,83.9,64.4,75.1,1,1
+APP_1860,33,Male,Bachelor's,8.3,73.2,76.2,81.2,1,0
+APP_1861,35,Female,PhD,7.0,85.0,61.6,61.7,1,0
+APP_1862,48,Female,Bachelor's,16.1,86.9,95.9,74.8,1,1
+APP_1863,35,Female,PhD,10.3,80.8,61.2,58.4,1,1
+APP_1864,21,Female,Bachelor's,0.0,71.2,68.7,55.1,1,0
+APP_1865,35,Female,Master's,7.4,81.4,51.4,57.6,1,0
+APP_1866,33,Female,Bachelor's,7.0,77.0,70.0,52.6,0,0
+APP_1867,33,Female,Master's,6.1,66.1,67.9,56.6,1,0
+APP_1868,35,Male,Master's,11.3,70.8,85.3,72.4,1,1
+APP_1869,33,Female,Master's,5.8,71.0,,58.0,1,0
+APP_1870,33,Female,PhD,7.2,70.6,85.9,59.7,1,0
+APP_1871,37,Male,Bachelor's,11.1,59.3,61.6,62.4,1,0
+APP_1872,29,Male,High School,2.7,73.0,64.1,60.2,1,0
+APP_1873,26,Female,,1.4,71.6,65.9,59.0,0,0
+APP_1874,55,Female,,19.6,69.7,81.8,68.2,1,1
+APP_1875,28,Female,Bachelor's,5.7,68.5,73.7,63.2,1,0
+APP_1876,34,Female,Bachelor's,7.8,70.5,78.0,75.7,1,1
+APP_1877,22,Male,Bachelor's,0.4,69.2,70.8,62.1,1,0
+APP_1878,34,Male,Bachelor's,6.5,60.2,76.9,73.4,1,1
+APP_1879,26,Female,Master's,5.7,59.8,63.0,45.7,1,0
+APP_1880,30,Female,Master's,5.5,79.3,75.8,68.3,1,0
+APP_1881,41,Male,Master's,12.5,62.6,90.5,72.9,1,1
+APP_1882,36,Female,Master's,7.0,72.5,55.7,52.8,0,0
+APP_1883,37,Male,Master's,7.9,72.1,77.7,75.1,0,1
+APP_1884,21,Female,Bachelor's,2.5,67.5,75.6,57.8,0,0
+APP_1885,46,Male,PhD,10.4,82.9,90.3,77.6,1,1
+APP_1886,24,Male,High School,2.4,82.5,74.1,66.1,0,1
+APP_1887,44,Male,Master's,12.9,62.2,75.5,74.2,1,0
+APP_1888,40,Male,Master's,10.8,86.8,78.1,79.5,1,1
+APP_1889,37,Female,Bachelor's,7.0,45.5,63.1,37.4,1,0
+APP_1890,27,Male,Bachelor's,1.7,82.8,64.7,66.0,1,1
+APP_1891,34,Male,Bachelor's,6.5,50.1,56.9,53.4,0,0
+APP_1892,30,Female,Bachelor's,2.1,94.1,83.6,69.1,0,1
+APP_1893,33,Female,PhD,8.1,74.6,79.3,66.4,1,0
+APP_1894,31,Male,Bachelor's,6.8,85.3,61.2,73.0,1,1
+APP_1895,21,Male,Bachelor's,0.0,78.4,70.7,61.5,0,0
+APP_1896,41,Male,Bachelor's,12.4,71.1,83.9,76.0,1,1
+APP_1897,32,Female,Bachelor's,4.6,66.4,79.5,61.9,0,1
+APP_1898,30,Male,High School,6.1,59.5,58.9,55.6,1,0
+APP_1899,29,Male,Bachelor's,3.3,77.6,37.8,53.5,1,0
+APP_1900,36,Male,Bachelor's,7.5,67.8,74.6,61.6,1,0
+APP_1901,27,Female,Bachelor's,5.4,62.2,61.0,49.0,1,0
+APP_1902,21,Male,Bachelor's,3.2,74.9,75.3,70.2,1,1
+APP_1903,36,Female,Bachelor's,8.6,63.6,80.5,50.2,1,0
+APP_1904,37,Male,Master's,11.5,74.6,85.2,74.2,1,1
+APP_1905,32,Female,Bachelor's,7.5,73.4,88.1,58.9,1,0
+APP_1906,25,Male,Bachelor's,2.1,61.7,81.1,68.1,1,0
+APP_1907,34,Male,PhD,8.2,73.6,92.4,69.3,1,1
+APP_1908,22,Male,Bachelor's,1.6,84.2,82.4,73.2,1,1
+APP_1909,26,Female,High School,3.8,64.5,82.0,60.3,1,0
+APP_1910,28,Female,Master's,4.6,69.4,71.2,56.3,1,0
+APP_1911,39,Male,Bachelor's,9.4,71.7,58.4,64.1,1,1
+APP_1912,30,Male,Master's,5.2,78.4,96.6,81.5,1,1
+APP_1913,30,Female,Master's,3.8,61.8,72.0,56.9,1,0
+APP_1914,47,Female,PhD,16.4,89.0,90.0,76.8,1,0
+APP_1915,36,Male,PhD,8.4,81.6,69.4,62.5,1,0
+APP_1916,35,Male,Bachelor's,8.6,54.2,80.6,72.4,1,0
+APP_1917,30,Female,Master's,5.6,92.8,47.5,59.1,0,0
+APP_1918,29,Female,Bachelor's,5.4,86.1,65.8,60.9,1,1
+APP_1919,21,Female,Master's,0.2,61.7,69.1,37.5,0,0
+APP_1920,40,Female,Bachelor's,10.7,62.7,76.4,58.5,1,0
+APP_1921,36,Male,High School,10.0,73.4,80.2,71.4,1,0
+APP_1922,32,Male,High School,7.7,54.4,57.8,51.2,1,0
+APP_1923,32,Male,High School,8.2,84.1,75.5,76.2,1,1
+APP_1924,38,Male,Bachelor's,7.9,67.6,83.0,69.9,1,0
+APP_1925,22,Male,Bachelor's,0.5,84.4,91.6,73.9,0,1
+APP_1926,29,Male,PhD,6.9,69.2,81.5,75.4,1,1
+APP_1927,25,Male,Bachelor's,3.7,68.4,64.7,63.4,1,0
+APP_1928,46,Female,Master's,10.8,90.9,61.1,63.6,1,1
+APP_1929,39,Male,Master's,8.2,72.3,91.2,74.8,1,1
+APP_1930,21,Male,Master's,0.0,72.9,77.4,63.3,1,0
+APP_1931,22,Female,Bachelor's,0.0,78.5,67.8,52.5,1,0
+APP_1932,32,Female,Master's,6.0,68.4,55.9,53.3,1,0
+APP_1933,30,Female,Master's,4.4,59.8,62.2,42.5,0,0
+APP_1934,23,Female,Master's,2.1,56.2,77.0,57.0,0,0
+APP_1935,47,Female,PhD,15.1,89.7,80.8,77.1,1,1
+APP_1936,35,Male,Bachelor's,8.6,77.1,51.5,51.5,1,0
+APP_1937,36,Male,Bachelor's,7.3,83.3,76.9,76.7,0,1
+APP_1938,28,Female,Master's,5.6,71.0,56.3,56.5,1,0
+APP_1939,38,Male,Bachelor's,9.7,58.8,84.9,73.1,1,1
+APP_1940,30,Male,Master's,4.7,48.6,73.7,56.1,1,0
+APP_1941,31,Male,High School,3.9,96.8,62.7,73.2,1,1
+APP_1942,37,Male,High School,8.8,75.7,79.0,76.1,1,1
+APP_1943,21,Male,Bachelor's,0.7,68.9,71.8,66.2,1,0
+APP_1944,44,Male,High School,13.8,76.6,84.1,73.4,1,0
+APP_1945,34,Female,PhD,,63.2,75.4,53.9,1,1
+APP_1946,42,Female,High School,12.5,64.4,71.8,68.3,1,0
+APP_1947,25,Male,Master's,4.4,91.4,68.7,74.1,0,1
+APP_1948,26,Female,Bachelor's,0.3,74.1,70.7,60.9,1,0
+APP_1949,25,Male,PhD,3.6,67.5,90.2,86.3,0,1
+APP_1950,35,Female,Bachelor's,9.9,61.0,66.4,52.3,1,0
+APP_1951,33,Female,High School,6.0,62.8,74.6,49.1,1,0
+APP_1952,30,Male,High School,5.2,64.3,59.0,58.3,1,0
+APP_1953,26,Female,Bachelor's,0.2,88.7,47.4,55.9,0,0
+APP_1954,24,Female,PhD,4.0,73.8,75.5,64.5,1,1
+APP_1955,33,Female,PhD,8.1,66.2,78.5,71.3,1,1
+APP_1956,30,Female,Bachelor's,3.0,68.5,67.9,52.1,1,0
+APP_1957,28,Female,Bachelor's,3.4,72.2,54.2,51.4,0,0
+APP_1958,44,Male,High School,8.7,56.6,72.1,60.9,1,1
+APP_1959,32,Female,Bachelor's,6.2,75.6,72.8,47.5,1,0
+APP_1960,42,Female,Bachelor's,11.7,87.9,63.2,66.3,1,0
+APP_1961,29,Female,Bachelor's,2.1,69.9,55.2,41.5,1,0
+APP_1962,35,Male,Bachelor's,10.4,65.9,69.1,72.0,1,0
+APP_1963,33,Female,Master's,7.9,70.0,79.3,52.2,0,0
+APP_1964,21,Male,High School,0.0,46.6,70.2,48.1,1,0
+APP_1965,43,Female,Bachelor's,13.3,74.9,63.8,62.8,1,0
+APP_1966,32,Male,Bachelor's,8.4,76.1,72.3,74.4,1,0
+APP_1967,38,Female,Bachelor's,9.9,64.5,80.3,61.3,1,0
+APP_1968,28,Female,Bachelor's,3.5,89.8,57.5,67.1,0,0
+APP_1969,32,Male,Master's,5.2,82.0,72.5,80.0,1,1
+APP_1970,27,Male,High School,3.7,47.8,80.7,56.2,1,0
+APP_1971,42,Male,Master's,11.1,59.2,61.1,71.6,1,1
+APP_1972,35,Female,Master's,9.0,66.0,84.7,71.8,1,1
+APP_1973,36,Female,PhD,7.4,94.7,90.8,75.3,1,1
+APP_1974,43,Male,Master's,13.8,89.0,72.6,81.5,1,1
+APP_1975,41,Male,Bachelor's,15.0,94.5,69.8,82.3,1,1
+APP_1976,39,Male,High School,10.3,71.3,79.9,71.9,1,0
+APP_1977,23,Male,Bachelor's,4.5,68.0,67.7,61.1,1,1
+APP_1978,28,Female,PhD,3.8,62.6,,50.2,0,0
+APP_1979,26,Female,PhD,3.0,78.8,72.1,60.4,0,0
+APP_1980,38,Male,Bachelor's,14.4,75.0,77.7,74.6,1,1
+APP_1981,34,Female,Bachelor's,8.6,70.6,78.4,57.6,1,0
+APP_1982,23,Male,Bachelor's,1.1,84.8,59.6,61.0,0,1
+APP_1983,32,Female,Bachelor's,4.1,68.5,66.7,52.0,1,0
+APP_1984,22,Male,PhD,2.7,88.9,82.7,81.3,1,1
+APP_1985,33,Female,Bachelor's,4.3,53.3,68.9,43.1,1,0
+APP_1986,21,Female,Bachelor's,0.6,95.6,52.9,60.3,1,0
+APP_1987,37,Male,Bachelor's,7.0,68.0,82.8,72.8,1,0
+APP_1988,36,Female,Bachelor's,7.1,79.4,,61.4,1,0
+APP_1989,47,Female,Bachelor's,10.0,83.1,82.4,75.3,1,1
+APP_1990,39,Male,Master's,11.6,72.9,60.1,73.6,1,0
+APP_1991,30,Male,Bachelor's,5.2,79.2,68.6,62.5,1,0
+APP_1992,39,Female,Bachelor's,9.1,82.5,76.3,61.4,1,1
+APP_1993,23,Male,Bachelor's,2.9,61.5,68.1,58.7,0,1
+APP_1994,26,Male,,2.5,61.4,57.0,57.0,0,0
+APP_1995,35,Male,High School,7.3,69.6,44.7,65.1,1,0
+APP_1996,21,Female,Bachelor's,1.1,66.6,83.6,56.1,0,0
+APP_1997,33,Male,High School,8.0,84.2,71.3,83.7,1,1
+APP_1998,26,Male,Bachelor's,0.3,74.6,79.8,63.9,0,0
+APP_1999,34,Female,Master's,8.7,75.4,82.3,63.1,1,1
+APP_2000,25,Female,Master's,1.9,77.7,76.6,56.9,0,0
+APP_2001,36,Female,PhD,9.6,58.2,72.1,51.4,1,0
+APP_2002,33,Male,Bachelor's,5.5,64.4,74.8,71.7,1,0
+APP_2003,43,Female,Master's,11.6,81.1,88.4,59.2,1,0
+APP_2004,33,Female,Master's,6.0,85.9,72.9,61.7,1,0
+APP_2005,27,Male,Bachelor's,2.0,70.5,87.7,76.0,1,1
+APP_2006,31,Female,Bachelor's,5.3,86.0,54.9,55.2,1,0
+APP_2007,23,Male,Bachelor's,1.5,77.2,52.5,64.6,1,0
+APP_2008,36,Male,Master's,8.4,70.8,82.8,85.2,0,0
+APP_2009,37,Male,Bachelor's,8.5,71.5,62.8,67.4,1,0
+APP_2010,51,Female,Bachelor's,,82.9,94.2,82.3,1,1
+APP_2011,29,Male,PhD,6.3,72.7,87.6,87.1,1,1
+APP_2012,31,Male,High School,4.3,83.1,83.4,78.0,0,1
+APP_2013,29,Male,PhD,2.3,63.0,81.6,64.8,1,0
+APP_2014,35,Male,Master's,7.1,78.3,63.3,73.3,1,1
+APP_2015,36,Male,Master's,7.4,82.9,56.0,74.2,1,1
+APP_2016,33,Female,Master's,5.2,70.3,86.8,62.0,1,1
+APP_2017,41,Male,Bachelor's,15.0,71.8,58.3,66.2,1,1
+APP_2018,29,Male,Master's,4.5,72.4,87.4,81.8,1,1
+APP_2019,40,Female,Master's,11.8,86.8,80.8,71.4,1,1
+APP_2020,37,Male,Master's,8.9,71.0,72.4,76.8,1,1
+APP_2021,33,Female,Bachelor's,6.2,60.1,74.6,55.5,1,0
+APP_2022,31,Male,Bachelor's,6.6,83.7,75.0,84.2,1,1
+APP_2023,50,Male,Bachelor's,15.4,82.0,71.4,73.6,1,1
+APP_2024,27,Male,Bachelor's,4.0,80.4,83.7,70.4,1,1
+APP_2025,35,Male,Bachelor's,6.8,79.7,84.3,81.4,0,0
+APP_2026,28,Male,Master's,5.1,96.5,73.3,72.8,1,1
+APP_2027,46,Female,Master's,13.4,91.1,68.7,70.8,1,1
+APP_2028,39,Male,Master's,11.0,70.1,86.9,85.6,1,1
+APP_2029,28,Female,Bachelor's,4.3,74.9,49.3,40.1,0,0
+APP_2030,37,Female,Bachelor's,9.1,67.5,75.6,62.3,1,0
+APP_2031,35,Male,Bachelor's,8.4,68.1,78.3,77.5,1,0
+APP_2032,29,Male,Bachelor's,4.9,55.6,61.4,56.5,1,0
+APP_2033,38,Male,High School,11.5,69.0,79.8,70.5,1,1
+APP_2034,36,Male,Bachelor's,8.5,78.7,70.7,71.8,1,0
+APP_2035,35,Male,Bachelor's,7.4,71.5,65.1,62.7,0,0
+APP_2036,33,Female,Bachelor's,7.2,60.5,80.2,57.7,1,0
+APP_2037,36,Female,High School,8.9,54.2,58.3,46.5,1,0
+APP_2038,35,Male,Bachelor's,6.5,93.7,79.0,78.2,1,1
+APP_2039,33,Female,High School,10.6,74.8,49.9,57.2,1,0
+APP_2040,28,Female,Master's,6.7,66.0,75.2,65.2,0,1
+APP_2041,45,Male,Bachelor's,15.4,82.6,73.8,80.7,1,1
+APP_2042,25,Female,Bachelor's,4.9,93.4,64.3,69.8,1,0
+APP_2043,36,Female,Bachelor's,6.2,77.9,74.1,69.4,0,0
+APP_2044,31,Female,PhD,5.2,47.4,73.0,44.4,1,0
+APP_2045,46,Female,Bachelor's,15.5,100.0,84.0,81.1,1,1
+APP_2046,26,Male,Master's,3.2,52.8,76.7,57.6,1,0
+APP_2047,28,Male,Bachelor's,3.3,67.1,73.7,57.2,1,1
+APP_2048,26,Female,Master's,0.2,58.2,73.0,49.1,0,0
+APP_2049,35,Male,Master's,9.5,68.9,68.6,63.8,1,1
+APP_2050,23,Male,Bachelor's,3.7,72.6,66.3,66.9,1,0
+APP_2051,30,Female,Master's,5.9,52.4,74.5,42.8,0,1
+APP_2052,21,Male,Bachelor's,1.4,67.0,66.8,61.1,0,0
+APP_2053,35,Male,Master's,9.3,88.6,84.4,75.3,1,1
+APP_2054,29,Female,Bachelor's,2.9,60.2,69.9,52.8,1,0
+APP_2055,22,Male,High School,0.7,49.9,70.0,51.7,0,0
+APP_2056,41,Male,PhD,16.9,83.4,63.9,73.2,1,1
+APP_2057,24,Female,Master's,1.5,67.5,80.0,60.7,0,0
+APP_2058,39,Male,Bachelor's,11.3,68.7,66.1,68.0,1,0
+APP_2059,28,Male,PhD,5.9,64.7,63.6,62.7,0,1
+APP_2060,45,Male,Bachelor's,13.8,82.1,89.3,83.7,1,1
+APP_2061,38,Female,Bachelor's,8.2,79.0,77.8,67.7,1,0
+APP_2062,26,Male,Master's,3.2,61.1,80.9,70.0,0,0
+APP_2063,26,Male,Bachelor's,2.5,59.0,73.4,64.6,1,0
+APP_2064,37,Male,Bachelor's,10.7,75.9,70.8,71.6,1,1
+APP_2065,31,Male,Master's,8.6,65.9,70.2,73.6,1,1
+APP_2066,32,Female,Bachelor's,4.6,72.1,77.4,54.3,0,0
+APP_2067,42,Male,Bachelor's,12.7,91.3,83.8,82.8,1,1
+APP_2068,28,Female,Bachelor's,4.5,69.5,68.9,53.8,1,0
+APP_2069,34,Male,Master's,9.0,63.6,93.9,81.2,1,1
+APP_2070,40,Male,Bachelor's,11.9,79.4,70.2,70.4,1,1
+APP_2071,39,Female,Bachelor's,11.9,73.5,58.2,63.2,1,0
+APP_2072,32,Male,Master's,7.5,73.7,55.4,64.0,1,0
+APP_2073,31,Male,Bachelor's,4.9,75.4,52.8,59.5,0,0
+APP_2074,21,Female,Bachelor's,0.0,74.3,63.9,56.0,0,0
+APP_2075,25,Male,Master's,1.6,71.5,68.2,58.9,1,1
+APP_2076,35,Female,Master's,9.3,75.9,80.1,77.1,1,0
+APP_2077,32,Female,High School,3.2,87.9,66.8,59.3,1,0
+APP_2078,34,Male,Master's,8.8,88.8,81.5,82.4,1,1
+APP_2079,40,Male,Master's,8.4,84.6,73.4,84.2,1,1
+APP_2080,24,Male,Bachelor's,1.2,69.2,68.6,62.6,1,0
+APP_2081,31,Male,Master's,6.2,63.8,66.4,69.1,1,0
+APP_2082,34,Male,Master's,6.7,86.5,86.6,71.0,1,1
+APP_2083,28,Female,Bachelor's,3.5,71.0,53.9,46.2,1,0
+APP_2084,43,Male,Bachelor's,14.8,71.3,76.2,77.2,1,1
+APP_2085,40,Female,Master's,11.6,75.6,72.2,70.0,1,1
+APP_2086,35,Male,PhD,6.9,67.7,82.2,75.2,1,1
+APP_2087,46,Male,Bachelor's,15.9,89.2,73.4,85.0,1,1
+APP_2088,22,Male,Master's,0.0,77.2,70.1,69.9,1,1
+APP_2089,33,Female,Master's,8.4,77.8,70.3,64.3,1,0
+APP_2090,36,Male,Master's,8.8,75.7,87.0,67.6,1,0
+APP_2091,26,Male,PhD,2.1,67.3,72.8,70.5,1,1
+APP_2092,35,Female,Bachelor's,13.0,53.7,92.2,59.2,1,0
+APP_2093,25,Female,Bachelor's,2.0,53.6,71.4,48.0,1,0
+APP_2094,38,Male,Bachelor's,8.9,65.4,71.3,69.0,1,0
+APP_2095,41,Female,Bachelor's,12.6,66.4,71.0,60.9,1,0
+APP_2096,35,Male,Bachelor's,6.0,74.2,75.7,65.3,1,0
+APP_2097,21,Male,Master's,0.9,79.2,64.4,54.4,0,0
+APP_2098,26,Male,PhD,1.5,72.7,74.0,60.5,0,0
+APP_2099,37,Male,Bachelor's,9.7,88.6,71.5,82.7,1,1
+APP_2100,33,Male,Master's,7.8,67.2,,62.4,1,0
+APP_2101,21,Female,Bachelor's,0.0,65.6,71.5,45.3,0,0
+APP_2102,42,Male,Bachelor's,12.4,75.1,76.4,79.0,1,1
+APP_2103,34,Female,High School,8.3,81.3,69.9,58.0,1,0
+APP_2104,27,Female,Bachelor's,4.3,71.1,85.2,58.4,1,1
+APP_2105,40,Female,Bachelor's,13.8,78.1,77.1,68.3,1,1
+APP_2106,28,Female,Master's,6.9,57.5,98.5,64.2,0,0
+APP_2107,28,Female,Master's,5.1,64.1,72.3,48.7,0,0
+APP_2108,36,Female,Bachelor's,9.1,84.9,80.8,70.3,1,1
+APP_2109,46,Male,High School,14.4,52.3,63.8,64.5,1,0
+APP_2110,45,Male,High School,14.5,88.3,85.1,79.4,1,1
+APP_2111,36,Male,PhD,9.7,85.0,68.4,77.0,1,1
+APP_2112,36,Female,PhD,8.4,71.0,79.5,59.0,1,1
+APP_2113,39,Male,Bachelor's,12.1,66.7,69.6,71.4,1,1
+APP_2114,24,Female,Bachelor's,1.8,88.2,73.2,65.1,1,0
+APP_2115,38,Male,Bachelor's,6.9,86.6,68.1,73.1,1,1
+APP_2116,28,Female,Master's,5.7,72.7,64.1,59.6,1,0
+APP_2117,35,Male,Bachelor's,6.3,72.8,67.5,71.4,1,0
+APP_2118,31,Male,High School,5.6,61.1,83.4,72.4,1,1
+APP_2119,37,Male,Bachelor's,7.8,73.9,75.4,74.2,1,1
+APP_2120,34,Male,Bachelor's,,65.9,58.1,68.5,1,0
+APP_2121,21,Male,Bachelor's,0.7,66.7,79.2,66.2,0,0
+APP_2122,34,Male,Bachelor's,4.3,89.0,60.6,61.4,1,1
+APP_2123,38,Male,Master's,8.6,75.0,80.4,71.3,1,1
+APP_2124,36,Male,Bachelor's,8.0,61.6,76.3,66.5,1,0
+APP_2125,32,Male,Bachelor's,9.2,59.1,77.4,67.6,1,1
+APP_2126,45,Male,Bachelor's,15.8,79.4,92.1,86.4,1,1
+APP_2127,35,Male,Bachelor's,5.7,63.0,61.7,56.5,1,1
+APP_2128,36,Male,Master's,7.2,77.6,78.6,84.5,1,1
+APP_2129,41,Male,PhD,12.8,65.0,89.1,76.9,1,1
+APP_2130,36,Male,Bachelor's,8.2,80.0,64.4,70.9,1,1
+APP_2131,27,Male,Master's,2.4,60.5,63.4,53.8,0,0
+APP_2132,21,Female,Master's,0.4,70.8,67.3,45.7,0,0
+APP_2133,30,Female,Master's,5.4,70.2,75.1,57.3,1,0
+APP_2134,38,Female,Bachelor's,8.8,91.2,57.0,63.0,1,1
+APP_2135,30,Male,Bachelor's,4.4,71.9,75.1,67.8,1,0
+APP_2136,39,Female,High School,13.1,93.6,56.5,74.9,1,0
+APP_2137,34,Male,PhD,7.1,83.9,87.4,79.7,0,0
+APP_2138,42,Female,Bachelor's,11.6,90.1,77.2,72.2,1,1
+APP_2139,31,Female,Bachelor's,5.4,68.6,89.0,66.6,1,0
+APP_2140,36,Female,Bachelor's,11.2,78.5,78.6,67.1,1,0
+APP_2141,37,Female,High School,11.3,84.7,66.9,68.9,0,0
+APP_2142,44,Male,Bachelor's,14.2,86.4,65.0,70.9,1,1
+APP_2143,21,Female,Master's,0.0,75.6,72.4,47.9,0,0
+APP_2144,30,Female,Bachelor's,7.0,68.5,70.1,57.3,1,0
+APP_2145,39,Male,Master's,7.7,73.7,84.6,74.4,0,1
+APP_2146,44,Female,Master's,13.4,91.3,65.4,65.0,1,1
+APP_2147,35,Male,Bachelor's,10.5,88.5,91.9,87.7,1,1
+APP_2148,31,Female,Master's,6.5,68.3,85.0,62.9,0,0
+APP_2149,38,Female,High School,8.2,61.9,66.8,50.2,1,0
+APP_2150,39,Male,Master's,9.5,67.2,91.3,74.4,1,1
+APP_2151,30,Female,Master's,3.7,81.3,63.5,57.7,0,1
+APP_2152,35,Male,Bachelor's,9.2,63.7,73.3,63.3,1,0
+APP_2153,41,Female,Bachelor's,9.4,82.2,58.5,57.2,1,1
+APP_2154,47,Female,Bachelor's,15.1,83.3,91.8,78.3,1,1
+APP_2155,38,Female,Bachelor's,10.7,68.8,55.3,54.4,1,0
+APP_2156,33,Female,Bachelor's,6.6,88.0,55.9,56.8,1,0
+APP_2157,33,Male,Bachelor's,6.4,56.1,63.9,54.6,1,0
+APP_2158,37,Male,Master's,8.4,93.3,86.2,79.9,1,1
+APP_2159,32,Male,High School,8.4,73.2,78.5,73.0,1,0
+APP_2160,34,Male,High School,6.2,46.6,69.4,67.2,1,0
+APP_2161,25,Male,Bachelor's,1.5,84.8,78.7,75.2,0,1
+APP_2162,42,Male,Bachelor's,13.3,86.5,71.5,73.1,1,1
+APP_2163,25,Male,PhD,2.6,70.3,77.1,70.2,1,0
+APP_2164,30,Male,Bachelor's,5.9,61.0,86.6,65.5,1,1
+APP_2165,34,Female,Bachelor's,6.0,54.7,67.6,49.0,0,0
+APP_2166,47,Male,Bachelor's,16.9,100.0,66.3,80.5,1,1
+APP_2167,30,Female,Bachelor's,4.1,60.2,74.1,62.2,0,0
+APP_2168,28,Male,Bachelor's,3.4,56.1,76.6,55.6,1,0
+APP_2169,29,Male,Master's,3.3,75.1,72.3,69.1,1,0
+APP_2170,45,Male,Bachelor's,9.2,56.2,81.3,64.9,1,0
+APP_2171,21,Male,Master's,0.2,59.8,68.1,60.4,1,0
+APP_2172,26,Male,Bachelor's,2.1,78.9,70.0,68.6,0,0
+APP_2173,53,Male,Master's,18.2,87.6,80.1,89.8,1,1
+APP_2174,37,Male,Bachelor's,10.7,70.4,74.6,76.6,1,1
+APP_2175,25,Male,Bachelor's,1.4,68.2,84.6,64.1,1,0
+APP_2176,33,Female,Master's,8.8,71.5,76.8,76.7,0,0
+APP_2177,33,Male,Master's,7.5,74.6,69.6,72.8,1,0
+APP_2178,39,Female,Bachelor's,12.4,67.7,77.6,61.0,1,0
+APP_2179,46,Male,PhD,16.3,78.3,87.8,83.6,1,1
+APP_2180,36,Female,Master's,6.0,67.8,79.8,62.4,1,0
+APP_2181,29,Female,Bachelor's,4.1,62.2,76.6,56.9,1,0
+APP_2182,39,Female,Master's,12.0,89.4,59.2,68.3,1,1
+APP_2183,28,Female,Bachelor's,3.9,77.8,44.4,52.9,0,0
+APP_2184,26,Male,Bachelor's,1.2,58.1,81.2,66.2,1,1
+APP_2185,21,Female,Bachelor's,0.0,54.5,72.4,41.2,0,0
+APP_2186,22,Male,Master's,0.0,68.3,69.8,71.3,0,0
+APP_2187,27,Female,Bachelor's,3.0,91.7,76.0,74.9,1,1
+APP_2188,25,Female,Bachelor's,2.4,57.9,88.1,59.0,0,0
+APP_2189,35,Male,High School,8.9,68.5,83.3,74.1,1,1
+APP_2190,24,Female,Bachelor's,3.3,70.2,78.8,57.7,0,0
+APP_2191,21,Male,PhD,0.6,72.3,63.3,58.8,0,0
+APP_2192,25,Female,Master's,3.0,67.3,63.5,49.1,0,0
+APP_2193,30,Female,High School,4.2,79.1,43.6,37.6,1,0
+APP_2194,29,Male,Master's,9.2,81.2,79.6,85.8,1,1
+APP_2195,44,Female,Master's,9.0,85.2,84.2,76.8,1,1
+APP_2196,29,Female,Bachelor's,4.5,76.3,81.5,53.7,1,0
+APP_2197,39,Male,High School,10.7,80.9,76.5,82.6,1,1
+APP_2198,33,Male,Bachelor's,7.8,89.1,69.2,76.2,1,1
+APP_2199,33,Male,High School,7.8,83.4,63.1,70.5,1,1
+APP_2200,27,Female,Bachelor's,4.0,94.2,61.1,63.8,0,0
+APP_2201,33,Male,Master's,4.8,86.1,70.0,63.9,1,0
+APP_2202,27,Female,PhD,5.9,70.1,64.3,54.1,1,0
+APP_2203,34,Female,Bachelor's,5.9,80.0,87.6,67.6,0,0
+APP_2204,31,Male,Master's,7.1,82.4,59.5,69.5,1,0
+APP_2205,26,Male,PhD,0.6,93.6,70.2,65.2,0,0
+APP_2206,40,Female,High School,12.6,62.7,51.0,53.7,1,0
+APP_2207,36,Female,Bachelor's,8.2,78.6,73.8,68.7,1,0
+APP_2208,30,Male,Master's,6.7,67.5,72.3,69.4,1,0
+APP_2209,34,Male,Master's,6.6,80.0,68.7,70.0,1,0
+APP_2210,32,Male,Bachelor's,5.8,68.8,60.7,76.1,1,1
+APP_2211,27,Female,Master's,2.4,76.7,70.9,51.7,1,1
+APP_2212,34,Male,Bachelor's,8.2,57.9,65.4,65.9,1,0
+APP_2213,29,Female,Master's,5.1,81.9,70.4,62.0,0,1
+APP_2214,26,Male,Master's,3.1,74.3,90.7,84.0,1,1
+APP_2215,21,Female,High School,1.3,66.5,68.2,51.9,0,0
+APP_2216,30,Male,Bachelor's,5.9,91.6,75.4,80.9,0,1
+APP_2217,37,Male,Bachelor's,6.5,67.5,65.6,67.2,1,0
+APP_2218,28,Female,PhD,4.3,79.6,65.7,52.0,1,0
+APP_2219,51,Female,PhD,22.1,89.5,79.5,69.3,1,1
+APP_2220,39,Male,Master's,11.3,80.0,99.0,85.5,1,1
+APP_2221,42,Male,High School,7.7,92.7,65.8,81.2,0,0
+APP_2222,39,Male,Bachelor's,9.2,74.1,74.8,74.5,1,0
+APP_2223,46,Male,Bachelor's,18.6,74.1,66.2,71.5,1,0
+APP_2224,27,Male,Bachelor's,2.8,88.6,41.4,67.8,0,1
+APP_2225,21,Female,Bachelor's,0.0,63.8,60.1,34.7,0,0
+APP_2226,30,Male,Master's,3.8,55.8,95.1,62.0,1,1
+APP_2227,37,Female,Bachelor's,8.1,64.9,76.8,46.2,1,0
+APP_2228,34,Male,Master's,5.0,60.4,88.2,74.9,1,1
+APP_2229,35,Male,PhD,10.1,61.2,72.1,67.2,1,0
+APP_2230,43,Female,Master's,9.9,73.1,49.9,58.4,1,0
+APP_2231,36,Male,High School,6.7,68.0,57.3,61.3,1,0
+APP_2232,39,Female,PhD,9.8,92.3,79.4,77.9,1,1
+APP_2233,26,Male,Master's,0.8,77.2,72.7,65.6,1,1
+APP_2234,25,Female,Bachelor's,1.1,73.9,68.3,55.0,1,0
+APP_2235,45,Female,Master's,14.0,70.4,69.6,63.1,1,1
+APP_2236,34,Female,Master's,11.1,87.1,83.3,74.9,1,1
+APP_2237,29,Male,Bachelor's,4.3,84.6,64.5,77.8,1,1
+APP_2238,29,Male,Bachelor's,1.3,72.1,71.5,56.0,0,0
+APP_2239,28,Male,Bachelor's,4.0,74.2,71.4,67.1,0,0
+APP_2240,28,Female,High School,5.0,54.2,64.1,47.6,1,0
+APP_2241,24,Male,Master's,2.4,82.8,62.0,66.2,0,0
+APP_2242,22,Male,Bachelor's,3.5,88.1,65.0,68.4,0,1
+APP_2243,32,Male,Bachelor's,9.1,76.8,89.9,77.4,1,0
+APP_2244,29,Male,Bachelor's,4.5,63.9,80.7,74.7,1,0
+APP_2245,41,Male,Bachelor's,9.9,72.2,81.7,75.4,1,0
+APP_2246,35,Male,Bachelor's,10.8,70.1,63.9,81.1,1,0
+APP_2247,35,Male,Bachelor's,6.0,67.4,55.7,63.0,1,0
+APP_2248,28,Female,Bachelor's,4.1,76.7,80.4,60.0,1,0
+APP_2249,32,Male,Bachelor's,4.9,73.4,78.8,73.4,1,1
+APP_2250,36,Male,Master's,5.2,84.2,73.2,73.9,0,1
+APP_2251,38,Female,PhD,7.1,81.9,70.8,69.4,1,1
+APP_2252,32,Female,Bachelor's,5.8,62.0,55.4,41.5,1,0
+APP_2253,41,Male,Bachelor's,14.7,72.0,81.8,68.6,1,1
+APP_2254,33,Female,High School,7.6,63.4,80.5,60.9,1,0
+APP_2255,39,Female,High School,10.9,69.7,63.0,62.2,1,0
+APP_2256,29,Female,Bachelor's,2.7,87.7,61.3,59.0,1,0
+APP_2257,21,Female,PhD,0.3,93.7,84.5,70.1,0,1
+APP_2258,35,Female,Master's,7.9,84.3,66.3,65.3,1,0
+APP_2259,38,Male,Bachelor's,7.1,73.2,88.3,68.8,0,0
+APP_2260,37,Male,PhD,10.5,66.1,74.6,72.5,1,1
+APP_2261,36,Female,Bachelor's,9.3,75.8,67.4,67.4,1,1
+APP_2262,30,Female,Bachelor's,7.0,63.6,70.9,55.8,1,0
+APP_2263,27,Male,Bachelor's,2.5,85.9,65.0,62.0,1,1
+APP_2264,37,Male,Bachelor's,10.7,57.6,83.0,69.2,1,1
+APP_2265,36,Female,Master's,8.9,80.3,82.0,70.7,1,1
+APP_2266,29,Male,Bachelor's,4.1,60.7,80.3,74.2,1,0
+APP_2267,41,Female,Master's,12.8,78.9,76.3,58.2,1,1
+APP_2268,27,Male,Bachelor's,4.0,76.8,64.8,67.8,0,0
+APP_2269,29,Female,,1.9,85.1,72.6,55.4,0,0
+APP_2270,45,Female,Master's,12.1,77.8,70.0,67.6,1,0
+APP_2271,39,Female,Bachelor's,10.4,82.3,86.3,74.7,1,1
+APP_2272,30,Female,Bachelor's,6.8,64.8,80.4,57.7,1,0
+APP_2273,35,Female,PhD,8.4,81.5,74.0,68.1,1,0
+APP_2274,34,Female,Bachelor's,8.0,83.1,61.5,66.2,1,1
+APP_2275,21,Female,Bachelor's,1.8,71.7,84.0,57.8,1,0
+APP_2276,26,Male,Master's,5.2,68.1,73.2,59.9,1,0
+APP_2277,33,Female,High School,9.1,67.4,67.9,64.4,1,0
+APP_2278,30,Male,Bachelor's,3.0,79.8,84.5,78.0,1,1
+APP_2279,35,Female,Bachelor's,9.0,61.8,66.1,57.0,0,0
+APP_2280,41,Female,Bachelor's,12.9,66.1,69.3,56.4,1,0
+APP_2281,31,Male,Bachelor's,5.9,77.4,67.8,74.0,1,1
+APP_2282,25,Male,Bachelor's,1.2,63.2,55.3,64.4,0,0
+APP_2283,35,Male,Bachelor's,4.2,54.7,72.6,59.2,0,0
+APP_2284,31,Female,High School,4.7,81.5,60.0,56.7,1,0
+APP_2285,32,Male,Bachelor's,8.0,61.1,65.1,57.8,1,1
+APP_2286,31,Male,PhD,5.8,75.0,67.0,64.1,1,1
+APP_2287,49,Female,Bachelor's,14.3,70.5,67.1,55.5,1,0
+APP_2288,21,Female,Bachelor's,0.3,64.1,59.7,45.5,0,0
+APP_2289,30,Male,Bachelor's,4.8,61.1,72.2,61.2,0,0
+APP_2290,33,Male,Master's,8.2,83.2,71.3,76.8,1,1
+APP_2291,27,Female,Bachelor's,3.3,70.5,69.6,49.6,1,0
+APP_2292,39,Female,Bachelor's,10.7,84.8,95.3,75.6,1,1
+APP_2293,39,Female,Master's,12.8,72.6,72.9,59.2,1,0
+APP_2294,33,Male,Bachelor's,6.1,93.7,76.2,80.2,1,1
+APP_2295,31,Male,Master's,5.9,54.1,79.3,55.5,0,0
+APP_2296,32,Male,,5.3,57.1,71.2,62.1,1,0
+APP_2297,32,Female,Master's,7.4,93.6,75.3,68.2,1,0
+APP_2298,32,Male,Bachelor's,4.6,75.2,69.8,68.7,1,1
+APP_2299,32,Male,High School,6.5,72.1,70.3,60.1,1,1
+APP_2300,35,Female,Bachelor's,5.6,75.4,64.1,59.3,1,0
+APP_2301,38,Female,Master's,11.1,83.8,68.9,64.9,1,1
+APP_2302,24,Female,PhD,0.5,76.5,72.3,56.1,0,1
+APP_2303,25,Male,PhD,2.9,64.9,53.3,46.3,1,0
+APP_2304,21,Male,Bachelor's,0.8,76.2,83.2,63.6,0,1
+APP_2305,39,Male,Master's,11.8,85.2,95.7,86.3,1,1
+APP_2306,35,Male,Bachelor's,6.2,86.3,71.9,81.5,1,1
+APP_2307,37,Female,Master's,9.0,94.8,79.8,75.9,1,1
+APP_2308,23,Male,Bachelor's,1.2,71.3,79.2,67.3,1,0
+APP_2309,46,Female,Bachelor's,12.4,62.8,59.1,50.0,1,0
+APP_2310,29,Female,High School,6.4,87.1,77.5,61.3,1,1
+APP_2311,34,Female,PhD,7.1,67.3,70.2,57.7,1,0
+APP_2312,39,Male,Bachelor's,10.3,77.8,94.5,86.9,1,1
+APP_2313,26,Male,Bachelor's,2.7,66.2,67.1,62.3,1,0
+APP_2314,29,Male,Bachelor's,1.2,63.3,77.5,71.2,0,0
+APP_2315,34,Male,Bachelor's,6.5,79.6,68.5,67.4,1,1
+APP_2316,54,Male,PhD,20.1,89.6,100.0,92.8,1,1
+APP_2317,35,Male,High School,6.9,74.2,63.3,58.5,1,1
+APP_2318,45,Female,High School,11.3,63.3,81.6,63.8,1,0
+APP_2319,42,Male,Master's,14.2,78.1,81.2,87.3,1,1
+APP_2320,36,Female,Bachelor's,9.1,65.3,75.2,54.0,1,0
+APP_2321,26,Male,Bachelor's,0.9,65.5,70.6,64.9,0,0
+APP_2322,41,Male,High School,10.9,70.4,63.1,76.1,1,1
+APP_2323,22,Male,Bachelor's,0.4,86.6,42.3,54.9,0,0
+APP_2324,45,Male,Bachelor's,13.6,73.8,83.5,81.4,1,0
+APP_2325,34,Male,High School,6.2,46.0,63.3,62.4,0,0
+APP_2326,21,Female,Bachelor's,1.0,82.3,80.0,62.0,0,0
+APP_2327,31,Male,Master's,5.2,78.4,75.3,75.7,0,1
+APP_2328,38,Male,Master's,10.3,75.8,85.6,70.3,1,1
+APP_2329,31,Female,Master's,6.0,69.6,80.1,63.1,1,0
+APP_2330,38,Male,Bachelor's,10.0,64.1,46.9,61.8,1,0
+APP_2331,27,Female,Bachelor's,2.6,89.2,75.1,56.7,1,0
+APP_2332,24,Male,PhD,1.1,74.3,68.9,59.1,1,0
+APP_2333,32,Female,Master's,7.7,57.1,84.3,61.0,1,0
+APP_2334,33,Male,Bachelor's,6.4,74.9,76.2,70.2,1,1
+APP_2335,30,Male,Bachelor's,3.5,82.1,75.3,77.3,1,1
+APP_2336,42,Female,Bachelor's,13.4,78.0,70.0,66.7,1,0
+APP_2337,27,Female,Bachelor's,4.7,60.8,60.5,48.0,0,0
+APP_2338,35,Male,Bachelor's,6.4,61.1,65.9,61.1,1,1
+APP_2339,33,Female,High School,7.7,59.8,50.7,47.8,1,0
+APP_2340,22,Male,PhD,0.0,89.0,66.1,72.0,0,1
+APP_2341,24,Male,Bachelor's,0.6,66.7,53.6,57.1,0,0
+APP_2342,33,Male,Bachelor's,6.8,54.1,56.0,53.5,1,0
+APP_2343,47,Female,Bachelor's,17.0,82.9,75.1,75.4,1,1
+APP_2344,37,Male,Master's,6.1,75.8,77.5,75.6,1,1
+APP_2345,21,Female,Master's,1.7,66.5,70.3,53.1,1,0
+APP_2346,21,Male,High School,1.2,54.1,61.4,53.1,0,0
+APP_2347,38,Female,Bachelor's,6.3,60.2,60.7,51.5,0,0
+APP_2348,32,Female,Master's,4.0,84.2,68.2,50.7,1,0
+APP_2349,41,Male,Master's,11.4,80.6,65.8,75.8,1,1
+APP_2350,27,Male,Bachelor's,3.2,74.3,68.5,73.8,1,1
+APP_2351,36,Male,Master's,10.4,79.8,58.4,71.7,1,1
+APP_2352,39,Female,Bachelor's,9.4,77.0,78.3,66.0,1,1
+APP_2353,30,Male,High School,6.6,63.7,62.6,59.0,1,0
+APP_2354,30,Female,High School,3.2,64.1,70.9,54.2,1,0
+APP_2355,33,Male,Bachelor's,7.8,84.7,79.6,77.4,1,1
+APP_2356,37,Female,Bachelor's,8.1,87.5,74.1,73.7,1,1
+APP_2357,33,Male,Bachelor's,7.2,59.2,78.5,62.4,1,1
+APP_2358,40,Male,Master's,9.6,74.5,52.7,63.2,1,1
+APP_2359,30,Female,Bachelor's,5.3,79.5,64.9,54.8,1,0
+APP_2360,23,Male,PhD,2.3,94.4,83.8,88.2,1,1
+APP_2361,47,Female,Bachelor's,14.8,96.1,78.3,75.0,1,1
+APP_2362,29,Male,Bachelor's,5.0,62.1,88.2,66.9,1,0
+APP_2363,29,Male,PhD,5.4,90.2,90.9,72.3,1,1
+APP_2364,33,Female,Master's,5.1,74.2,74.8,54.6,1,1
+APP_2365,33,Female,Master's,7.7,86.4,70.2,67.5,1,0
+APP_2366,30,Female,Master's,3.3,80.6,,57.8,1,0
+APP_2367,33,Male,Bachelor's,6.1,58.0,65.4,56.9,0,0
+APP_2368,33,Male,High School,8.3,75.6,64.8,66.4,1,1
+APP_2369,34,Male,Bachelor's,9.2,84.0,65.3,83.2,1,1
+APP_2370,21,Female,High School,0.0,63.8,56.8,56.9,0,0
+APP_2371,47,Male,Bachelor's,13.2,73.7,76.6,82.1,1,1
+APP_2372,32,Male,Bachelor's,8.9,56.7,88.1,78.6,1,1
+APP_2373,37,Male,PhD,9.9,87.1,84.8,92.1,1,1
+APP_2374,23,Male,Master's,1.2,73.0,67.2,73.8,0,0
+APP_2375,30,Male,Master's,3.5,62.8,81.4,64.4,1,1
+APP_2376,28,Male,Master's,3.4,69.0,74.7,61.5,0,0
+APP_2377,44,Female,Bachelor's,11.5,76.7,71.6,73.9,1,0
+APP_2378,29,Female,High School,3.4,60.5,66.2,43.8,1,0
+APP_2379,38,Male,,6.5,74.6,70.3,64.3,1,1
+APP_2380,28,Female,Master's,4.9,55.1,78.2,47.2,1,0
+APP_2381,30,Female,Bachelor's,3.6,83.7,70.7,59.6,0,0
+APP_2382,31,Male,Bachelor's,5.6,71.1,,54.3,1,0
+APP_2383,42,Male,Bachelor's,12.0,63.9,64.4,60.4,1,0
+APP_2384,21,Male,Bachelor's,0.0,41.2,71.1,46.7,0,0
+APP_2385,24,Male,Bachelor's,1.5,78.9,72.8,61.7,1,1
+APP_2386,21,Female,Bachelor's,0.0,72.9,64.9,55.6,0,0
+APP_2387,25,Female,Bachelor's,2.4,70.9,57.5,48.8,0,0
+APP_2388,27,Male,PhD,5.2,85.7,86.3,81.9,1,1
+APP_2389,21,Female,Bachelor's,0.2,76.2,78.5,59.4,0,0
+APP_2390,28,Male,Master's,3.8,74.7,51.5,58.8,1,0
+APP_2391,21,Female,Master's,0.0,67.3,83.4,59.9,0,0
+APP_2392,26,Female,High School,0.2,59.8,64.0,46.9,1,0
+APP_2393,42,Male,Master's,11.2,82.3,75.8,77.4,0,1
+APP_2394,36,Male,Bachelor's,8.1,87.3,82.2,72.3,1,1
+APP_2395,34,Female,Bachelor's,6.2,70.3,86.7,65.7,1,0
+APP_2396,26,Female,High School,1.5,80.6,76.6,53.0,0,1
+APP_2397,22,Male,PhD,0.2,77.1,74.5,68.3,0,1
+APP_2398,25,Male,PhD,3.1,79.2,59.3,64.5,0,0
+APP_2399,33,Male,High School,6.9,94.1,48.2,62.7,1,1
+APP_2400,39,Female,Bachelor's,8.7,90.4,79.8,72.4,1,0
+APP_2401,39,Female,Bachelor's,10.4,91.9,85.1,76.3,1,1
+APP_2402,38,Female,Master's,7.8,67.1,64.6,55.7,1,1
+APP_2403,28,Female,Bachelor's,5.2,93.7,67.1,65.3,0,1
+APP_2404,33,Female,Bachelor's,7.9,71.7,65.2,53.7,1,0
+APP_2405,31,Female,Master's,4.9,71.0,65.9,57.2,1,0
+APP_2406,32,Male,Bachelor's,8.6,50.3,81.8,62.0,0,0
+APP_2407,48,Female,Bachelor's,13.8,80.1,75.0,62.6,1,0
+APP_2408,21,Male,Bachelor's,1.8,56.9,66.3,59.6,0,0
+APP_2409,31,Male,Bachelor's,4.8,74.6,96.3,82.4,0,0
+APP_2410,42,Female,Bachelor's,12.4,63.5,58.0,57.5,1,0
+APP_2411,22,Female,Bachelor's,0.4,86.2,73.6,58.5,0,0
+APP_2412,28,Female,Bachelor's,5.0,76.3,59.3,44.4,1,0
+APP_2413,29,Male,PhD,3.3,99.2,71.6,84.8,0,1
+APP_2414,31,Female,Bachelor's,6.5,60.8,71.8,43.9,1,0
+APP_2415,22,Male,PhD,0.0,89.3,80.4,76.5,0,1
+APP_2416,37,Male,Bachelor's,10.5,55.4,69.1,75.0,0,0
+APP_2417,38,Male,Master's,11.3,80.1,70.3,76.8,1,0
+APP_2418,37,Female,Bachelor's,8.7,66.5,68.3,58.2,1,0
+APP_2419,27,Male,Master's,5.3,69.0,61.1,64.4,1,0
+APP_2420,34,Female,Bachelor's,9.2,68.0,77.5,62.3,1,1
+APP_2421,27,Male,High School,2.9,56.4,69.8,70.1,1,0
+APP_2422,31,Male,Bachelor's,5.3,57.5,74.2,58.4,1,0
+APP_2423,49,Female,High School,14.4,69.4,70.3,56.8,1,1
+APP_2424,34,Male,PhD,7.3,79.3,72.6,71.3,1,1
+APP_2425,24,Female,PhD,4.1,88.1,85.2,76.8,1,1
+APP_2426,34,Female,Master's,6.7,77.8,82.6,62.2,0,0
+APP_2427,23,Male,High School,1.7,77.4,80.7,72.4,1,1
+APP_2428,24,Female,Master's,1.7,55.7,74.3,53.5,1,0
+APP_2429,26,Female,Master's,2.9,67.5,84.5,62.0,0,0
+APP_2430,30,Female,Bachelor's,4.6,77.7,65.4,61.7,0,0
+APP_2431,40,Female,Bachelor's,8.3,76.4,68.9,67.8,1,1
+APP_2432,37,Female,Master's,9.2,67.4,85.2,65.5,1,0
+APP_2433,37,Female,High School,8.9,80.0,77.5,63.8,1,0
+APP_2434,25,Male,Bachelor's,1.4,62.4,65.6,58.6,1,0
+APP_2435,29,Female,Master's,6.5,66.4,61.8,50.5,1,0
+APP_2436,35,Female,Bachelor's,7.2,77.2,68.5,72.5,1,0
+APP_2437,28,Female,Bachelor's,2.9,69.1,62.2,47.6,0,0
+APP_2438,31,Female,Bachelor's,7.1,66.5,87.7,65.1,1,1
+APP_2439,36,Male,Master's,5.0,67.7,79.4,61.1,1,1
+APP_2440,30,Female,PhD,6.7,66.5,66.7,55.0,1,0
+APP_2441,35,Female,Master's,8.9,72.1,62.7,55.7,1,0
+APP_2442,44,Male,Master's,11.7,89.7,66.3,82.3,1,1
+APP_2443,32,Male,,5.1,73.1,64.2,68.7,0,1
+APP_2444,41,Female,Bachelor's,11.7,85.3,70.4,75.2,1,1
+APP_2445,37,Male,Bachelor's,11.1,80.2,83.0,87.4,1,1
+APP_2446,22,Female,High School,2.9,59.6,57.3,44.1,0,0
+APP_2447,25,Male,Master's,1.7,53.9,93.5,60.5,0,0
+APP_2448,27,Male,Master's,4.7,63.6,62.2,55.9,0,0
+APP_2449,27,Female,Bachelor's,2.9,62.0,54.9,46.0,0,0
+APP_2450,32,Female,Master's,9.1,68.5,90.1,67.0,1,1
+APP_2451,37,Female,Master's,7.9,85.8,86.0,72.1,1,0
+APP_2452,42,Female,Bachelor's,11.4,85.2,70.2,65.0,1,0
+APP_2453,35,Female,High School,8.1,92.9,72.6,76.1,1,1
+APP_2454,30,Female,High School,1.4,57.0,70.6,39.7,0,0
+APP_2455,21,Female,Bachelor's,0.0,83.8,69.4,53.6,0,0
+APP_2456,34,Female,Bachelor's,9.3,90.2,58.3,58.0,1,0
+APP_2457,33,Female,Bachelor's,7.8,70.0,45.9,47.8,1,0
+APP_2458,34,Male,Bachelor's,7.6,77.3,62.2,74.7,1,1
+APP_2459,48,Male,Bachelor's,14.7,90.3,91.3,87.5,1,1
+APP_2460,42,Female,Master's,14.7,79.7,93.7,75.4,1,1
+APP_2461,39,Female,Master's,9.0,74.9,70.5,64.7,1,1
+APP_2462,26,Female,Bachelor's,1.2,61.3,58.8,42.5,0,0
+APP_2463,29,Male,Bachelor's,4.1,45.1,72.2,57.5,1,0
+APP_2464,32,Female,High School,7.8,70.2,73.1,60.5,0,0
+APP_2465,27,Male,High School,4.0,59.3,73.4,56.2,1,0
+APP_2466,37,Female,Bachelor's,10.8,63.3,46.5,46.7,1,0
+APP_2467,36,Female,High School,7.4,73.6,100.0,72.3,1,1
+APP_2468,25,Female,Bachelor's,5.7,55.8,81.3,60.9,1,0
+APP_2469,42,Female,PhD,14.2,91.4,75.0,79.1,1,1
+APP_2470,34,Male,Bachelor's,11.1,79.8,64.7,84.1,1,1
+APP_2471,21,Male,Master's,0.2,65.9,79.9,66.1,1,1
+APP_2472,33,Female,Bachelor's,9.3,72.8,76.2,60.8,1,1
+APP_2473,35,Female,Bachelor's,6.7,59.2,71.3,52.7,0,0
+APP_2474,40,Male,PhD,8.9,87.1,79.7,79.8,1,1
+APP_2475,31,Male,Bachelor's,5.3,72.7,68.7,64.9,1,0
+APP_2476,39,Male,Master's,11.3,80.7,78.0,81.1,1,1
+APP_2477,34,Male,PhD,9.8,85.1,82.7,83.6,1,1
+APP_2478,24,Male,Bachelor's,2.1,61.7,72.2,54.9,0,0
+APP_2479,23,Male,Bachelor's,2.7,52.9,71.9,62.9,0,0
+APP_2480,41,Female,Bachelor's,11.6,85.2,86.0,64.7,1,1
+APP_2481,42,Male,High School,10.8,78.8,53.8,67.6,1,1
+APP_2482,35,Male,High School,10.0,65.4,61.5,71.1,1,0
+APP_2483,44,Male,High School,14.7,78.6,71.4,79.5,1,0
+APP_2484,41,Male,Master's,8.8,89.4,65.8,74.2,1,0
+APP_2485,38,Female,Master's,6.5,86.5,68.3,73.0,0,1
+APP_2486,26,Male,Bachelor's,4.7,64.4,82.5,65.9,1,1
+APP_2487,45,Female,Bachelor's,13.0,60.5,71.1,48.2,1,1
+APP_2488,37,Female,Master's,12.7,65.1,56.2,56.8,1,1
+APP_2489,30,Male,PhD,4.5,72.9,69.3,57.6,0,0
+APP_2490,28,Female,Bachelor's,4.0,85.2,70.0,56.8,1,0
+APP_2491,35,Female,Bachelor's,8.5,65.3,71.4,60.3,1,0
+APP_2492,21,Male,Master's,0.0,63.7,75.6,58.7,1,0
+APP_2493,38,Male,Master's,12.6,72.3,79.2,79.7,1,1
+APP_2494,26,Female,PhD,5.9,71.5,72.7,52.2,1,0
+APP_2495,36,Female,Bachelor's,9.0,73.2,59.2,60.6,1,1
+APP_2496,29,Female,Bachelor's,6.5,58.1,65.9,41.8,0,0
+APP_2497,31,Female,Bachelor's,5.6,82.3,63.7,65.4,1,0
+APP_2498,28,Male,Bachelor's,4.6,68.7,,61.5,1,0
+APP_2499,32,Female,Master's,7.9,100.0,79.7,82.1,1,1
+APP_2500,47,Male,High School,15.2,62.3,75.4,66.9,1,0
+APP_1448,25,Female,Bachelor's,2.3,60.3,68.6,44.2,0,0
+APP_1115,38,Female,Bachelor's,7.9,75.2,81.7,62.9,1,0
+APP_1065,37,Male,Master's,9.4,55.7,73.4,62.7,1,1
+APP_2288,21,Female,Bachelor's,0.3,64.1,59.7,45.5,0,0
+APP_1538,23,Female,Master's,0.1,71.9,77.9,49.2,1,0
+APP_0669,35,Male,PhD,5.9,86.3,78.3,79.9,1,1
+APP_1584,34,Male,Master's,6.0,90.6,69.2,78.1,1,1
+APP_2405,31,Female,Master's,4.9,71.0,65.9,57.2,1,0
+APP_0498,31,Female,PhD,7.7,85.3,77.4,60.3,0,0
+APP_2481,42,Male,High School,10.8,78.8,53.8,67.6,1,1
+APP_0472,46,Male,Bachelor's,12.8,62.2,76.4,79.7,1,0
+APP_0247,33,Female,Master's,4.2,70.9,62.6,55.5,1,0

@@ -1,0 +1,23 @@
+{
+  "model": "Baseline",
+  "metrics": {
+    "Selection_Rate_Male": 0.4677,
+    "Selection_Rate_Female": 0.2658,
+    "Demographic_Parity_Difference": -0.2019,
+    "Disparate_Impact_Ratio": 0.5684,
+    "TPR_Male": 0.669,
+    "TPR_Female": 0.5758,
+    "FPR_Male": 0.2203,
+    "FPR_Female": 0.1462,
+    "True_Positive_Rate_Difference": -0.0932,
+    "False_Positive_Rate_Difference": -0.0741,
+    "Equalized_Odds_Difference": 0.0932,
+    "TPR_Ratio": 0.8607,
+    "FPR_Ratio": 0.6635
+  },
+  "concerns": {
+    "Demographic_Parity_Concern": true,
+    "Disparate_Impact_Concern": true,
+    "Equalized_Odds_Concern": false
+  }
+}

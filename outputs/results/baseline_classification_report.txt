@@ -1,0 +1,19 @@
+Baseline Logistic Regression Evaluation
+==========================================
+Accuracy : 0.7460
+Precision: 0.7258
+Recall   : 0.6398
+F1-score : 0.6801
+
+Confusion Matrix (rows=Actual [0,1], cols=Predicted [0,1]):
+[[238, 51], [76, 135]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+Rejected (0)       0.76      0.82      0.79       289
+Selected (1)       0.73      0.64      0.68       211
+
+    accuracy                           0.75       500
+   macro avg       0.74      0.73      0.73       500
+weighted avg       0.74      0.75      0.74       500

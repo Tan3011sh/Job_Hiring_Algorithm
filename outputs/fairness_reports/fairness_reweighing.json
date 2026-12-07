@@ -1,0 +1,23 @@
+{
+  "model": "Reweighing",
+  "metrics": {
+    "Selection_Rate_Male": 0.4221,
+    "Selection_Rate_Female": 0.3376,
+    "Demographic_Parity_Difference": -0.0845,
+    "Disparate_Impact_Ratio": 0.7998,
+    "TPR_Male": 0.6414,
+    "TPR_Female": 0.697,
+    "FPR_Male": 0.1525,
+    "FPR_Female": 0.1988,
+    "True_Positive_Rate_Difference": 0.0556,
+    "False_Positive_Rate_Difference": 0.0463,
+    "Equalized_Odds_Difference": 0.0556,
+    "TPR_Ratio": 1.0867,
+    "FPR_Ratio": 1.3034
+  },
+  "concerns": {
+    "Demographic_Parity_Concern": false,
+    "Disparate_Impact_Concern": true,
+    "Equalized_Odds_Concern": false
+  }
+}

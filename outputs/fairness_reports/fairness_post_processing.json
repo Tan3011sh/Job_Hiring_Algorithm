@@ -1,0 +1,23 @@
+{
+  "model": "Post-processing",
+  "metrics": {
+    "Selection_Rate_Male": 0.3954,
+    "Selection_Rate_Female": 0.3165,
+    "Demographic_Parity_Difference": -0.079,
+    "Disparate_Impact_Ratio": 0.8003,
+    "TPR_Male": 0.5793,
+    "TPR_Female": 0.5909,
+    "FPR_Male": 0.1695,
+    "FPR_Female": 0.2105,
+    "True_Positive_Rate_Difference": 0.0116,
+    "False_Positive_Rate_Difference": 0.041,
+    "Equalized_Odds_Difference": 0.041,
+    "TPR_Ratio": 1.02,
+    "FPR_Ratio": 1.2421
+  },
+  "concerns": {
+    "Demographic_Parity_Concern": false,
+    "Disparate_Impact_Concern": false,
+    "Equalized_Odds_Concern": false
+  }
+}

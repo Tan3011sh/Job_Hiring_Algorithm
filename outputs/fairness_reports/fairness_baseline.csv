@@ -1,0 +1,2 @@
+Model,Selection_Rate_Male,Selection_Rate_Female,Demographic_Parity_Difference,Disparate_Impact_Ratio,TPR_Male,TPR_Female,FPR_Male,FPR_Female,True_Positive_Rate_Difference,False_Positive_Rate_Difference,Equalized_Odds_Difference,TPR_Ratio,FPR_Ratio
+Baseline,0.4677,0.2658,-0.2019,0.5684,0.669,0.5758,0.2203,0.1462,-0.0932,-0.0741,0.0932,0.8607,0.6635
